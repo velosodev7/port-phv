@@ -1,16 +1,71 @@
 {
-  "updated_at": "2026-11-28T17:15:54.742Z",
+  "updated_at": "2026-11-29T17:20:12.238Z",
   "posts": [
+    {
+      "id": "674ba66e-5e32-477e-82c0-69c693818915",
+      "title": "Pitch: Fez seu app no Lovable (ou Bolt, Base44)? 6 checagens de segurança antes de colocar cliente de verdade nele",
+      "slug": "pitch-fez-seu-app-no-lovable-ou-bolt-base44-6-checagens-de-seguranca-antes-de-colocar-cliente-de-verdade-nele",
+      "owner_username": "AndersonGuardian",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-11-29T16:29:21.934Z",
+      "url": "https://www.tabnews.com.br/AndersonGuardian/pitch-fez-seu-app-no-lovable-ou-bolt-base44-6-checagens-de-seguranca-antes-de-colocar-cliente-de-verdade-nele"
+    },
+    {
+      "id": "3f58960c-3955-41a6-9da4-ee94eddb5e5f",
+      "title": "Pitch: Como fiz uma biblioteca de componentes em que um único shader WebGL2 desenha tudo",
+      "slug": "como-fiz-uma-biblioteca-de-componentes-em-que-um-unico-shader-webgl2-desenha-tudo",
+      "owner_username": "lauroguedes",
+      "source_url": "https://github.com/lauroguedes/claymorph-ui",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-11-29T13:43:42.797Z",
+      "url": "https://www.tabnews.com.br/lauroguedes/como-fiz-uma-biblioteca-de-componentes-em-que-um-unico-shader-webgl2-desenha-tudo"
+    },
+    {
+      "id": "df1a71c5-54cb-4d4e-babe-46755593cef2",
+      "title": "Pitch: o sync do meu app Expo fazia 14 chamadas pra não fazer nada (e outras armadilhas do offline-first)",
+      "slug": "pitch-o-sync-do-meu-app-expo-fazia-14-chamadas-pra-nao-fazer-nada-e-outras-armadilhas-do-offline-first",
+      "owner_username": "orionradar",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-11-29T13:09:45.078Z",
+      "url": "https://www.tabnews.com.br/orionradar/pitch-o-sync-do-meu-app-expo-fazia-14-chamadas-pra-nao-fazer-nada-e-outras-armadilhas-do-offline-first"
+    },
+    {
+      "id": "2a236b28-8823-4ba6-b9bc-39fdab3ea805",
+      "title": "[Pitch] Construí uma extensão Chrome 100% zero-infra para calcular lucro real no Mercado Livre (MV3, Shadow DOM e ExtensionPay + Stripe)",
+      "slug": "pitch-construi-uma-extensao-chrome-100-por-cento-zero-infra-para-calcular-lucro-real-no-mercado-livre-mv3-shadow-dom-e-extensionpay-stripe",
+      "owner_username": "anjosoft",
+      "source_url": "https://anjosoft.net/margem-real-ml/",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-11-29T12:49:29.252Z",
+      "url": "https://www.tabnews.com.br/anjosoft/pitch-construi-uma-extensao-chrome-100-por-cento-zero-infra-para-calcular-lucro-real-no-mercado-livre-mv3-shadow-dom-e-extensionpay-stripe"
+    },
     {
       "id": "1f5b45cb-60d4-4f6d-816d-b9e9e9ae70ee",
       "title": "Uma página que otimiza EPUB no navegador, com um motor em Rust compilado pra WebAssembly",
       "slug": "uma-pagina-que-otimiza-epub-no-navegador-com-um-motor-em-rust-compilado-pra-webassembly",
       "owner_username": "salinas",
       "source_url": null,
-      "tabcoins": 7,
+      "tabcoins": 8,
       "children_deep_count": 2,
       "published_at": "2026-11-27T21:41:44.581Z",
       "url": "https://www.tabnews.com.br/salinas/uma-pagina-que-otimiza-epub-no-navegador-com-um-motor-em-rust-compilado-pra-webassembly"
+    },
+    {
+      "id": "e07c91d0-89d4-4a48-aeb1-fca0972096cd",
+      "title": "Pitch: O que aprendi criando um sistema de publicação e login com salt:hash no Cloudflare Workers + D1 sem ser programador",
+      "slug": "pitch-o-que-aprendi-criando-um-sistema-de-publicacao-e-login-com-salthash-no-cloudflare-workers-d1-sem-ser-programador",
+      "owner_username": "Dream",
+      "source_url": null,
+      "tabcoins": 5,
+      "children_deep_count": 2,
+      "published_at": "2026-11-26T23:10:06.776Z",
+      "url": "https://www.tabnews.com.br/Dream/pitch-o-que-aprendi-criando-um-sistema-de-publicacao-e-login-com-salthash-no-cloudflare-workers-d1-sem-ser-programador"
     },
     {
       "id": "d421091f-d05d-4dc1-a0a0-9a14b59c53c3",
@@ -19,7 +74,7 @@
       "owner_username": "Oletros",
       "source_url": "https://venice.ai/pt",
       "tabcoins": 5,
-      "children_deep_count": 0,
+      "children_deep_count": 1,
       "published_at": "2026-11-27T18:19:59.861Z",
       "url": "https://www.tabnews.com.br/Oletros/precisa-de-modelos-sem-censura-abliterated-para-ciberseguranca-e-nsfw-conheca-a-venice-ai"
     },
@@ -35,81 +90,26 @@
       "url": "https://www.tabnews.com.br/MrJ/gta-6-como-jogos-coletam-dados-a-origem-do-boato-no-x-e-o-mercado-de-data-brokers"
     },
     {
-      "id": "15ddb1ae-2b04-4f9e-b855-cd6a8aca1267",
-      "title": "Engine44 STUDIO",
-      "slug": "engine44-studio",
-      "owner_username": "Engine44studioIA",
-      "source_url": "https://engine-44.base44.app",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-11-28T17:03:25.987Z",
-      "url": "https://www.tabnews.com.br/Engine44studioIA/engine44-studio"
-    },
-    {
-      "id": "105cbada-9284-452c-b7bd-d136b5ad6f95",
-      "title": "Como rodar Claude Code e OpenCode pagando por token (cálculo real com 90% de cache e sem trava de 5h)",
-      "slug": "como-rodar-claude-code-e-opencode-pagando-por-token-calculo-real-com-90-por-cento-de-cache-e-sem-trava-de-5h",
-      "owner_username": "proxystacks",
-      "source_url": "https://proxystacks.com/pt-BR/tools/claude-code-cost-calculator",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-11-28T16:47:11.025Z",
-      "url": "https://www.tabnews.com.br/proxystacks/como-rodar-claude-code-e-opencode-pagando-por-token-calculo-real-com-90-por-cento-de-cache-e-sem-trava-de-5h"
-    },
-    {
-      "id": "b20bf645-6992-457a-88e5-ce73ae6e6552",
-      "title": "Extensão que mostra a tradução embaixo de cada mensagem no WhatsApp Web, Telegram Web e Messenger",
-      "slug": "extensao-que-mostra-a-traducao-embaixo-de-cada-mensagem-no-whatsapp-web-telegram-web-e-messenger",
-      "owner_username": "chuyi",
+      "id": "a0e2299e-304e-4d42-839c-9bbbfeedc203",
+      "title": "Divulgue seu projeto Open Source aqui.",
+      "slug": "divulgue-seu-projeto-open-source-aqui",
+      "owner_username": "GermanSparrow",
       "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-11-28T15:59:43.415Z",
-      "url": "https://www.tabnews.com.br/chuyi/extensao-que-mostra-a-traducao-embaixo-de-cada-mensagem-no-whatsapp-web-telegram-web-e-messenger"
+      "tabcoins": 9,
+      "children_deep_count": 13,
+      "published_at": "2026-11-22T23:04:48.996Z",
+      "url": "https://www.tabnews.com.br/GermanSparrow/divulgue-seu-projeto-open-source-aqui"
     },
     {
-      "id": "dcd969e7-3405-4cd8-a8da-b131a7cbaad5",
-      "title": "Pitch: M3D — Desenvolvi minha propria biblioteca grafica 2D e 3D em C/C++",
-      "slug": "m3d-desenvolvi-minha-propria-biblioteca-grafica-2d-e-3d-em-c-c",
-      "owner_username": "TemgDEV",
-      "source_url": "https://github.com/nicezinks/M3D-3D-Graphics-Library",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-11-28T13:40:35.887Z",
-      "url": "https://www.tabnews.com.br/TemgDEV/m3d-desenvolvi-minha-propria-biblioteca-grafica-2d-e-3d-em-c-c"
-    },
-    {
-      "id": "e07c91d0-89d4-4a48-aeb1-fca0972096cd",
-      "title": "Pitch: O que aprendi criando um sistema de publicação e login com salt:hash no Cloudflare Workers + D1 sem ser programador",
-      "slug": "pitch-o-que-aprendi-criando-um-sistema-de-publicacao-e-login-com-salthash-no-cloudflare-workers-d1-sem-ser-programador",
-      "owner_username": "Dream",
+      "id": "6ac5cded-28f4-4cf4-8dcf-1b8a9dc67126",
+      "title": "Ser proativo é algo ruim. Foi isso que escutei",
+      "slug": "ser-proativo-e-algo-ruim-foi-isso-que-escutei",
+      "owner_username": "UsuarioM",
       "source_url": null,
-      "tabcoins": 5,
-      "children_deep_count": 2,
-      "published_at": "2026-11-26T23:10:06.776Z",
-      "url": "https://www.tabnews.com.br/Dream/pitch-o-que-aprendi-criando-um-sistema-de-publicacao-e-login-com-salthash-no-cloudflare-workers-d1-sem-ser-programador"
-    },
-    {
-      "id": "cb45db60-3c4e-4df7-ba86-2440350d4d37",
-      "title": "Fiz um bot que lê os grupos de promoção do Telegram por mim, e o que aprendi colocando no ar sozinho.",
-      "slug": "fiz-um-bot-que-le-os-grupos-de-promocao-do-telegram-por-mim-e-o-que-aprendi-colocando-no-ar-sozinho",
-      "owner_username": "devcadu",
-      "source_url": null,
-      "tabcoins": 4,
-      "children_deep_count": 8,
-      "published_at": "2026-11-25T21:34:41.361Z",
-      "url": "https://www.tabnews.com.br/devcadu/fiz-um-bot-que-le-os-grupos-de-promocao-do-telegram-por-mim-e-o-que-aprendi-colocando-no-ar-sozinho"
-    },
-    {
-      "id": "81fe1a42-112f-4814-a3a3-5fb468c85372",
-      "title": "Frase Todo Dia, parte 2: coins, loja pro cachorro e um gráfico pra ver se você está melhorando",
-      "slug": "frase-todo-dia-parte-2-coins-loja-pro-cachorro-e-um-grafico-pra-ver-se-voce-esta-melhorando",
-      "owner_username": "xandymelodev",
-      "source_url": null,
-      "tabcoins": 4,
-      "children_deep_count": 2,
-      "published_at": "2026-11-25T22:37:14.060Z",
-      "url": "https://www.tabnews.com.br/xandymelodev/frase-todo-dia-parte-2-coins-loja-pro-cachorro-e-um-grafico-pra-ver-se-voce-esta-melhorando"
+      "tabcoins": 7,
+      "children_deep_count": 11,
+      "published_at": "2026-11-25T11:50:41.964Z",
+      "url": "https://www.tabnews.com.br/UsuarioM/ser-proativo-e-algo-ruim-foi-isso-que-escutei"
     }
   ]
 }
