@@ -1,16 +1,60 @@
 {
-  "updated_at": "2026-11-30T21:49:25.745Z",
+  "updated_at": "2026-12-02T06:23:32.268Z",
   "posts": [
     {
-      "id": "880a9ea6-7b90-45b4-9bcb-421ea93eafca",
-      "title": "O abismo entre o hype apocalíptico da IA e a realidade da engenharia em produção",
-      "slug": "o-abismo-entre-o-hype-apocaliptico-da-ia-e-a-realidade-da-engenharia-em-producao",
-      "owner_username": "semk",
-      "source_url": "https://qodaverso.substack.com/p/o-abismo-entre-o-hype-apocaliptico",
-      "tabcoins": 3,
-      "children_deep_count": 5,
-      "published_at": "2026-11-30T12:48:06.685Z",
-      "url": "https://www.tabnews.com.br/semk/o-abismo-entre-o-hype-apocaliptico-da-ia-e-a-realidade-da-engenharia-em-producao"
+      "id": "27fc5bf8-d00e-4ecc-8807-0e44c020ac82",
+      "title": "As vezes abro o TabNews e tenho vontade de chorar",
+      "slug": "as-vezes-abro-o-tabnews-e-tenho-vontade-de-chorar",
+      "owner_username": "josehypado",
+      "source_url": null,
+      "tabcoins": 6,
+      "children_deep_count": 6,
+      "published_at": "2026-12-01T22:17:26.316Z",
+      "url": "https://www.tabnews.com.br/josehypado/as-vezes-abro-o-tabnews-e-tenho-vontade-de-chorar"
+    },
+    {
+      "id": "23718d2c-6b25-4467-bb6c-7252c47b7f35",
+      "title": "LuaRocks atrás de um proxy: por que HTTPS_PROXY em maiúsculas é ignorado, o papel do no_proxy e o wget como downloader",
+      "slug": "luarocks-atras-de-um-proxy-por-que-https-proxy-em-maiusculas-e-ignorado-o-papel-do-no-proxy-e-o-wget-como-downloader",
+      "owner_username": "leolinflaship",
+      "source_url": "https://www.flaship.com",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-02T05:30:44.546Z",
+      "url": "https://www.tabnews.com.br/leolinflaship/luarocks-atras-de-um-proxy-por-que-https-proxy-em-maiusculas-e-ignorado-o-papel-do-no-proxy-e-o-wget-como-downloader"
+    },
+    {
+      "id": "510ddee9-3277-4a58-a043-45506fd69803",
+      "title": "Engine44 novo upgrade",
+      "slug": "engine44-novo-upgrade",
+      "owner_username": "Engine44Studio44",
+      "source_url": "https://exact-screenshot-green.vercel.app/auth",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-02T04:22:41.781Z",
+      "url": "https://www.tabnews.com.br/Engine44Studio44/engine44-novo-upgrade"
+    },
+    {
+      "id": "8708b199-60e7-4edb-a655-055335469b0f",
+      "title": "A lista que a gente nunca terminava no grupo",
+      "slug": "a-lista-que-a-gente-nunca-terminava-no-grupo",
+      "owner_username": "ritanovaes",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-02T03:23:11.842Z",
+      "url": "https://www.tabnews.com.br/ritanovaes/a-lista-que-a-gente-nunca-terminava-no-grupo"
+    },
+    {
+      "id": "6e168330-e513-4746-89c5-5e861260849b",
+      "title": "O que 20 nomes .com mostraram sobre expired, deleted e dropped",
+      "slug": "o-que-20-nomes-com-mostraram-sobre-expired-deleted-e-dropped",
+      "owner_username": "karmadomains",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-02T02:20:50.632Z",
+      "url": "https://www.tabnews.com.br/karmadomains/o-que-20-nomes-com-mostraram-sobre-expired-deleted-e-dropped"
     },
     {
       "id": "ae16257c-6778-4b6b-b14d-77072226620e",
@@ -18,10 +62,21 @@
       "slug": "primeiros-passos-de-seguranca-numa-vps-ubuntu-24-04",
       "owner_username": "fernandochagas",
       "source_url": "https://nuvits.net/blog/seguranca-vps-ubuntu-24-04",
-      "tabcoins": 4,
-      "children_deep_count": 3,
+      "tabcoins": 13,
+      "children_deep_count": 13,
       "published_at": "2026-11-30T15:40:11.919Z",
       "url": "https://www.tabnews.com.br/fernandochagas/primeiros-passos-de-seguranca-numa-vps-ubuntu-24-04"
+    },
+    {
+      "id": "880a9ea6-7b90-45b4-9bcb-421ea93eafca",
+      "title": "O abismo entre o hype apocalíptico da IA e a realidade da engenharia em produção",
+      "slug": "o-abismo-entre-o-hype-apocaliptico-da-ia-e-a-realidade-da-engenharia-em-producao",
+      "owner_username": "semk",
+      "source_url": "https://qodaverso.substack.com/p/o-abismo-entre-o-hype-apocaliptico",
+      "tabcoins": 5,
+      "children_deep_count": 11,
+      "published_at": "2026-11-30T12:48:06.685Z",
+      "url": "https://www.tabnews.com.br/semk/o-abismo-entre-o-hype-apocaliptico-da-ia-e-a-realidade-da-engenharia-em-producao"
     },
     {
       "id": "294afcab-dd7b-4739-ae74-4bb6a8b159a4",
@@ -29,87 +84,32 @@
       "slug": "os-testes-passam-mas-ainda-existe-um-medo-pra-mergear",
       "owner_username": "guilhermemichels",
       "source_url": "https://medium.com/bix-tecnologia/confian%C3%A7a-em-agentes-de-c%C3%B3digo-da-revis%C3%A3o-linha-por-linha-ao-agente-que-verifica-o-pr%C3%B3prio-trabalho-83616c2aa2b4",
-      "tabcoins": 3,
+      "tabcoins": 5,
       "children_deep_count": 5,
       "published_at": "2026-11-30T13:20:31.811Z",
       "url": "https://www.tabnews.com.br/guilhermemichels/os-testes-passam-mas-ainda-existe-um-medo-pra-mergear"
     },
     {
-      "id": "433596a8-d6e1-4f0a-b5fa-3de8b42e3994",
-      "title": "Pitch: Fiz um cartório que zoa o seu GitHub (e ele me reprovou)",
-      "slug": "fiz-um-cartorio-que-zoa-o-seu-github-e-ele-me-reprovou",
-      "owner_username": "lucaspdp",
-      "source_url": "https://github.com/lucaspdp/zoeirometro",
-      "tabcoins": 2,
-      "children_deep_count": 0,
-      "published_at": "2026-11-30T18:44:37.257Z",
-      "url": "https://www.tabnews.com.br/lucaspdp/fiz-um-cartorio-que-zoa-o-seu-github-e-ele-me-reprovou"
-    },
-    {
-      "id": "bee87193-55a3-402b-997d-ad41b6de2b8e",
-      "title": "Contei autor-dia por pessoa em 14 meses de um repositório “com equipe dedicada”: 1,9 dia por semana e 58% depois das 20h",
-      "slug": "contei-autor-dia-por-pessoa-em-14-meses-de-um-repositorio-com-equipe-dedicada-1-9-dia-por-semana-e-58-por-cento-depois-das-20h",
-      "owner_username": "revinsoftware",
+      "id": "a0e2299e-304e-4d42-839c-9bbbfeedc203",
+      "title": "Divulgue seu projeto Open Source aqui.",
+      "slug": "divulgue-seu-projeto-open-source-aqui",
+      "owner_username": "GermanSparrow",
       "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-11-30T21:31:05.207Z",
-      "url": "https://www.tabnews.com.br/revinsoftware/contei-autor-dia-por-pessoa-em-14-meses-de-um-repositorio-com-equipe-dedicada-1-9-dia-por-semana-e-58-por-cento-depois-das-20h"
+      "tabcoins": 10,
+      "children_deep_count": 18,
+      "published_at": "2026-11-22T23:04:48.996Z",
+      "url": "https://www.tabnews.com.br/GermanSparrow/divulgue-seu-projeto-open-source-aqui"
     },
     {
-      "id": "04dba38c-7907-40b0-9848-f614f23c408b",
-      "title": "Como funciona o PIX copia e cola por dentro (e uma biblioteca Python para gerar o seu)",
-      "slug": "como-funciona-o-pix-copia-e-cola-por-dentro-e-uma-biblioteca-python-para-gerar-o-seu",
-      "owner_username": "clauwebmartins",
+      "id": "6ac5cded-28f4-4cf4-8dcf-1b8a9dc67126",
+      "title": "Ser proativo é algo ruim. Foi isso que escutei",
+      "slug": "ser-proativo-e-algo-ruim-foi-isso-que-escutei",
+      "owner_username": "UsuarioM",
       "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-11-30T21:10:39.408Z",
-      "url": "https://www.tabnews.com.br/clauwebmartins/como-funciona-o-pix-copia-e-cola-por-dentro-e-uma-biblioteca-python-para-gerar-o-seu"
-    },
-    {
-      "id": "fd6637ca-e22d-48b4-8fc8-aff02bd5d4fd",
-      "title": "Pitch: Criei o Cubebot: uma plataforma self-hosted para agentes de IA que vivem no seu servidor",
-      "slug": "criei-o-cubebot-uma-plataforma-self-hosted-para-agentes-de-ia-que-vivem-no-seu-servidor",
-      "owner_username": "VictorBona",
-      "source_url": "https://github.com/vicotrbb/cubebot",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-11-30T19:15:15.527Z",
-      "url": "https://www.tabnews.com.br/VictorBona/criei-o-cubebot-uma-plataforma-self-hosted-para-agentes-de-ia-que-vivem-no-seu-servidor"
-    },
-    {
-      "id": "1f5b45cb-60d4-4f6d-816d-b9e9e9ae70ee",
-      "title": "Uma página que otimiza EPUB no navegador, com um motor em Rust compilado pra WebAssembly",
-      "slug": "uma-pagina-que-otimiza-epub-no-navegador-com-um-motor-em-rust-compilado-pra-webassembly",
-      "owner_username": "salinas",
-      "source_url": null,
-      "tabcoins": 9,
-      "children_deep_count": 2,
-      "published_at": "2026-11-27T21:41:44.581Z",
-      "url": "https://www.tabnews.com.br/salinas/uma-pagina-que-otimiza-epub-no-navegador-com-um-motor-em-rust-compilado-pra-webassembly"
-    },
-    {
-      "id": "3c5d7b9e-46f6-4260-935a-7161cb402167",
-      "title": "🔍 GTA 6: Como jogos coletam dados, a origem do boato no X e o mercado de Data Brokers",
-      "slug": "gta-6-como-jogos-coletam-dados-a-origem-do-boato-no-x-e-o-mercado-de-data-brokers",
-      "owner_username": "MrJ",
-      "source_url": "https://youtu.be/NTVlWYXjUHE",
-      "tabcoins": 4,
-      "children_deep_count": 1,
-      "published_at": "2026-11-27T21:55:19.392Z",
-      "url": "https://www.tabnews.com.br/MrJ/gta-6-como-jogos-coletam-dados-a-origem-do-boato-no-x-e-o-mercado-de-data-brokers"
-    },
-    {
-      "id": "57583507-aab6-48d8-b485-715b7de6635b",
-      "title": "Fiz um emissor de NFS-e gratuito (padrão nacional) com núcleo em Rust e tela em Flutter",
-      "slug": "fiz-um-emissor-de-nfs-e-gratuito-padrao-nacional-com-nucleo-em-rust-e-tela-em-flutter",
-      "owner_username": "williamlala",
-      "source_url": "https://github.com/williamlala/baiacu-nfse",
-      "tabcoins": 15,
-      "children_deep_count": 30,
-      "published_at": "2026-11-14T19:47:35.692Z",
-      "url": "https://www.tabnews.com.br/williamlala/fiz-um-emissor-de-nfs-e-gratuito-padrao-nacional-com-nucleo-em-rust-e-tela-em-flutter"
+      "tabcoins": 7,
+      "children_deep_count": 11,
+      "published_at": "2026-11-25T11:50:41.964Z",
+      "url": "https://www.tabnews.com.br/UsuarioM/ser-proativo-e-algo-ruim-foi-isso-que-escutei"
     }
   ]
 }
