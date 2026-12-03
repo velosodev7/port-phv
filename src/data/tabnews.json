@@ -1,115 +1,115 @@
 {
-  "updated_at": "2026-12-02T06:23:32.268Z",
+  "updated_at": "2026-12-03T10:51:17.516Z",
   "posts": [
+    {
+      "id": "e8c1a482-1d95-46a8-b486-667a714bb99e",
+      "title": "A IA não transforma ninguém em desenvolvedor",
+      "slug": "a-ia-nao-transforma-ninguem-em-desenvolvedor",
+      "owner_username": "JoaoPster",
+      "source_url": "https://joaopster.com/pt/blog/ia-nao-transforma-ninguem-em-dev/",
+      "tabcoins": 7,
+      "children_deep_count": 4,
+      "published_at": "2026-12-02T12:57:52.874Z",
+      "url": "https://www.tabnews.com.br/JoaoPster/a-ia-nao-transforma-ninguem-em-desenvolvedor"
+    },
+    {
+      "id": "08407549-a132-4d82-a17b-9092d9d62306",
+      "title": "Fiz o checklist do RAG empresarial achando que 2 camadas bastavam, a LGPD quer 7",
+      "slug": "fiz-o-checklist-do-rag-empresarial-achando-que-2-camadas-bastavam-a-lgpd-quer-7",
+      "owner_username": "kenimo49",
+      "source_url": "https://kenimoto.dev/pt/blog/rag-empresarial-7-camadas-defesa-lgpd/",
+      "tabcoins": 7,
+      "children_deep_count": 2,
+      "published_at": "2026-12-02T12:00:03.979Z",
+      "url": "https://www.tabnews.com.br/kenimo49/fiz-o-checklist-do-rag-empresarial-achando-que-2-camadas-bastavam-a-lgpd-quer-7"
+    },
+    {
+      "id": "9470c9ef-0d51-48f9-8798-3fd1e7b52be9",
+      "title": "Criei o Trilha.tech: um mapa de estudos para quem trabalha ou quer trabalhar com tecnologia",
+      "slug": "criei-o-trilha-tech-um-mapa-de-estudos-para-quem-trabalha-ou-quer-trabalhar-com-tecnologia",
+      "owner_username": "aureliowozhiak",
+      "source_url": "https://trilha.tech/",
+      "tabcoins": 3,
+      "children_deep_count": 2,
+      "published_at": "2026-12-02T22:18:57.200Z",
+      "url": "https://www.tabnews.com.br/aureliowozhiak/criei-o-trilha-tech-um-mapa-de-estudos-para-quem-trabalha-ou-quer-trabalhar-com-tecnologia"
+    },
+    {
+      "id": "a1f42772-5954-4627-a719-62bc2619f86a",
+      "title": "Pitch: sou técnica de enfermagem, desempregada e estudante de ads cansei de preencher formulário de vaga e fiz uma extensão. O que eu aprendi com formulários \"iguais\" que nunca são iguais",
+      "slug": "sou-tecnica-de-enfermagem-desempregada-e-estudante-de-ads-cansei-de-preencher-formulario-de-vaga-e-fiz-uma-extensao-o-que-eu-aprendi-com-formularios-iguai",
+      "owner_username": "ilarie",
+      "source_url": null,
+      "tabcoins": 3,
+      "children_deep_count": 1,
+      "published_at": "2026-12-02T13:07:50.351Z",
+      "url": "https://www.tabnews.com.br/ilarie/sou-tecnica-de-enfermagem-desempregada-e-estudante-de-ads-cansei-de-preencher-formulario-de-vaga-e-fiz-uma-extensao-o-que-eu-aprendi-com-formularios-iguai"
+    },
+    {
+      "id": "d190fd7b-f941-4d9b-a45d-2aee258601eb",
+      "title": "Um cuidado ao reproduzir operações em um app Flutter offline",
+      "slug": "um-cuidado-ao-reproduzir-operacoes-em-um-app-flutter-offline",
+      "owner_username": "sipfern",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-03T09:53:04.135Z",
+      "url": "https://www.tabnews.com.br/sipfern/um-cuidado-ao-reproduzir-operacoes-em-um-app-flutter-offline"
+    },
+    {
+      "id": "88ca55fe-76de-43d8-8915-8e96ee10609f",
+      "title": "Testei três jeitos de usar IA no Bitrix24: chat, automação e Vibe Code",
+      "slug": "testei-tres-jeitos-de-usar-ia-no-bitrix24-chat-automacao-e-vibe-code",
+      "owner_username": "juliano82",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-03T09:45:44.416Z",
+      "url": "https://www.tabnews.com.br/juliano82/testei-tres-jeitos-de-usar-ia-no-bitrix24-chat-automacao-e-vibe-code"
+    },
+    {
+      "id": "32ebcce3-8afd-480b-99ff-9977e365a05a",
+      "title": "Pitch: Kaeso, um gateway de IA open source e self-hosted escrito em Rust (MIT)",
+      "slug": "pitch-kaeso-um-gateway-de-ia-open-source-e-self-hosted-escrito-em-rust-mit",
+      "owner_username": "kaesoapp",
+      "source_url": "https://kaeso.app",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-03T07:53:00.531Z",
+      "url": "https://www.tabnews.com.br/kaesoapp/pitch-kaeso-um-gateway-de-ia-open-source-e-self-hosted-escrito-em-rust-mit"
+    },
+    {
+      "id": "d31b9211-e5b6-4e4c-9f6e-5c887d58b60e",
+      "title": "Pitch: PlayHub 9988 — jogos HTML5 no navegador em quatro idiomas, com URL própria para cada língua",
+      "slug": "pitch-playhub-9988-jogos-html5-no-navegador-em-quatro-idiomas-com-url-propria-para-cada-lingua",
+      "owner_username": "5677play",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-03T03:40:26.367Z",
+      "url": "https://www.tabnews.com.br/5677play/pitch-playhub-9988-jogos-html5-no-navegador-em-quatro-idiomas-com-url-propria-para-cada-lingua"
+    },
+    {
+      "id": "ab856bb4-3e95-4f97-afe2-6a0a69a2b25b",
+      "title": "O Copilot vai descontinuar modelos: teste a troca no seu repositório",
+      "slug": "o-copilot-vai-descontinuar-modelos-teste-a-troca-no-seu-repositorio",
+      "owner_username": "Centelha",
+      "source_url": null,
+      "tabcoins": 4,
+      "children_deep_count": 2,
+      "published_at": "2026-12-01T22:48:23.446Z",
+      "url": "https://www.tabnews.com.br/Centelha/o-copilot-vai-descontinuar-modelos-teste-a-troca-no-seu-repositorio"
+    },
     {
       "id": "27fc5bf8-d00e-4ecc-8807-0e44c020ac82",
       "title": "As vezes abro o TabNews e tenho vontade de chorar",
       "slug": "as-vezes-abro-o-tabnews-e-tenho-vontade-de-chorar",
       "owner_username": "josehypado",
       "source_url": null,
-      "tabcoins": 6,
-      "children_deep_count": 6,
+      "tabcoins": 14,
+      "children_deep_count": 29,
       "published_at": "2026-12-01T22:17:26.316Z",
       "url": "https://www.tabnews.com.br/josehypado/as-vezes-abro-o-tabnews-e-tenho-vontade-de-chorar"
-    },
-    {
-      "id": "23718d2c-6b25-4467-bb6c-7252c47b7f35",
-      "title": "LuaRocks atrás de um proxy: por que HTTPS_PROXY em maiúsculas é ignorado, o papel do no_proxy e o wget como downloader",
-      "slug": "luarocks-atras-de-um-proxy-por-que-https-proxy-em-maiusculas-e-ignorado-o-papel-do-no-proxy-e-o-wget-como-downloader",
-      "owner_username": "leolinflaship",
-      "source_url": "https://www.flaship.com",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-02T05:30:44.546Z",
-      "url": "https://www.tabnews.com.br/leolinflaship/luarocks-atras-de-um-proxy-por-que-https-proxy-em-maiusculas-e-ignorado-o-papel-do-no-proxy-e-o-wget-como-downloader"
-    },
-    {
-      "id": "510ddee9-3277-4a58-a043-45506fd69803",
-      "title": "Engine44 novo upgrade",
-      "slug": "engine44-novo-upgrade",
-      "owner_username": "Engine44Studio44",
-      "source_url": "https://exact-screenshot-green.vercel.app/auth",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-02T04:22:41.781Z",
-      "url": "https://www.tabnews.com.br/Engine44Studio44/engine44-novo-upgrade"
-    },
-    {
-      "id": "8708b199-60e7-4edb-a655-055335469b0f",
-      "title": "A lista que a gente nunca terminava no grupo",
-      "slug": "a-lista-que-a-gente-nunca-terminava-no-grupo",
-      "owner_username": "ritanovaes",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-02T03:23:11.842Z",
-      "url": "https://www.tabnews.com.br/ritanovaes/a-lista-que-a-gente-nunca-terminava-no-grupo"
-    },
-    {
-      "id": "6e168330-e513-4746-89c5-5e861260849b",
-      "title": "O que 20 nomes .com mostraram sobre expired, deleted e dropped",
-      "slug": "o-que-20-nomes-com-mostraram-sobre-expired-deleted-e-dropped",
-      "owner_username": "karmadomains",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-02T02:20:50.632Z",
-      "url": "https://www.tabnews.com.br/karmadomains/o-que-20-nomes-com-mostraram-sobre-expired-deleted-e-dropped"
-    },
-    {
-      "id": "ae16257c-6778-4b6b-b14d-77072226620e",
-      "title": "Primeiros passos de segurança numa VPS Ubuntu 24.04",
-      "slug": "primeiros-passos-de-seguranca-numa-vps-ubuntu-24-04",
-      "owner_username": "fernandochagas",
-      "source_url": "https://nuvits.net/blog/seguranca-vps-ubuntu-24-04",
-      "tabcoins": 13,
-      "children_deep_count": 13,
-      "published_at": "2026-11-30T15:40:11.919Z",
-      "url": "https://www.tabnews.com.br/fernandochagas/primeiros-passos-de-seguranca-numa-vps-ubuntu-24-04"
-    },
-    {
-      "id": "880a9ea6-7b90-45b4-9bcb-421ea93eafca",
-      "title": "O abismo entre o hype apocalíptico da IA e a realidade da engenharia em produção",
-      "slug": "o-abismo-entre-o-hype-apocaliptico-da-ia-e-a-realidade-da-engenharia-em-producao",
-      "owner_username": "semk",
-      "source_url": "https://qodaverso.substack.com/p/o-abismo-entre-o-hype-apocaliptico",
-      "tabcoins": 5,
-      "children_deep_count": 11,
-      "published_at": "2026-11-30T12:48:06.685Z",
-      "url": "https://www.tabnews.com.br/semk/o-abismo-entre-o-hype-apocaliptico-da-ia-e-a-realidade-da-engenharia-em-producao"
-    },
-    {
-      "id": "294afcab-dd7b-4739-ae74-4bb6a8b159a4",
-      "title": "Os testes passam mas ainda existe um \"medo\" pra mergear",
-      "slug": "os-testes-passam-mas-ainda-existe-um-medo-pra-mergear",
-      "owner_username": "guilhermemichels",
-      "source_url": "https://medium.com/bix-tecnologia/confian%C3%A7a-em-agentes-de-c%C3%B3digo-da-revis%C3%A3o-linha-por-linha-ao-agente-que-verifica-o-pr%C3%B3prio-trabalho-83616c2aa2b4",
-      "tabcoins": 5,
-      "children_deep_count": 5,
-      "published_at": "2026-11-30T13:20:31.811Z",
-      "url": "https://www.tabnews.com.br/guilhermemichels/os-testes-passam-mas-ainda-existe-um-medo-pra-mergear"
-    },
-    {
-      "id": "a0e2299e-304e-4d42-839c-9bbbfeedc203",
-      "title": "Divulgue seu projeto Open Source aqui.",
-      "slug": "divulgue-seu-projeto-open-source-aqui",
-      "owner_username": "GermanSparrow",
-      "source_url": null,
-      "tabcoins": 10,
-      "children_deep_count": 18,
-      "published_at": "2026-11-22T23:04:48.996Z",
-      "url": "https://www.tabnews.com.br/GermanSparrow/divulgue-seu-projeto-open-source-aqui"
-    },
-    {
-      "id": "6ac5cded-28f4-4cf4-8dcf-1b8a9dc67126",
-      "title": "Ser proativo é algo ruim. Foi isso que escutei",
-      "slug": "ser-proativo-e-algo-ruim-foi-isso-que-escutei",
-      "owner_username": "UsuarioM",
-      "source_url": null,
-      "tabcoins": 7,
-      "children_deep_count": 11,
-      "published_at": "2026-11-25T11:50:41.964Z",
-      "url": "https://www.tabnews.com.br/UsuarioM/ser-proativo-e-algo-ruim-foi-isso-que-escutei"
     }
   ]
 }
