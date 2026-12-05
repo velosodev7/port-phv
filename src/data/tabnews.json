@@ -1,38 +1,16 @@
 {
-  "updated_at": "2026-12-04T17:33:43.353Z",
+  "updated_at": "2026-12-05T17:37:17.891Z",
   "posts": [
-    {
-      "id": "9df8198c-c35a-4d4d-9d9c-3a68dfef8743",
-      "title": "Meu amigo me mandou um link de golpe no WhatsApp e eu segui a trilha...",
-      "slug": "meu-amigo-me-mandou-um-link-de-golpe-no-whatsapp-e-eu-segui-a-trilha",
-      "owner_username": "IgorGiamoniano",
-      "source_url": "https://coisadedevacademy.com.br/golpe-coca-cola-whatsapp/",
-      "tabcoins": 8,
-      "children_deep_count": 4,
-      "published_at": "2026-12-04T02:09:42.489Z",
-      "url": "https://www.tabnews.com.br/IgorGiamoniano/meu-amigo-me-mandou-um-link-de-golpe-no-whatsapp-e-eu-segui-a-trilha"
-    },
     {
       "id": "1bf7c7fa-1445-4c18-8819-686c59843244",
       "title": "Anthropic quebrou o RSA-2048? O que realmente aconteceu (e por que a internet não vai acabar hoje)",
       "slug": "anthropic-quebrou-o-rsa-2048-o-que-realmente-aconteceu-e-por-que-a-internet-nao-vai-acabar-hoje",
       "owner_username": "semk",
       "source_url": "https://qodaverso.substack.com/p/a-anthropic-quebrou-a-criptografia",
-      "tabcoins": 7,
-      "children_deep_count": 1,
+      "tabcoins": 13,
+      "children_deep_count": 3,
       "published_at": "2026-12-04T08:22:17.672Z",
       "url": "https://www.tabnews.com.br/semk/anthropic-quebrou-o-rsa-2048-o-que-realmente-aconteceu-e-por-que-a-internet-nao-vai-acabar-hoje"
-    },
-    {
-      "id": "35c82046-4459-4c13-9b5f-34aee65ab25d",
-      "title": "Claude Code auto mode: 1 dia só o Bash travou",
-      "slug": "claude-code-auto-mode-1-dia-so-o-bash-travou",
-      "owner_username": "kenimo49",
-      "source_url": "https://kenimoto.dev/pt/blog/claude-code-auto-mode-classifier-fail-open-pt/",
-      "tabcoins": 4,
-      "children_deep_count": 1,
-      "published_at": "2026-12-04T12:00:04.279Z",
-      "url": "https://www.tabnews.com.br/kenimo49/claude-code-auto-mode-1-dia-so-o-bash-travou"
     },
     {
       "id": "fd0bd688-4195-4d15-88f7-5672b862bffc",
@@ -40,76 +18,98 @@
       "slug": "como-rodei-5-modelos-de-ia-na-mesma-gpu-l4-sem-pytorch-100-por-cento-onnx-llama-cpp-e-derrubei-o-custo-de-r-55-h-para-us-1-12-h",
       "owner_username": "lkt226",
       "source_url": null,
-      "tabcoins": 3,
-      "children_deep_count": 2,
+      "tabcoins": 8,
+      "children_deep_count": 6,
       "published_at": "2026-12-04T11:59:56.721Z",
       "url": "https://www.tabnews.com.br/lkt226/como-rodei-5-modelos-de-ia-na-mesma-gpu-l4-sem-pytorch-100-por-cento-onnx-llama-cpp-e-derrubei-o-custo-de-r-55-h-para-us-1-12-h"
     },
     {
-      "id": "c7a2d82b-4d89-4880-ab6b-10824b37dd00",
-      "title": "Checklist de segurança para apps feitos com IA (Lovable, Bolt, Cursor) com Supabase: 10 itens antes de ir para produção",
-      "slug": "checklist-de-seguranca-para-apps-feitos-com-ia-lovable-bolt-cursor-com-supabase-10-itens-antes-de-ir-para-producao",
-      "owner_username": "launchlatam",
-      "source_url": "https://supabase.com/docs/guides/database/postgres/row-level-security",
+      "id": "4d3066fe-e027-4f76-8b45-e129ca5de40a",
+      "title": "[Dúvida simples] É só hype meu ou devo continuar?",
+      "slug": "duvida-simples-e-so-hype-meu-ou-devo-continuar",
+      "owner_username": "umRuivo",
+      "source_url": null,
+      "tabcoins": 4,
+      "children_deep_count": 18,
+      "published_at": "2026-12-04T22:34:31.477Z",
+      "url": "https://www.tabnews.com.br/umRuivo/duvida-simples-e-so-hype-meu-ou-devo-continuar"
+    },
+    {
+      "id": "3ecc418b-6810-448c-a0bb-371791d63c26",
+      "title": "Como instalar o RustFS (S3) com Docker e Caddy numa VPS",
+      "slug": "como-instalar-o-rustfs-s3-com-docker-e-caddy-numa-vps",
+      "owner_username": "fernandochagas",
+      "source_url": "https://nuvits.net/blog/como-instalar-rustfs-s3-docker-caddy-vps",
+      "tabcoins": 4,
+      "children_deep_count": 1,
+      "published_at": "2026-12-05T13:49:13.007Z",
+      "url": "https://www.tabnews.com.br/fernandochagas/como-instalar-o-rustfs-s3-com-docker-e-caddy-numa-vps"
+    },
+    {
+      "id": "06a5261a-d5ce-4d8f-a4f9-efce868bc886",
+      "title": "O erro que derrubou meu banco em produção (e o checklist que nasceu dele)",
+      "slug": "o-erro-que-derrubou-meu-banco-em-producao-e-o-checklist-que-nasceu-dele",
+      "owner_username": "diogocostadev",
+      "source_url": "https://diogocosta.dev/blog/erro-que-derrubou-meu-banco-em-producao",
+      "tabcoins": 4,
+      "children_deep_count": 1,
+      "published_at": "2026-12-05T13:30:28.936Z",
+      "url": "https://www.tabnews.com.br/diogocostadev/o-erro-que-derrubou-meu-banco-em-producao-e-o-checklist-que-nasceu-dele"
+    },
+    {
+      "id": "8e079538-11a9-4c2d-a93e-f36f5c35fef8",
+      "title": "O relógio do dado: por onde começar a migração pós-quântica",
+      "slug": "o-relogio-do-dado-por-onde-comecar-a-migracao-pos-quantica",
+      "owner_username": "Tomaz",
+      "source_url": "https://www.linkedin.com/pulse/o-rel%25C3%25B3gio-do-dado-por-onde-come%25C3%25A7ar-migra%25C3%25A7%25C3%25A3o-yago-tomaz-hztze/",
+      "tabcoins": 4,
+      "children_deep_count": 1,
+      "published_at": "2026-12-05T12:59:26.983Z",
+      "url": "https://www.tabnews.com.br/Tomaz/o-relogio-do-dado-por-onde-comecar-a-migracao-pos-quantica"
+    },
+    {
+      "id": "9b262f82-d80d-4c35-bcd6-edadd76b0b62",
+      "title": "A IA do Mercosul tentou apagar uma cadeira da foto oficial e colocou um bigode no chanceler Mauro Vieira",
+      "slug": "a-ia-do-mercosul-tentou-apagar-uma-cadeira-da-foto-oficial-e-colocou-um-bigode-no-chanceler-mauro-vieira",
+      "owner_username": "CacaDEia",
+      "source_url": "https://www.brasilagro.com.br/conteudo/mercosul-lamenta-foto-de-chanceler-brasileiro-com-bigode-feito-por-ia.html",
+      "tabcoins": 4,
+      "children_deep_count": 3,
+      "published_at": "2026-12-05T00:15:07.930Z",
+      "url": "https://www.tabnews.com.br/CacaDEia/a-ia-do-mercosul-tentou-apagar-uma-cadeira-da-foto-oficial-e-colocou-um-bigode-no-chanceler-mauro-vieira"
+    },
+    {
+      "id": "f00b8dc8-5f64-4e40-ae28-c22cc61fe028",
+      "title": "O .NET 8 saiu de suporte: o que eu migrei para o .NET 10 e o que quebrou",
+      "slug": "o-net-8-saiu-de-suporte-o-que-eu-migrei-para-o-net-10-e-o-que-quebrou",
+      "owner_username": "diogocostadev",
+      "source_url": "https://diogocosta.dev/blog/dotnet-8-fim-do-suporte-migracao-dotnet-10",
       "tabcoins": 3,
       "children_deep_count": 1,
-      "published_at": "2026-12-04T02:53:18.822Z",
-      "url": "https://www.tabnews.com.br/launchlatam/checklist-de-seguranca-para-apps-feitos-com-ia-lovable-bolt-cursor-com-supabase-10-itens-antes-de-ir-para-producao"
+      "published_at": "2026-12-05T13:27:58.669Z",
+      "url": "https://www.tabnews.com.br/diogocostadev/o-net-8-saiu-de-suporte-o-que-eu-migrei-para-o-net-10-e-o-que-quebrou"
     },
     {
-      "id": "076f0588-75c1-4c76-b80b-7cc4eafc9ca5",
-      "title": "Decifrei o protocolo Bluetooth do meu fone QCY e fiz um app aberto para controlá-lo no Windows",
-      "slug": "decifrei-o-protocolo-bluetooth-do-meu-fone-qcy-e-fiz-um-app-aberto-para-controla-lo-no-windows",
-      "owner_username": "BernardinoJC",
+      "id": "172c4437-94d5-4432-8e3d-1fc284903f75",
+      "title": "Testei Laravel em PHP, Rust e Go",
+      "slug": "testei-laravel-em-php-rust-e-go",
+      "owner_username": "beerandcode",
+      "source_url": "https://blog.beerandcode.com.br/noticias/laravel-rust-laravel-go?utm_source=tabnews&utm_medium=referral",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-05T16:41:38.239Z",
+      "url": "https://www.tabnews.com.br/beerandcode/testei-laravel-em-php-rust-e-go"
+    },
+    {
+      "id": "e6b1a4ec-a3d2-4ead-a249-8c258f130aae",
+      "title": "Eu estou sendo PERSEGUIDO e a moderação do TabNews não faz nada!",
+      "slug": "eu-estou-sendo-perseguido-e-a-moderacao-do-tabnews-nao-faz-nada",
+      "owner_username": "Silva97",
       "source_url": null,
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-04T16:43:15.693Z",
-      "url": "https://www.tabnews.com.br/BernardinoJC/decifrei-o-protocolo-bluetooth-do-meu-fone-qcy-e-fiz-um-app-aberto-para-controla-lo-no-windows"
-    },
-    {
-      "id": "adb2fd7f-5b95-4069-9cc1-a220008ca11c",
-      "title": "Pitch: Radarnite, histórico da loja do Fortnite com uma estimativa de volta dos itens",
-      "slug": "pitch-radarnite-historico-da-loja-do-fortnite-com-uma-estimativa-de-volta-dos-itens",
-      "owner_username": "radarnite",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-04T16:04:57.364Z",
-      "url": "https://www.tabnews.com.br/radarnite/pitch-radarnite-historico-da-loja-do-fortnite-com-uma-estimativa-de-volta-dos-itens"
-    },
-    {
-      "id": "05225b67-821f-4542-acfd-fd58aefbc2ee",
-      "title": "DROP Code vs. Vibe Coding: por que eles não são rivais?",
-      "slug": "drop-code-vs-vibe-coding-por-que-eles-nao-sao-rivais",
-      "owner_username": "GermanSparrow",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-04T16:04:33.560Z",
-      "url": "https://www.tabnews.com.br/GermanSparrow/drop-code-vs-vibe-coding-por-que-eles-nao-sao-rivais"
-    },
-    {
-      "id": "8cf12434-fb9b-42e9-9e4c-422d16b1bc9b",
-      "title": "30 dias de tráfego real em APIs de IA multimodal: por que failover salva 90,6% das imagens mas só 39,3% dos vídeos",
-      "slug": "30-dias-de-trafego-real-em-apis-de-ia-multimodal-por-que-failover-salva-90-6-por-cento-das-imagens-mas-so-39-3-por-cento-dos-videos",
-      "owner_username": "apimodels",
-      "source_url": "https://apimodels.app/reliability",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-04T15:41:32.187Z",
-      "url": "https://www.tabnews.com.br/apimodels/30-dias-de-trafego-real-em-apis-de-ia-multimodal-por-que-failover-salva-90-6-por-cento-das-imagens-mas-so-39-3-por-cento-dos-videos"
-    },
-    {
-      "id": "27fc5bf8-d00e-4ecc-8807-0e44c020ac82",
-      "title": "As vezes abro o TabNews e tenho vontade de chorar",
-      "slug": "as-vezes-abro-o-tabnews-e-tenho-vontade-de-chorar",
-      "owner_username": "josehypado",
-      "source_url": null,
-      "tabcoins": 18,
-      "children_deep_count": 28,
-      "published_at": "2026-12-01T22:17:26.316Z",
-      "url": "https://www.tabnews.com.br/josehypado/as-vezes-abro-o-tabnews-e-tenho-vontade-de-chorar"
+      "published_at": "2026-12-05T16:20:54.400Z",
+      "url": "https://www.tabnews.com.br/Silva97/eu-estou-sendo-perseguido-e-a-moderacao-do-tabnews-nao-faz-nada"
     }
   ]
 }
