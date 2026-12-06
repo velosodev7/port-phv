@@ -1,38 +1,71 @@
 {
-  "updated_at": "2026-12-05T17:37:17.891Z",
+  "updated_at": "2026-12-06T17:34:40.882Z",
   "posts": [
     {
-      "id": "1bf7c7fa-1445-4c18-8819-686c59843244",
-      "title": "Anthropic quebrou o RSA-2048? O que realmente aconteceu (e por que a internet não vai acabar hoje)",
-      "slug": "anthropic-quebrou-o-rsa-2048-o-que-realmente-aconteceu-e-por-que-a-internet-nao-vai-acabar-hoje",
-      "owner_username": "semk",
-      "source_url": "https://qodaverso.substack.com/p/a-anthropic-quebrou-a-criptografia",
-      "tabcoins": 13,
-      "children_deep_count": 3,
-      "published_at": "2026-12-04T08:22:17.672Z",
-      "url": "https://www.tabnews.com.br/semk/anthropic-quebrou-o-rsa-2048-o-que-realmente-aconteceu-e-por-que-a-internet-nao-vai-acabar-hoje"
+      "id": "3148732c-8b3a-47df-b663-845f566b6834",
+      "title": "RAG Local com Embeddings BGE e ChromaDB: Como Consultar Manuais e Documentos Técnicos 100% Offline",
+      "slug": "rag-local-com-embeddings-bge-e-chromadb-como-consultar-manuais-e-documentos-tecnicos-100-por-cento-offline",
+      "owner_username": "EvandroCarvalho",
+      "source_url": "https://sentinel.vexisone.com/inteligencia-artificial/rag-local-embeddings-bge-chromadb-offline-2026",
+      "tabcoins": 7,
+      "children_deep_count": 2,
+      "published_at": "2026-12-05T18:18:27.605Z",
+      "url": "https://www.tabnews.com.br/EvandroCarvalho/rag-local-com-embeddings-bge-e-chromadb-como-consultar-manuais-e-documentos-tecnicos-100-por-cento-offline"
     },
     {
-      "id": "fd0bd688-4195-4d15-88f7-5672b862bffc",
-      "title": "Como rodei 5 modelos de IA na mesma GPU L4 sem PyTorch (100% ONNX + llama.cpp) e derrubei o custo de R$ 55/h para US$ 1,12/h",
-      "slug": "como-rodei-5-modelos-de-ia-na-mesma-gpu-l4-sem-pytorch-100-por-cento-onnx-llama-cpp-e-derrubei-o-custo-de-r-55-h-para-us-1-12-h",
-      "owner_username": "lkt226",
+      "id": "9e7bb306-c05d-4022-85e5-0bc33edcd673",
+      "title": "Pitch: Preço FIPE — a Tabela FIPE em API aberta e o que aprendi servindo 11 mil páginas na borda",
+      "slug": "pitch-preco-fipe-a-tabela-fipe-em-api-aberta-e-o-que-aprendi-servindo-11-mil-paginas-na-borda",
+      "owner_username": "0xxdiego",
       "source_url": null,
-      "tabcoins": 8,
-      "children_deep_count": 6,
-      "published_at": "2026-12-04T11:59:56.721Z",
-      "url": "https://www.tabnews.com.br/lkt226/como-rodei-5-modelos-de-ia-na-mesma-gpu-l4-sem-pytorch-100-por-cento-onnx-llama-cpp-e-derrubei-o-custo-de-r-55-h-para-us-1-12-h"
+      "tabcoins": 2,
+      "children_deep_count": 1,
+      "published_at": "2026-12-06T13:49:00.874Z",
+      "url": "https://www.tabnews.com.br/0xxdiego/pitch-preco-fipe-a-tabela-fipe-em-api-aberta-e-o-que-aprendi-servindo-11-mil-paginas-na-borda"
     },
     {
-      "id": "4d3066fe-e027-4f76-8b45-e129ca5de40a",
-      "title": "[Dúvida simples] É só hype meu ou devo continuar?",
-      "slug": "duvida-simples-e-so-hype-meu-ou-devo-continuar",
-      "owner_username": "umRuivo",
+      "id": "59e744be-d8ee-46cf-9bbe-2d2c6ee0396a",
+      "title": "Desenvolvendo um ecossistema de computação tensorial heterogênea em C++",
+      "slug": "desenvolvendo-um-ecossistema-de-computacao-tensorial-heterogenea-em-c",
+      "owner_username": "salles",
       "source_url": null,
-      "tabcoins": 4,
-      "children_deep_count": 18,
-      "published_at": "2026-12-04T22:34:31.477Z",
-      "url": "https://www.tabnews.com.br/umRuivo/duvida-simples-e-so-hype-meu-ou-devo-continuar"
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-06T16:12:52.709Z",
+      "url": "https://www.tabnews.com.br/salles/desenvolvendo-um-ecossistema-de-computacao-tensorial-heterogenea-em-c"
+    },
+    {
+      "id": "b43f06b9-9aab-43f8-ab06-2dded12d12fc",
+      "title": "Como eu parei de configurar MCP, skills e memória quatro vezes (uma para cada agente)",
+      "slug": "como-eu-parei-de-configurar-mcp-skills-e-memoria-quatro-vezes-uma-para-cada-agente",
+      "owner_username": "andersonbrdev",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-06T14:51:36.903Z",
+      "url": "https://www.tabnews.com.br/andersonbrdev/como-eu-parei-de-configurar-mcp-skills-e-memoria-quatro-vezes-uma-para-cada-agente"
+    },
+    {
+      "id": "00a60402-0f59-4db4-9da3-ab37b97f1b0b",
+      "title": "Uma empresa de uma pessoa só, operada por agentes de IA: o que funciona e o que quebra",
+      "slug": "uma-empresa-de-uma-pessoa-so-operada-por-agentes-de-ia-o-que-funciona-e-o-que-quebra",
+      "owner_username": "diogocostadev",
+      "source_url": "https://diogocosta.dev/blog/empresa-de-uma-pessoa-operada-por-agentes",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-06T13:29:52.059Z",
+      "url": "https://www.tabnews.com.br/diogocostadev/uma-empresa-de-uma-pessoa-so-operada-por-agentes-de-ia-o-que-funciona-e-o-que-quebra"
+    },
+    {
+      "id": "f032a23b-4ac5-4712-82fd-47514ed8aa16",
+      "title": "Assembly x86 (32 bits / NASM): Linkedição estática e ajustes finais dos módulos (call/ret)",
+      "slug": "assembly-x86-32-bits-nasm-linkedicao-estatica-e-ajustes-finais-dos-modulos-call-ret",
+      "owner_username": "lcmoura",
+      "source_url": "https://www.youtube.com/watch?v=7DwoSqMU39U",
+      "tabcoins": 5,
+      "children_deep_count": 1,
+      "published_at": "2026-12-05T15:56:23.334Z",
+      "url": "https://www.tabnews.com.br/lcmoura/assembly-x86-32-bits-nasm-linkedicao-estatica-e-ajustes-finais-dos-modulos-call-ret"
     },
     {
       "id": "3ecc418b-6810-448c-a0bb-371791d63c26",
@@ -41,7 +74,7 @@
       "owner_username": "fernandochagas",
       "source_url": "https://nuvits.net/blog/como-instalar-rustfs-s3-docker-caddy-vps",
       "tabcoins": 4,
-      "children_deep_count": 1,
+      "children_deep_count": 2,
       "published_at": "2026-12-05T13:49:13.007Z",
       "url": "https://www.tabnews.com.br/fernandochagas/como-instalar-o-rustfs-s3-com-docker-e-caddy-numa-vps"
     },
@@ -68,48 +101,15 @@
       "url": "https://www.tabnews.com.br/Tomaz/o-relogio-do-dado-por-onde-comecar-a-migracao-pos-quantica"
     },
     {
-      "id": "9b262f82-d80d-4c35-bcd6-edadd76b0b62",
-      "title": "A IA do Mercosul tentou apagar uma cadeira da foto oficial e colocou um bigode no chanceler Mauro Vieira",
-      "slug": "a-ia-do-mercosul-tentou-apagar-uma-cadeira-da-foto-oficial-e-colocou-um-bigode-no-chanceler-mauro-vieira",
-      "owner_username": "CacaDEia",
-      "source_url": "https://www.brasilagro.com.br/conteudo/mercosul-lamenta-foto-de-chanceler-brasileiro-com-bigode-feito-por-ia.html",
-      "tabcoins": 4,
-      "children_deep_count": 3,
-      "published_at": "2026-12-05T00:15:07.930Z",
-      "url": "https://www.tabnews.com.br/CacaDEia/a-ia-do-mercosul-tentou-apagar-uma-cadeira-da-foto-oficial-e-colocou-um-bigode-no-chanceler-mauro-vieira"
-    },
-    {
-      "id": "f00b8dc8-5f64-4e40-ae28-c22cc61fe028",
-      "title": "O .NET 8 saiu de suporte: o que eu migrei para o .NET 10 e o que quebrou",
-      "slug": "o-net-8-saiu-de-suporte-o-que-eu-migrei-para-o-net-10-e-o-que-quebrou",
-      "owner_username": "diogocostadev",
-      "source_url": "https://diogocosta.dev/blog/dotnet-8-fim-do-suporte-migracao-dotnet-10",
-      "tabcoins": 3,
-      "children_deep_count": 1,
-      "published_at": "2026-12-05T13:27:58.669Z",
-      "url": "https://www.tabnews.com.br/diogocostadev/o-net-8-saiu-de-suporte-o-que-eu-migrei-para-o-net-10-e-o-que-quebrou"
-    },
-    {
-      "id": "172c4437-94d5-4432-8e3d-1fc284903f75",
-      "title": "Testei Laravel em PHP, Rust e Go",
-      "slug": "testei-laravel-em-php-rust-e-go",
-      "owner_username": "beerandcode",
-      "source_url": "https://blog.beerandcode.com.br/noticias/laravel-rust-laravel-go?utm_source=tabnews&utm_medium=referral",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-05T16:41:38.239Z",
-      "url": "https://www.tabnews.com.br/beerandcode/testei-laravel-em-php-rust-e-go"
-    },
-    {
-      "id": "e6b1a4ec-a3d2-4ead-a249-8c258f130aae",
-      "title": "Eu estou sendo PERSEGUIDO e a moderação do TabNews não faz nada!",
-      "slug": "eu-estou-sendo-perseguido-e-a-moderacao-do-tabnews-nao-faz-nada",
-      "owner_username": "Silva97",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-05T16:20:54.400Z",
-      "url": "https://www.tabnews.com.br/Silva97/eu-estou-sendo-perseguido-e-a-moderacao-do-tabnews-nao-faz-nada"
+      "id": "9df8198c-c35a-4d4d-9d9c-3a68dfef8743",
+      "title": "Meu amigo me mandou um link de golpe no WhatsApp e eu segui a trilha...",
+      "slug": "meu-amigo-me-mandou-um-link-de-golpe-no-whatsapp-e-eu-segui-a-trilha",
+      "owner_username": "IgorGiamoniano",
+      "source_url": "https://coisadedevacademy.com.br/golpe-coca-cola-whatsapp/",
+      "tabcoins": 21,
+      "children_deep_count": 8,
+      "published_at": "2026-12-04T02:09:42.489Z",
+      "url": "https://www.tabnews.com.br/IgorGiamoniano/meu-amigo-me-mandou-um-link-de-golpe-no-whatsapp-e-eu-segui-a-trilha"
     }
   ]
 }
