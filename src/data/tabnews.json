@@ -1,115 +1,115 @@
 {
-  "updated_at": "2026-12-06T17:34:40.882Z",
+  "updated_at": "2026-12-07T22:19:20.271Z",
   "posts": [
     {
-      "id": "3148732c-8b3a-47df-b663-845f566b6834",
-      "title": "RAG Local com Embeddings BGE e ChromaDB: Como Consultar Manuais e Documentos Técnicos 100% Offline",
-      "slug": "rag-local-com-embeddings-bge-e-chromadb-como-consultar-manuais-e-documentos-tecnicos-100-por-cento-offline",
-      "owner_username": "EvandroCarvalho",
-      "source_url": "https://sentinel.vexisone.com/inteligencia-artificial/rag-local-embeddings-bge-chromadb-offline-2026",
+      "id": "7c8b786d-18c2-49eb-9478-99d7e6261df2",
+      "title": "O caos dos apps de recarga de carros elétricos no Brasil é um prato cheio para SaaS, ou um pesadelo de integração ?",
+      "slug": "o-caos-dos-apps-de-recarga-de-carros-eletricos-no-brasil-e-um-prato-cheio-para-saas-ou-um-pesadelo-de-integracao",
+      "owner_username": "Oletros",
+      "source_url": "https://www.youtube.com/watch?v=iPkLz4ItQY8",
       "tabcoins": 7,
-      "children_deep_count": 2,
-      "published_at": "2026-12-05T18:18:27.605Z",
-      "url": "https://www.tabnews.com.br/EvandroCarvalho/rag-local-com-embeddings-bge-e-chromadb-como-consultar-manuais-e-documentos-tecnicos-100-por-cento-offline"
+      "children_deep_count": 0,
+      "published_at": "2026-12-06T23:00:07.121Z",
+      "url": "https://www.tabnews.com.br/Oletros/o-caos-dos-apps-de-recarga-de-carros-eletricos-no-brasil-e-um-prato-cheio-para-saas-ou-um-pesadelo-de-integracao"
     },
     {
-      "id": "9e7bb306-c05d-4022-85e5-0bc33edcd673",
-      "title": "Pitch: Preço FIPE — a Tabela FIPE em API aberta e o que aprendi servindo 11 mil páginas na borda",
-      "slug": "pitch-preco-fipe-a-tabela-fipe-em-api-aberta-e-o-que-aprendi-servindo-11-mil-paginas-na-borda",
-      "owner_username": "0xxdiego",
+      "id": "13e9a3f4-acf1-47ab-9422-7820361dd4c2",
+      "title": "[Pitch] Criei uma ferramenta open source para gerar modelos 3D com IA, sem GPU e sem Blender",
+      "slug": "pitch-criei-uma-ferramenta-open-source-para-gerar-modelos-3d-com-ia-sem-gpu-e-sem-blender",
+      "owner_username": "LucasLuchetta",
+      "source_url": "https://github.com/LucasLuchetta/GeoMeshy",
+      "tabcoins": 5,
+      "children_deep_count": 3,
+      "published_at": "2026-12-06T23:32:26.384Z",
+      "url": "https://www.tabnews.com.br/LucasLuchetta/pitch-criei-uma-ferramenta-open-source-para-gerar-modelos-3d-com-ia-sem-gpu-e-sem-blender"
+    },
+    {
+      "id": "3075cffa-47aa-4371-ba9e-dcda278180fe",
+      "title": "Orca: vai realmente substituir o vscode?",
+      "slug": "orca-vai-realmente-substituir-o-vscode",
+      "owner_username": "codevjuan",
+      "source_url": null,
+      "tabcoins": 4,
+      "children_deep_count": 3,
+      "published_at": "2026-12-07T12:25:00.079Z",
+      "url": "https://www.tabnews.com.br/codevjuan/orca-vai-realmente-substituir-o-vscode"
+    },
+    {
+      "id": "511d4dc3-a47b-48c5-9092-be090b89d042",
+      "title": "[Filosofia] Como a IA tem afetado sua identidade?",
+      "slug": "filosofia-como-a-ia-tem-afetado-sua-identidade",
+      "owner_username": "ApoloRodrigues",
+      "source_url": null,
+      "tabcoins": 3,
+      "children_deep_count": 2,
+      "published_at": "2026-12-07T11:55:12.728Z",
+      "url": "https://www.tabnews.com.br/ApoloRodrigues/filosofia-como-a-ia-tem-afetado-sua-identidade"
+    },
+    {
+      "id": "97be0a57-32f6-4cdb-a9f2-17e925feef3c",
+      "title": "Pitch: Fiz um widget pra ler o TabNews sem abrir o navegador",
+      "slug": "pitch-fiz-um-widget-pra-ler-o-tabnews-sem-abrir-o-navegador",
+      "owner_username": "jaisonklemer",
+      "source_url": null,
+      "tabcoins": 3,
+      "children_deep_count": 3,
+      "published_at": "2026-12-07T11:04:39.932Z",
+      "url": "https://www.tabnews.com.br/jaisonklemer/pitch-fiz-um-widget-pra-ler-o-tabnews-sem-abrir-o-navegador"
+    },
+    {
+      "id": "1ec7a6ed-ec9b-43d7-9b0b-21111f09737e",
+      "title": "Fiz um PWA que lê o recibo do restaurante no próprio celular e confere se a soma bate — o que aprendi com OCR de papel amassado",
+      "slug": "fiz-um-pwa-que-le-o-recibo-do-restaurante-no-proprio-celular-e-confere-se-a-soma-bate-o-que-aprendi-com-ocr-de-papel-amassado",
+      "owner_username": "magasine",
       "source_url": null,
       "tabcoins": 2,
-      "children_deep_count": 1,
-      "published_at": "2026-12-06T13:49:00.874Z",
-      "url": "https://www.tabnews.com.br/0xxdiego/pitch-preco-fipe-a-tabela-fipe-em-api-aberta-e-o-que-aprendi-servindo-11-mil-paginas-na-borda"
+      "children_deep_count": 0,
+      "published_at": "2026-12-07T20:21:36.861Z",
+      "url": "https://www.tabnews.com.br/magasine/fiz-um-pwa-que-le-o-recibo-do-restaurante-no-proprio-celular-e-confere-se-a-soma-bate-o-que-aprendi-com-ocr-de-papel-amassado"
     },
     {
-      "id": "59e744be-d8ee-46cf-9bbe-2d2c6ee0396a",
-      "title": "Desenvolvendo um ecossistema de computação tensorial heterogênea em C++",
-      "slug": "desenvolvendo-um-ecossistema-de-computacao-tensorial-heterogenea-em-c",
-      "owner_username": "salles",
+      "id": "93f545d4-9e5a-4dea-b196-3d9717c2caa4",
+      "title": "Pitch: Backlog Dev #1: Interlinear, um conversor de PDF/EPUB com tradução por IA que agora é open source",
+      "slug": "backlog-dev-1-interlinear-um-conversor-de-pdf-epub-com-traducao-por-ia-que-agora-e-open-source",
+      "owner_username": "LucasAzevedoCosta",
       "source_url": null,
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-06T16:12:52.709Z",
-      "url": "https://www.tabnews.com.br/salles/desenvolvendo-um-ecossistema-de-computacao-tensorial-heterogenea-em-c"
+      "published_at": "2026-12-07T22:00:26.324Z",
+      "url": "https://www.tabnews.com.br/LucasAzevedoCosta/backlog-dev-1-interlinear-um-conversor-de-pdf-epub-com-traducao-por-ia-que-agora-e-open-source"
     },
     {
-      "id": "b43f06b9-9aab-43f8-ab06-2dded12d12fc",
-      "title": "Como eu parei de configurar MCP, skills e memória quatro vezes (uma para cada agente)",
-      "slug": "como-eu-parei-de-configurar-mcp-skills-e-memoria-quatro-vezes-uma-para-cada-agente",
-      "owner_username": "andersonbrdev",
+      "id": "9f5b08c0-0157-4c7f-96b8-cfef34909654",
+      "title": "Pitch: TocaTexto — converte PDF e DOCX em audiobooks MP3 definitivos (sem assinatura)",
+      "slug": "tocatexto-converte-pdf-e-docx-em-audiobooks-mp3-definitivos-sem-assinatura",
+      "owner_username": "PhWatcher",
+      "source_url": "https://tocatexto-web.vercel.app/",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-07T21:42:16.992Z",
+      "url": "https://www.tabnews.com.br/PhWatcher/tocatexto-converte-pdf-e-docx-em-audiobooks-mp3-definitivos-sem-assinatura"
+    },
+    {
+      "id": "affcd6b3-928a-40a8-a725-ff83ebff0049",
+      "title": "Pitch: Construí uma engine de pagamentos para SaaS e descobri que fazer fallback entre gateways não é tão simples",
+      "slug": "construi-uma-engine-de-pagamentos-para-saas-e-descobri-que-fazer-fallback-entre-gateways-nao-e-tao-simples",
+      "owner_username": "luanrodriguesdev",
       "source_url": null,
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-06T14:51:36.903Z",
-      "url": "https://www.tabnews.com.br/andersonbrdev/como-eu-parei-de-configurar-mcp-skills-e-memoria-quatro-vezes-uma-para-cada-agente"
+      "published_at": "2026-12-07T20:59:18.118Z",
+      "url": "https://www.tabnews.com.br/luanrodriguesdev/construi-uma-engine-de-pagamentos-para-saas-e-descobri-que-fazer-fallback-entre-gateways-nao-e-tao-simples"
     },
     {
-      "id": "00a60402-0f59-4db4-9da3-ab37b97f1b0b",
-      "title": "Uma empresa de uma pessoa só, operada por agentes de IA: o que funciona e o que quebra",
-      "slug": "uma-empresa-de-uma-pessoa-so-operada-por-agentes-de-ia-o-que-funciona-e-o-que-quebra",
-      "owner_username": "diogocostadev",
-      "source_url": "https://diogocosta.dev/blog/empresa-de-uma-pessoa-operada-por-agentes",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-06T13:29:52.059Z",
-      "url": "https://www.tabnews.com.br/diogocostadev/uma-empresa-de-uma-pessoa-so-operada-por-agentes-de-ia-o-que-funciona-e-o-que-quebra"
-    },
-    {
-      "id": "f032a23b-4ac5-4712-82fd-47514ed8aa16",
-      "title": "Assembly x86 (32 bits / NASM): Linkedição estática e ajustes finais dos módulos (call/ret)",
-      "slug": "assembly-x86-32-bits-nasm-linkedicao-estatica-e-ajustes-finais-dos-modulos-call-ret",
-      "owner_username": "lcmoura",
-      "source_url": "https://www.youtube.com/watch?v=7DwoSqMU39U",
+      "id": "5db383d9-4815-4931-b53d-bdf01ed0196a",
+      "title": "Subi um site na dark web: o passo a passo no Debian (e as armadilhas no caminho)",
+      "slug": "subi-um-site-na-dark-web-o-passo-a-passo-no-debian-e-as-armadilhas-no-caminho",
+      "owner_username": "IgorGiamoniano",
+      "source_url": "https://coisadedevacademy.com.br/site-na-dark-web-tor-nginx-debian/",
       "tabcoins": 5,
       "children_deep_count": 1,
-      "published_at": "2026-12-05T15:56:23.334Z",
-      "url": "https://www.tabnews.com.br/lcmoura/assembly-x86-32-bits-nasm-linkedicao-estatica-e-ajustes-finais-dos-modulos-call-ret"
-    },
-    {
-      "id": "3ecc418b-6810-448c-a0bb-371791d63c26",
-      "title": "Como instalar o RustFS (S3) com Docker e Caddy numa VPS",
-      "slug": "como-instalar-o-rustfs-s3-com-docker-e-caddy-numa-vps",
-      "owner_username": "fernandochagas",
-      "source_url": "https://nuvits.net/blog/como-instalar-rustfs-s3-docker-caddy-vps",
-      "tabcoins": 4,
-      "children_deep_count": 2,
-      "published_at": "2026-12-05T13:49:13.007Z",
-      "url": "https://www.tabnews.com.br/fernandochagas/como-instalar-o-rustfs-s3-com-docker-e-caddy-numa-vps"
-    },
-    {
-      "id": "06a5261a-d5ce-4d8f-a4f9-efce868bc886",
-      "title": "O erro que derrubou meu banco em produção (e o checklist que nasceu dele)",
-      "slug": "o-erro-que-derrubou-meu-banco-em-producao-e-o-checklist-que-nasceu-dele",
-      "owner_username": "diogocostadev",
-      "source_url": "https://diogocosta.dev/blog/erro-que-derrubou-meu-banco-em-producao",
-      "tabcoins": 4,
-      "children_deep_count": 1,
-      "published_at": "2026-12-05T13:30:28.936Z",
-      "url": "https://www.tabnews.com.br/diogocostadev/o-erro-que-derrubou-meu-banco-em-producao-e-o-checklist-que-nasceu-dele"
-    },
-    {
-      "id": "8e079538-11a9-4c2d-a93e-f36f5c35fef8",
-      "title": "O relógio do dado: por onde começar a migração pós-quântica",
-      "slug": "o-relogio-do-dado-por-onde-comecar-a-migracao-pos-quantica",
-      "owner_username": "Tomaz",
-      "source_url": "https://www.linkedin.com/pulse/o-rel%25C3%25B3gio-do-dado-por-onde-come%25C3%25A7ar-migra%25C3%25A7%25C3%25A3o-yago-tomaz-hztze/",
-      "tabcoins": 4,
-      "children_deep_count": 1,
-      "published_at": "2026-12-05T12:59:26.983Z",
-      "url": "https://www.tabnews.com.br/Tomaz/o-relogio-do-dado-por-onde-comecar-a-migracao-pos-quantica"
-    },
-    {
-      "id": "9df8198c-c35a-4d4d-9d9c-3a68dfef8743",
-      "title": "Meu amigo me mandou um link de golpe no WhatsApp e eu segui a trilha...",
-      "slug": "meu-amigo-me-mandou-um-link-de-golpe-no-whatsapp-e-eu-segui-a-trilha",
-      "owner_username": "IgorGiamoniano",
-      "source_url": "https://coisadedevacademy.com.br/golpe-coca-cola-whatsapp/",
-      "tabcoins": 21,
-      "children_deep_count": 8,
-      "published_at": "2026-12-04T02:09:42.489Z",
-      "url": "https://www.tabnews.com.br/IgorGiamoniano/meu-amigo-me-mandou-um-link-de-golpe-no-whatsapp-e-eu-segui-a-trilha"
+      "published_at": "2026-12-06T20:29:28.642Z",
+      "url": "https://www.tabnews.com.br/IgorGiamoniano/subi-um-site-na-dark-web-o-passo-a-passo-no-debian-e-as-armadilhas-no-caminho"
     }
   ]
 }
