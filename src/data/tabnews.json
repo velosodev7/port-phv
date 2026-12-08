@@ -1,27 +1,16 @@
 {
-  "updated_at": "2026-12-07T22:19:20.271Z",
+  "updated_at": "2026-12-08T21:01:07.367Z",
   "posts": [
     {
-      "id": "7c8b786d-18c2-49eb-9478-99d7e6261df2",
-      "title": "O caos dos apps de recarga de carros elétricos no Brasil é um prato cheio para SaaS, ou um pesadelo de integração ?",
-      "slug": "o-caos-dos-apps-de-recarga-de-carros-eletricos-no-brasil-e-um-prato-cheio-para-saas-ou-um-pesadelo-de-integracao",
-      "owner_username": "Oletros",
-      "source_url": "https://www.youtube.com/watch?v=iPkLz4ItQY8",
+      "id": "19cfff99-e605-4a06-afd6-986704faee41",
+      "title": "[Pitch] DevDir.com.br 🇧🇷 Diretório de Desenvolvedores, para Ajudar a Encontrar Trampo",
+      "slug": "pitch-devdir-com-br-diretorio-de-desenvolvedores-para-ajudar-a-encontrar-trampo",
+      "owner_username": "teknolista",
+      "source_url": "https://wa.me/5511941062547?text=Me%20adicione",
       "tabcoins": 7,
-      "children_deep_count": 0,
-      "published_at": "2026-12-06T23:00:07.121Z",
-      "url": "https://www.tabnews.com.br/Oletros/o-caos-dos-apps-de-recarga-de-carros-eletricos-no-brasil-e-um-prato-cheio-para-saas-ou-um-pesadelo-de-integracao"
-    },
-    {
-      "id": "13e9a3f4-acf1-47ab-9422-7820361dd4c2",
-      "title": "[Pitch] Criei uma ferramenta open source para gerar modelos 3D com IA, sem GPU e sem Blender",
-      "slug": "pitch-criei-uma-ferramenta-open-source-para-gerar-modelos-3d-com-ia-sem-gpu-e-sem-blender",
-      "owner_username": "LucasLuchetta",
-      "source_url": "https://github.com/LucasLuchetta/GeoMeshy",
-      "tabcoins": 5,
-      "children_deep_count": 3,
-      "published_at": "2026-12-06T23:32:26.384Z",
-      "url": "https://www.tabnews.com.br/LucasLuchetta/pitch-criei-uma-ferramenta-open-source-para-gerar-modelos-3d-com-ia-sem-gpu-e-sem-blender"
+      "children_deep_count": 1,
+      "published_at": "2026-12-08T14:20:59.048Z",
+      "url": "https://www.tabnews.com.br/teknolista/pitch-devdir-com-br-diretorio-de-desenvolvedores-para-ajudar-a-encontrar-trampo"
     },
     {
       "id": "3075cffa-47aa-4371-ba9e-dcda278180fe",
@@ -29,87 +18,98 @@
       "slug": "orca-vai-realmente-substituir-o-vscode",
       "owner_username": "codevjuan",
       "source_url": null,
-      "tabcoins": 4,
-      "children_deep_count": 3,
+      "tabcoins": 5,
+      "children_deep_count": 10,
       "published_at": "2026-12-07T12:25:00.079Z",
       "url": "https://www.tabnews.com.br/codevjuan/orca-vai-realmente-substituir-o-vscode"
     },
     {
-      "id": "511d4dc3-a47b-48c5-9092-be090b89d042",
-      "title": "[Filosofia] Como a IA tem afetado sua identidade?",
-      "slug": "filosofia-como-a-ia-tem-afetado-sua-identidade",
-      "owner_username": "ApoloRodrigues",
-      "source_url": null,
-      "tabcoins": 3,
+      "id": "49f7d7c3-9cda-446c-90ca-8dfd458d951e",
+      "title": "SQLite em Produção",
+      "slug": "sqlite-em-producao",
+      "owner_username": "josefilho",
+      "source_url": "https://josemoraes.github.io/blog/12-07-2026-sqlite-em-prod.html",
+      "tabcoins": 6,
       "children_deep_count": 2,
-      "published_at": "2026-12-07T11:55:12.728Z",
-      "url": "https://www.tabnews.com.br/ApoloRodrigues/filosofia-como-a-ia-tem-afetado-sua-identidade"
+      "published_at": "2026-12-07T22:46:29.230Z",
+      "url": "https://www.tabnews.com.br/josefilho/sqlite-em-producao"
     },
     {
-      "id": "97be0a57-32f6-4cdb-a9f2-17e925feef3c",
-      "title": "Pitch: Fiz um widget pra ler o TabNews sem abrir o navegador",
-      "slug": "pitch-fiz-um-widget-pra-ler-o-tabnews-sem-abrir-o-navegador",
-      "owner_username": "jaisonklemer",
-      "source_url": null,
+      "id": "7a8f6de9-addc-4909-9a6b-43bd8f2429b5",
+      "title": "Pitch: MedQR: uma aplicação para armazenar informações médicas em QR Codes com leitura offline",
+      "slug": "medqr-uma-aplicacao-para-armazenar-informacoes-medicas-em-qr-codes-com-leitura-offline",
+      "owner_username": "cleitonlc",
+      "source_url": "https://medqr.isolutionstech.com.br/",
+      "tabcoins": 4,
+      "children_deep_count": 6,
+      "published_at": "2026-12-08T17:36:02.647Z",
+      "url": "https://www.tabnews.com.br/cleitonlc/medqr-uma-aplicacao-para-armazenar-informacoes-medicas-em-qr-codes-com-leitura-offline"
+    },
+    {
+      "id": "d33c9b53-ac98-40c8-a337-e0fdaafb9d11",
+      "title": "8 servidores por R$ 402 por mês: por que eu continuo com servidor próprio",
+      "slug": "8-servidores-por-r-402-por-mes-por-que-eu-continuo-com-servidor-proprio",
+      "owner_username": "diogocostadev",
+      "source_url": "https://diogocosta.dev/blog/8-servidores-por-r-402-por-mes-por-que-eu-continuo-com-servidor-proprio",
       "tabcoins": 3,
       "children_deep_count": 3,
-      "published_at": "2026-12-07T11:04:39.932Z",
-      "url": "https://www.tabnews.com.br/jaisonklemer/pitch-fiz-um-widget-pra-ler-o-tabnews-sem-abrir-o-navegador"
+      "published_at": "2026-12-08T13:27:46.828Z",
+      "url": "https://www.tabnews.com.br/diogocostadev/8-servidores-por-r-402-por-mes-por-que-eu-continuo-com-servidor-proprio"
     },
     {
-      "id": "1ec7a6ed-ec9b-43d7-9b0b-21111f09737e",
-      "title": "Fiz um PWA que lê o recibo do restaurante no próprio celular e confere se a soma bate — o que aprendi com OCR de papel amassado",
-      "slug": "fiz-um-pwa-que-le-o-recibo-do-restaurante-no-proprio-celular-e-confere-se-a-soma-bate-o-que-aprendi-com-ocr-de-papel-amassado",
-      "owner_username": "magasine",
+      "id": "c94cd1f2-6e6b-453e-9f92-ccd9ebdc66b9",
+      "title": "Como saímos das IDEs para as ADEs?",
+      "slug": "como-saimos-das-ides-para-as-ades",
+      "owner_username": "codevjuan",
       "source_url": null,
-      "tabcoins": 2,
+      "tabcoins": 3,
       "children_deep_count": 0,
-      "published_at": "2026-12-07T20:21:36.861Z",
-      "url": "https://www.tabnews.com.br/magasine/fiz-um-pwa-que-le-o-recibo-do-restaurante-no-proprio-celular-e-confere-se-a-soma-bate-o-que-aprendi-com-ocr-de-papel-amassado"
+      "published_at": "2026-12-08T12:20:18.169Z",
+      "url": "https://www.tabnews.com.br/codevjuan/como-saimos-das-ides-para-as-ades"
     },
     {
-      "id": "93f545d4-9e5a-4dea-b196-3d9717c2caa4",
-      "title": "Pitch: Backlog Dev #1: Interlinear, um conversor de PDF/EPUB com tradução por IA que agora é open source",
-      "slug": "backlog-dev-1-interlinear-um-conversor-de-pdf-epub-com-traducao-por-ia-que-agora-e-open-source",
-      "owner_username": "LucasAzevedoCosta",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-07T22:00:26.324Z",
-      "url": "https://www.tabnews.com.br/LucasAzevedoCosta/backlog-dev-1-interlinear-um-conversor-de-pdf-epub-com-traducao-por-ia-que-agora-e-open-source"
-    },
-    {
-      "id": "9f5b08c0-0157-4c7f-96b8-cfef34909654",
-      "title": "Pitch: TocaTexto — converte PDF e DOCX em audiobooks MP3 definitivos (sem assinatura)",
-      "slug": "tocatexto-converte-pdf-e-docx-em-audiobooks-mp3-definitivos-sem-assinatura",
-      "owner_username": "PhWatcher",
-      "source_url": "https://tocatexto-web.vercel.app/",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-07T21:42:16.992Z",
-      "url": "https://www.tabnews.com.br/PhWatcher/tocatexto-converte-pdf-e-docx-em-audiobooks-mp3-definitivos-sem-assinatura"
-    },
-    {
-      "id": "affcd6b3-928a-40a8-a725-ff83ebff0049",
-      "title": "Pitch: Construí uma engine de pagamentos para SaaS e descobri que fazer fallback entre gateways não é tão simples",
-      "slug": "construi-uma-engine-de-pagamentos-para-saas-e-descobri-que-fazer-fallback-entre-gateways-nao-e-tao-simples",
-      "owner_username": "luanrodriguesdev",
+      "id": "f77d8f9c-bad8-49eb-b415-eff7419f51c2",
+      "title": "Pitch: Criei sozinho a MYF (Make Your Future) - \"Duolingo do Empreendedorismo\" e preciso de apenas dois beta testers para validar meu MVP",
+      "slug": "pitch-criei-sozinho-a-myf-make-your-future-duolingo-do-empreendedorismo-e-preciso-de-apenas-dois-beta-testers-para-validar-meu-mvp",
+      "owner_username": "nicolasFarias",
       "source_url": null,
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-07T20:59:18.118Z",
-      "url": "https://www.tabnews.com.br/luanrodriguesdev/construi-uma-engine-de-pagamentos-para-saas-e-descobri-que-fazer-fallback-entre-gateways-nao-e-tao-simples"
+      "published_at": "2026-12-08T20:48:59.861Z",
+      "url": "https://www.tabnews.com.br/nicolasFarias/pitch-criei-sozinho-a-myf-make-your-future-duolingo-do-empreendedorismo-e-preciso-de-apenas-dois-beta-testers-para-validar-meu-mvp"
     },
     {
-      "id": "5db383d9-4815-4931-b53d-bdf01ed0196a",
-      "title": "Subi um site na dark web: o passo a passo no Debian (e as armadilhas no caminho)",
-      "slug": "subi-um-site-na-dark-web-o-passo-a-passo-no-debian-e-as-armadilhas-no-caminho",
-      "owner_username": "IgorGiamoniano",
-      "source_url": "https://coisadedevacademy.com.br/site-na-dark-web-tor-nginx-debian/",
-      "tabcoins": 5,
-      "children_deep_count": 1,
-      "published_at": "2026-12-06T20:29:28.642Z",
-      "url": "https://www.tabnews.com.br/IgorGiamoniano/subi-um-site-na-dark-web-o-passo-a-passo-no-debian-e-as-armadilhas-no-caminho"
+      "id": "f8304b11-b046-4dd8-9cfe-bf41024b29e4",
+      "title": "Copilotos de IA fazem exatamente o que você pediu. É aí que mora o problema",
+      "slug": "copilotos-de-ia-fazem-exatamente-o-que-voce-pediu-e-ai-que-mora-o-problema",
+      "owner_username": "kodafirst",
+      "source_url": "https://kodafirst.online/blog/spec-driven-development?utm_source=tabnews&utm_medium=community&utm_campaign=spec-driven-development",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-08T20:45:17.157Z",
+      "url": "https://www.tabnews.com.br/kodafirst/copilotos-de-ia-fazem-exatamente-o-que-voce-pediu-e-ai-que-mora-o-problema"
+    },
+    {
+      "id": "97a62891-0ee9-4cc9-9cb5-52c41343f2cd",
+      "title": "Pitch: Criei o SafeHub: uma central open-source de manutenção para Windows focada em técnicos de TI",
+      "slug": "riei-o-safehub-uma-central-open-source-de-manutencao-para-windows-focada-em-tecnicos-de-ti",
+      "owner_username": "GabrielMs556",
+      "source_url": "https://github.com/GabrielMs556/SafeHub",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-08T20:14:20.317Z",
+      "url": "https://www.tabnews.com.br/GabrielMs556/riei-o-safehub-uma-central-open-source-de-manutencao-para-windows-focada-em-tecnicos-de-ti"
+    },
+    {
+      "id": "33b87734-24b8-488d-860f-ad781ee8042a",
+      "title": "IA vai substituir toda a minha equipe!!!!",
+      "slug": "ia-vai-substituir-toda-a-minha-equipe",
+      "owner_username": "paulomoraes",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-08T19:39:03.931Z",
+      "url": "https://www.tabnews.com.br/paulomoraes/ia-vai-substituir-toda-a-minha-equipe"
     }
   ]
 }
