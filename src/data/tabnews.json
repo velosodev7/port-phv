@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:01:07.367Z",
+  "updated_at": "2026-12-09T23:47:10.896Z",
   "posts": [
     {
       "id": "19cfff99-e605-4a06-afd6-986704faee41",
@@ -7,32 +7,87 @@
       "slug": "pitch-devdir-com-br-diretorio-de-desenvolvedores-para-ajudar-a-encontrar-trampo",
       "owner_username": "teknolista",
       "source_url": "https://wa.me/5511941062547?text=Me%20adicione",
-      "tabcoins": 7,
-      "children_deep_count": 1,
+      "tabcoins": 6,
+      "children_deep_count": 6,
       "published_at": "2026-12-08T14:20:59.048Z",
       "url": "https://www.tabnews.com.br/teknolista/pitch-devdir-com-br-diretorio-de-desenvolvedores-para-ajudar-a-encontrar-trampo"
     },
     {
-      "id": "3075cffa-47aa-4371-ba9e-dcda278180fe",
-      "title": "Orca: vai realmente substituir o vscode?",
-      "slug": "orca-vai-realmente-substituir-o-vscode",
-      "owner_username": "codevjuan",
-      "source_url": null,
-      "tabcoins": 5,
-      "children_deep_count": 10,
-      "published_at": "2026-12-07T12:25:00.079Z",
-      "url": "https://www.tabnews.com.br/codevjuan/orca-vai-realmente-substituir-o-vscode"
-    },
-    {
-      "id": "49f7d7c3-9cda-446c-90ca-8dfd458d951e",
-      "title": "SQLite em Produção",
-      "slug": "sqlite-em-producao",
-      "owner_username": "josefilho",
-      "source_url": "https://josemoraes.github.io/blog/12-07-2026-sqlite-em-prod.html",
+      "id": "4ec099ee-9de5-4701-9bf6-2106dd693c5b",
+      "title": "Cruzei 5.571 municípios com os critérios do PL 5870/2026 e 85 mil contratos de shows do PNCP. Como fiz e o que deu errado no caminho",
+      "slug": "cruzei-5-571-municipios-com-os-criterios-do-pl-5870-2026-e-85-mil-contratos-de-shows-do-pncp-como-fiz-e-o-que-deu-errado-no-caminho",
+      "owner_username": "romulodm",
+      "source_url": "https://www.antesdoshow.com.br",
       "tabcoins": 6,
       "children_deep_count": 2,
-      "published_at": "2026-12-07T22:46:29.230Z",
-      "url": "https://www.tabnews.com.br/josefilho/sqlite-em-producao"
+      "published_at": "2026-12-09T00:08:20.969Z",
+      "url": "https://www.tabnews.com.br/romulodm/cruzei-5-571-municipios-com-os-criterios-do-pl-5870-2026-e-85-mil-contratos-de-shows-do-pncp-como-fiz-e-o-que-deu-errado-no-caminho"
+    },
+    {
+      "id": "e605ca5e-40e2-4fe0-a0bd-0f3c096d344e",
+      "title": "Pitch: Criei um programa em C++ que substitui o Notepad e o Notepad++ (v1.1 com Syntax Highlighting e compilação para .exe)",
+      "slug": "criei-um-programa-em-c-que-substitui-o-notepad-e-o-notepad-e-ainda-compila-scripts-para-exe",
+      "owner_username": "Dev200bit",
+      "source_url": "https://github.com/Developer200-bit/RungoPad",
+      "tabcoins": 4,
+      "children_deep_count": 2,
+      "published_at": "2026-12-09T17:58:07.050Z",
+      "url": "https://www.tabnews.com.br/Dev200bit/criei-um-programa-em-c-que-substitui-o-notepad-e-o-notepad-e-ainda-compila-scripts-para-exe"
+    },
+    {
+      "id": "e0f24f11-2ac1-4ca4-be09-30c3363a6924",
+      "title": "Omalauncher - Launcher Agêntico para Android",
+      "slug": "omalauncher-launcher-agentico-para-android",
+      "owner_username": "guberbim",
+      "source_url": "https://github.com/SimonSchubert/omalauncher",
+      "tabcoins": 3,
+      "children_deep_count": 1,
+      "published_at": "2026-12-09T17:29:30.339Z",
+      "url": "https://www.tabnews.com.br/guberbim/omalauncher-launcher-agentico-para-android"
+    },
+    {
+      "id": "12554520-2f16-41b7-9727-65f2fae21452",
+      "title": "[Pitch] Hoverslam: desenvolvi um simulador 3D de pouso de foguetes para Android inspirado na SpaceX com física 6-DOF a 120 Hz",
+      "slug": "pitch-hoverslam-desenvolvi-um-simulador-3d-de-pouso-de-foguetes-para-android-inspirado-na-spacex-com-fisica-6-dof-a-120-hz",
+      "owner_username": "Vmello",
+      "source_url": null,
+      "tabcoins": 2,
+      "children_deep_count": 0,
+      "published_at": "2026-12-09T19:48:15.123Z",
+      "url": "https://www.tabnews.com.br/Vmello/pitch-hoverslam-desenvolvi-um-simulador-3d-de-pouso-de-foguetes-para-android-inspirado-na-spacex-com-fisica-6-dof-a-120-hz"
+    },
+    {
+      "id": "16b78ef9-298c-4c7f-b352-f300f93d3b5a",
+      "title": "Seu app do Lovable mostrou alertas de segurança? O que os mais comuns querem dizer e um teste de 2 minutos sem login",
+      "slug": "seu-app-do-lovable-mostrou-alertas-de-seguranca-o-que-os-mais-comuns-querem-dizer-e-um-teste-de-2-minutos-sem-login",
+      "owner_username": "engenholabs",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-09T22:21:08.099Z",
+      "url": "https://www.tabnews.com.br/engenholabs/seu-app-do-lovable-mostrou-alertas-de-seguranca-o-que-os-mais-comuns-querem-dizer-e-um-teste-de-2-minutos-sem-login"
+    },
+    {
+      "id": "856cae56-09f2-40f5-990b-073c6bb68606",
+      "title": "Um timeout não quer dizer que o pagamento falhou: como o PayWallet evita transferências duplicadas",
+      "slug": "um-timeout-nao-quer-dizer-que-o-pagamento-falhou-como-o-paywallet-evita-transferencias-duplicadas",
+      "owner_username": "dedezza1D",
+      "source_url": "https://github.com/dedezza1D/paywallet",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-09T20:54:28.854Z",
+      "url": "https://www.tabnews.com.br/dedezza1D/um-timeout-nao-quer-dizer-que-o-pagamento-falhou-como-o-paywallet-evita-transferencias-duplicadas"
+    },
+    {
+      "id": "a31ded96-ec82-4572-9dfc-e2d7925a5c4a",
+      "title": "[Pitch] Certificse: monitoramento de vencimento de Certificados A1 e domínios .br com alertas no WhatsApp",
+      "slug": "pitch-certificse-monitoramento-de-vencimento-de-certificados-a1-e-dominios-br-com-alertas-no-whatsapp",
+      "owner_username": "PatrikMaltaDev",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-09T20:16:01.479Z",
+      "url": "https://www.tabnews.com.br/PatrikMaltaDev/pitch-certificse-monitoramento-de-vencimento-de-certificados-a1-e-dominios-br-com-alertas-no-whatsapp"
     },
     {
       "id": "7a8f6de9-addc-4909-9a6b-43bd8f2429b5",
@@ -41,75 +96,20 @@
       "owner_username": "cleitonlc",
       "source_url": "https://medqr.isolutionstech.com.br/",
       "tabcoins": 4,
-      "children_deep_count": 6,
+      "children_deep_count": 8,
       "published_at": "2026-12-08T17:36:02.647Z",
       "url": "https://www.tabnews.com.br/cleitonlc/medqr-uma-aplicacao-para-armazenar-informacoes-medicas-em-qr-codes-com-leitura-offline"
     },
     {
-      "id": "d33c9b53-ac98-40c8-a337-e0fdaafb9d11",
-      "title": "8 servidores por R$ 402 por mês: por que eu continuo com servidor próprio",
-      "slug": "8-servidores-por-r-402-por-mes-por-que-eu-continuo-com-servidor-proprio",
-      "owner_username": "diogocostadev",
-      "source_url": "https://diogocosta.dev/blog/8-servidores-por-r-402-por-mes-por-que-eu-continuo-com-servidor-proprio",
-      "tabcoins": 3,
+      "id": "49f7d7c3-9cda-446c-90ca-8dfd458d951e",
+      "title": "SQLite em Produção",
+      "slug": "sqlite-em-producao",
+      "owner_username": "josefilho",
+      "source_url": "https://josemoraes.github.io/blog/12-07-2026-sqlite-em-prod.html",
+      "tabcoins": 12,
       "children_deep_count": 3,
-      "published_at": "2026-12-08T13:27:46.828Z",
-      "url": "https://www.tabnews.com.br/diogocostadev/8-servidores-por-r-402-por-mes-por-que-eu-continuo-com-servidor-proprio"
-    },
-    {
-      "id": "c94cd1f2-6e6b-453e-9f92-ccd9ebdc66b9",
-      "title": "Como saímos das IDEs para as ADEs?",
-      "slug": "como-saimos-das-ides-para-as-ades",
-      "owner_username": "codevjuan",
-      "source_url": null,
-      "tabcoins": 3,
-      "children_deep_count": 0,
-      "published_at": "2026-12-08T12:20:18.169Z",
-      "url": "https://www.tabnews.com.br/codevjuan/como-saimos-das-ides-para-as-ades"
-    },
-    {
-      "id": "f77d8f9c-bad8-49eb-b415-eff7419f51c2",
-      "title": "Pitch: Criei sozinho a MYF (Make Your Future) - \"Duolingo do Empreendedorismo\" e preciso de apenas dois beta testers para validar meu MVP",
-      "slug": "pitch-criei-sozinho-a-myf-make-your-future-duolingo-do-empreendedorismo-e-preciso-de-apenas-dois-beta-testers-para-validar-meu-mvp",
-      "owner_username": "nicolasFarias",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-08T20:48:59.861Z",
-      "url": "https://www.tabnews.com.br/nicolasFarias/pitch-criei-sozinho-a-myf-make-your-future-duolingo-do-empreendedorismo-e-preciso-de-apenas-dois-beta-testers-para-validar-meu-mvp"
-    },
-    {
-      "id": "f8304b11-b046-4dd8-9cfe-bf41024b29e4",
-      "title": "Copilotos de IA fazem exatamente o que você pediu. É aí que mora o problema",
-      "slug": "copilotos-de-ia-fazem-exatamente-o-que-voce-pediu-e-ai-que-mora-o-problema",
-      "owner_username": "kodafirst",
-      "source_url": "https://kodafirst.online/blog/spec-driven-development?utm_source=tabnews&utm_medium=community&utm_campaign=spec-driven-development",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-08T20:45:17.157Z",
-      "url": "https://www.tabnews.com.br/kodafirst/copilotos-de-ia-fazem-exatamente-o-que-voce-pediu-e-ai-que-mora-o-problema"
-    },
-    {
-      "id": "97a62891-0ee9-4cc9-9cb5-52c41343f2cd",
-      "title": "Pitch: Criei o SafeHub: uma central open-source de manutenção para Windows focada em técnicos de TI",
-      "slug": "riei-o-safehub-uma-central-open-source-de-manutencao-para-windows-focada-em-tecnicos-de-ti",
-      "owner_username": "GabrielMs556",
-      "source_url": "https://github.com/GabrielMs556/SafeHub",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-08T20:14:20.317Z",
-      "url": "https://www.tabnews.com.br/GabrielMs556/riei-o-safehub-uma-central-open-source-de-manutencao-para-windows-focada-em-tecnicos-de-ti"
-    },
-    {
-      "id": "33b87734-24b8-488d-860f-ad781ee8042a",
-      "title": "IA vai substituir toda a minha equipe!!!!",
-      "slug": "ia-vai-substituir-toda-a-minha-equipe",
-      "owner_username": "paulomoraes",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-08T19:39:03.931Z",
-      "url": "https://www.tabnews.com.br/paulomoraes/ia-vai-substituir-toda-a-minha-equipe"
+      "published_at": "2026-12-07T22:46:29.230Z",
+      "url": "https://www.tabnews.com.br/josefilho/sqlite-em-producao"
     }
   ]
 }
