@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-12-09T23:47:10.896Z",
+  "updated_at": "2026-12-11T02:11:17.217Z",
   "posts": [
+    {
+      "id": "34709ce2-a961-4359-8a76-4fce4931f198",
+      "title": "Dei memória a uma rede neural de truco para ela ler o adversário. Ela ficou mais forte por outro motivo",
+      "slug": "dei-memoria-a-uma-rede-neural-de-truco-para-ela-ler-o-adversario-ela-ficou-mais-forte-por-outro-motivo",
+      "owner_username": "rfoel",
+      "source_url": "https://retrucada.com/blog/rede-neural-manias",
+      "tabcoins": 5,
+      "children_deep_count": 2,
+      "published_at": "2026-12-10T15:24:31.628Z",
+      "url": "https://www.tabnews.com.br/rfoel/dei-memoria-a-uma-rede-neural-de-truco-para-ela-ler-o-adversario-ela-ficou-mais-forte-por-outro-motivo"
+    },
+    {
+      "id": "23d10cfa-b7cc-453e-bd03-f5e4846f9ffc",
+      "title": "Fiz uma contagem regressiva de Ano Novo em que cada recado vira um fogo de artifício e só abre na meia-noite de cada pessoa",
+      "slug": "fiz-uma-contagem-regressiva-de-ano-novo-em-que-cada-recado-vira-um-fogo-de-artificio-e-so-abre-na-meia-noite-de-cada-pessoa",
+      "owner_username": "secretadvent",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-11T01:23:33.847Z",
+      "url": "https://www.tabnews.com.br/secretadvent/fiz-uma-contagem-regressiva-de-ano-novo-em-que-cada-recado-vira-um-fogo-de-artificio-e-so-abre-na-meia-noite-de-cada-pessoa"
+    },
+    {
+      "id": "c1bf23c6-a074-44fd-8229-739cdeec4c65",
+      "title": "Space Infinity: um Shoot 'em Up 3D em Voxel com React Three Fiber (sem modelos ou texturas externas)",
+      "slug": "space-infinity-um-shoot-em-up-3d-em-voxel-com-react-three-fiber-sem-modelos-ou-texturas-externas",
+      "owner_username": "higorsilvarosa",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-11T01:17:53.365Z",
+      "url": "https://www.tabnews.com.br/higorsilvarosa/space-infinity-um-shoot-em-up-3d-em-voxel-com-react-three-fiber-sem-modelos-ou-texturas-externas"
+    },
+    {
+      "id": "8d23b09f-f4b8-43ca-a8db-1f3c5cb73ff1",
+      "title": "Pergunta pra quem recebe pagamento e repassa pra vendedor ou parceiro: como vocês conferem se o dinheiro bate? Planilha, script, não conferem? Quero entender como é na prática",
+      "slug": "pergunta-pra-quem-recebe-pagamento-e-repassa-pra-vendedor-ou-parceiro-como-voces-conferem-se-o-dinheiro-bate-planilha-script-nao-conferem-quero-entender",
+      "owner_username": "Joao4123424",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-11T01:11:26.533Z",
+      "url": "https://www.tabnews.com.br/Joao4123424/pergunta-pra-quem-recebe-pagamento-e-repassa-pra-vendedor-ou-parceiro-como-voces-conferem-se-o-dinheiro-bate-planilha-script-nao-conferem-quero-entender"
+    },
+    {
+      "id": "184d7ec0-1a48-4118-a81c-f2d0bf71d3e0",
+      "title": "Criptografia pós-quântica: o que muda para Bitcoin, bancos e logins",
+      "slug": "criptografia-pos-quantica-o-que-muda-para-bitcoin-bancos-e-logins",
+      "owner_username": "mnzailabs",
+      "source_url": "https://mnzailabs.com/artigos/post-quantum-cryptography-bitcoin-banks-logins",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-11T00:34:05.816Z",
+      "url": "https://www.tabnews.com.br/mnzailabs/criptografia-pos-quantica-o-que-muda-para-bitcoin-bancos-e-logins"
+    },
+    {
+      "id": "e605ca5e-40e2-4fe0-a0bd-0f3c096d344e",
+      "title": "Pitch: Criei um programa em C++ que substitui o Notepad e o Notepad++ (v1.1 com Syntax Highlighting e compilação para .exe)",
+      "slug": "criei-um-programa-em-c-que-substitui-o-notepad-e-o-notepad-e-ainda-compila-scripts-para-exe",
+      "owner_username": "Dev200bit",
+      "source_url": "https://github.com/Developer200-bit/RungoPad",
+      "tabcoins": 4,
+      "children_deep_count": 4,
+      "published_at": "2026-12-09T17:58:07.050Z",
+      "url": "https://www.tabnews.com.br/Dev200bit/criei-um-programa-em-c-que-substitui-o-notepad-e-o-notepad-e-ainda-compila-scripts-para-exe"
+    },
+    {
+      "id": "e0f24f11-2ac1-4ca4-be09-30c3363a6924",
+      "title": "Omalauncher - Launcher Agêntico para Android",
+      "slug": "omalauncher-launcher-agentico-para-android",
+      "owner_username": "guberbim",
+      "source_url": "https://github.com/SimonSchubert/omalauncher",
+      "tabcoins": 4,
+      "children_deep_count": 1,
+      "published_at": "2026-12-09T17:29:30.339Z",
+      "url": "https://www.tabnews.com.br/guberbim/omalauncher-launcher-agentico-para-android"
+    },
     {
       "id": "19cfff99-e605-4a06-afd6-986704faee41",
       "title": "[Pitch] DevDir.com.br 🇧🇷 Diretório de Desenvolvedores, para Ajudar a Encontrar Trampo",
@@ -19,75 +96,9 @@
       "owner_username": "romulodm",
       "source_url": "https://www.antesdoshow.com.br",
       "tabcoins": 6,
-      "children_deep_count": 2,
+      "children_deep_count": 3,
       "published_at": "2026-12-09T00:08:20.969Z",
       "url": "https://www.tabnews.com.br/romulodm/cruzei-5-571-municipios-com-os-criterios-do-pl-5870-2026-e-85-mil-contratos-de-shows-do-pncp-como-fiz-e-o-que-deu-errado-no-caminho"
-    },
-    {
-      "id": "e605ca5e-40e2-4fe0-a0bd-0f3c096d344e",
-      "title": "Pitch: Criei um programa em C++ que substitui o Notepad e o Notepad++ (v1.1 com Syntax Highlighting e compilação para .exe)",
-      "slug": "criei-um-programa-em-c-que-substitui-o-notepad-e-o-notepad-e-ainda-compila-scripts-para-exe",
-      "owner_username": "Dev200bit",
-      "source_url": "https://github.com/Developer200-bit/RungoPad",
-      "tabcoins": 4,
-      "children_deep_count": 2,
-      "published_at": "2026-12-09T17:58:07.050Z",
-      "url": "https://www.tabnews.com.br/Dev200bit/criei-um-programa-em-c-que-substitui-o-notepad-e-o-notepad-e-ainda-compila-scripts-para-exe"
-    },
-    {
-      "id": "e0f24f11-2ac1-4ca4-be09-30c3363a6924",
-      "title": "Omalauncher - Launcher Agêntico para Android",
-      "slug": "omalauncher-launcher-agentico-para-android",
-      "owner_username": "guberbim",
-      "source_url": "https://github.com/SimonSchubert/omalauncher",
-      "tabcoins": 3,
-      "children_deep_count": 1,
-      "published_at": "2026-12-09T17:29:30.339Z",
-      "url": "https://www.tabnews.com.br/guberbim/omalauncher-launcher-agentico-para-android"
-    },
-    {
-      "id": "12554520-2f16-41b7-9727-65f2fae21452",
-      "title": "[Pitch] Hoverslam: desenvolvi um simulador 3D de pouso de foguetes para Android inspirado na SpaceX com física 6-DOF a 120 Hz",
-      "slug": "pitch-hoverslam-desenvolvi-um-simulador-3d-de-pouso-de-foguetes-para-android-inspirado-na-spacex-com-fisica-6-dof-a-120-hz",
-      "owner_username": "Vmello",
-      "source_url": null,
-      "tabcoins": 2,
-      "children_deep_count": 0,
-      "published_at": "2026-12-09T19:48:15.123Z",
-      "url": "https://www.tabnews.com.br/Vmello/pitch-hoverslam-desenvolvi-um-simulador-3d-de-pouso-de-foguetes-para-android-inspirado-na-spacex-com-fisica-6-dof-a-120-hz"
-    },
-    {
-      "id": "16b78ef9-298c-4c7f-b352-f300f93d3b5a",
-      "title": "Seu app do Lovable mostrou alertas de segurança? O que os mais comuns querem dizer e um teste de 2 minutos sem login",
-      "slug": "seu-app-do-lovable-mostrou-alertas-de-seguranca-o-que-os-mais-comuns-querem-dizer-e-um-teste-de-2-minutos-sem-login",
-      "owner_username": "engenholabs",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-09T22:21:08.099Z",
-      "url": "https://www.tabnews.com.br/engenholabs/seu-app-do-lovable-mostrou-alertas-de-seguranca-o-que-os-mais-comuns-querem-dizer-e-um-teste-de-2-minutos-sem-login"
-    },
-    {
-      "id": "856cae56-09f2-40f5-990b-073c6bb68606",
-      "title": "Um timeout não quer dizer que o pagamento falhou: como o PayWallet evita transferências duplicadas",
-      "slug": "um-timeout-nao-quer-dizer-que-o-pagamento-falhou-como-o-paywallet-evita-transferencias-duplicadas",
-      "owner_username": "dedezza1D",
-      "source_url": "https://github.com/dedezza1D/paywallet",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-09T20:54:28.854Z",
-      "url": "https://www.tabnews.com.br/dedezza1D/um-timeout-nao-quer-dizer-que-o-pagamento-falhou-como-o-paywallet-evita-transferencias-duplicadas"
-    },
-    {
-      "id": "a31ded96-ec82-4572-9dfc-e2d7925a5c4a",
-      "title": "[Pitch] Certificse: monitoramento de vencimento de Certificados A1 e domínios .br com alertas no WhatsApp",
-      "slug": "pitch-certificse-monitoramento-de-vencimento-de-certificados-a1-e-dominios-br-com-alertas-no-whatsapp",
-      "owner_username": "PatrikMaltaDev",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-09T20:16:01.479Z",
-      "url": "https://www.tabnews.com.br/PatrikMaltaDev/pitch-certificse-monitoramento-de-vencimento-de-certificados-a1-e-dominios-br-com-alertas-no-whatsapp"
     },
     {
       "id": "7a8f6de9-addc-4909-9a6b-43bd8f2429b5",
@@ -96,20 +107,9 @@
       "owner_username": "cleitonlc",
       "source_url": "https://medqr.isolutionstech.com.br/",
       "tabcoins": 4,
-      "children_deep_count": 8,
+      "children_deep_count": 9,
       "published_at": "2026-12-08T17:36:02.647Z",
       "url": "https://www.tabnews.com.br/cleitonlc/medqr-uma-aplicacao-para-armazenar-informacoes-medicas-em-qr-codes-com-leitura-offline"
-    },
-    {
-      "id": "49f7d7c3-9cda-446c-90ca-8dfd458d951e",
-      "title": "SQLite em Produção",
-      "slug": "sqlite-em-producao",
-      "owner_username": "josefilho",
-      "source_url": "https://josemoraes.github.io/blog/12-07-2026-sqlite-em-prod.html",
-      "tabcoins": 12,
-      "children_deep_count": 3,
-      "published_at": "2026-12-07T22:46:29.230Z",
-      "url": "https://www.tabnews.com.br/josefilho/sqlite-em-producao"
     }
   ]
 }
