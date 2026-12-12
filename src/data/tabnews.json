@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-11T02:11:17.217Z",
+  "updated_at": "2026-12-12T02:00:00.643Z",
   "posts": [
+    {
+      "id": "85fbc73a-5955-43bd-b0ed-9574d5327666",
+      "title": "[PITCH] O que aprendemos corrigindo valores pelo IPCA (e a API que saiu disso)",
+      "slug": "pitch-o-que-aprendemos-corrigindo-valores-pelo-ipca-e-a-api-que-saiu-disso",
+      "owner_username": "aferiva",
+      "source_url": "https://aferiva.com.br/?origem=tabnews",
+      "tabcoins": 4,
+      "children_deep_count": 0,
+      "published_at": "2026-12-11T20:00:56.085Z",
+      "url": "https://www.tabnews.com.br/aferiva/pitch-o-que-aprendemos-corrigindo-valores-pelo-ipca-e-a-api-que-saiu-disso"
+    },
+    {
+      "id": "79fc675e-4476-4f16-9446-b8e595bdb50e",
+      "title": "Fiz o Abre no Dia: um site grátis onde amigos deixam presentes 3D na sua árvore e você só abre no dia 25",
+      "slug": "fiz-o-abre-no-dia-um-site-gratis-onde-amigos-deixam-presentes-3d-na-sua-arvore-e-voce-so-abre-no-dia-25",
+      "owner_username": "peteridophyta",
+      "source_url": "https://abrenodia.com.br",
+      "tabcoins": 4,
+      "children_deep_count": 0,
+      "published_at": "2026-12-11T15:31:45.946Z",
+      "url": "https://www.tabnews.com.br/peteridophyta/fiz-o-abre-no-dia-um-site-gratis-onde-amigos-deixam-presentes-3d-na-sua-arvore-e-voce-so-abre-no-dia-25"
+    },
+    {
+      "id": "0ae78ab3-1276-4609-91fa-f05adf8fdc4b",
+      "title": "minicdc: CDC leve em Go — MySQL binlog → RabbitMQ, sem Debezium e sem Kafka",
+      "slug": "minicdc-cdc-leve-em-go-mysql-binlog-rabbitmq-sem-debezium-e-sem-kafka",
+      "owner_username": "damtaipu",
+      "source_url": "https://github.com/damtaipu/minicdc",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-12T01:25:44.395Z",
+      "url": "https://www.tabnews.com.br/damtaipu/minicdc-cdc-leve-em-go-mysql-binlog-rabbitmq-sem-debezium-e-sem-kafka"
+    },
+    {
+      "id": "ffdbe431-5438-48af-8b16-d20aab1b9c10",
+      "title": "Revisando os sinais que uma busca SETI jogou fora",
+      "slug": "revisando-os-sinais-que-uma-busca-seti-jogou-fora",
+      "owner_username": "jamespcluiz",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-12T01:02:53.766Z",
+      "url": "https://www.tabnews.com.br/jamespcluiz/revisando-os-sinais-que-uma-busca-seti-jogou-fora"
+    },
+    {
+      "id": "a2bab1c2-30fb-4afe-8bd8-a084ce828bad",
+      "title": "Quanto vale 1.234? Como evitar erros silenciosos ao importar um CSV em Python",
+      "slug": "quanto-vale-1-234-como-evitar-erros-silenciosos-ao-importar-um-csv-em-python",
+      "owner_username": "StimulEdu",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-12T00:52:46.496Z",
+      "url": "https://www.tabnews.com.br/StimulEdu/quanto-vale-1-234-como-evitar-erros-silenciosos-ao-importar-um-csv-em-python"
+    },
+    {
+      "id": "ae07f7bf-f6de-4d10-bb20-c94202f92720",
+      "title": "FortiGate IKEv2 no Linux: como contornei a falta de um cliente oficial usando Docker e WireGuard",
+      "slug": "fortigate-ikev2-no-linux-como-contornei-a-falta-de-um-cliente-oficial-usando-docker-e-wireguard",
+      "owner_username": "JeielMiranda",
+      "source_url": "https://jeielmiranda.com.br/blog/forticlient-vpn-containers/",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-12T00:03:08.487Z",
+      "url": "https://www.tabnews.com.br/JeielMiranda/fortigate-ikev2-no-linux-como-contornei-a-falta-de-um-cliente-oficial-usando-docker-e-wireguard"
+    },
     {
       "id": "34709ce2-a961-4359-8a76-4fce4931f198",
       "title": "Dei memória a uma rede neural de truco para ela ler o adversário. Ela ficou mais forte por outro motivo",
@@ -13,48 +79,15 @@
       "url": "https://www.tabnews.com.br/rfoel/dei-memoria-a-uma-rede-neural-de-truco-para-ela-ler-o-adversario-ela-ficou-mais-forte-por-outro-motivo"
     },
     {
-      "id": "23d10cfa-b7cc-453e-bd03-f5e4846f9ffc",
-      "title": "Fiz uma contagem regressiva de Ano Novo em que cada recado vira um fogo de artifício e só abre na meia-noite de cada pessoa",
-      "slug": "fiz-uma-contagem-regressiva-de-ano-novo-em-que-cada-recado-vira-um-fogo-de-artificio-e-so-abre-na-meia-noite-de-cada-pessoa",
-      "owner_username": "secretadvent",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-11T01:23:33.847Z",
-      "url": "https://www.tabnews.com.br/secretadvent/fiz-uma-contagem-regressiva-de-ano-novo-em-que-cada-recado-vira-um-fogo-de-artificio-e-so-abre-na-meia-noite-de-cada-pessoa"
-    },
-    {
-      "id": "c1bf23c6-a074-44fd-8229-739cdeec4c65",
-      "title": "Space Infinity: um Shoot 'em Up 3D em Voxel com React Three Fiber (sem modelos ou texturas externas)",
-      "slug": "space-infinity-um-shoot-em-up-3d-em-voxel-com-react-three-fiber-sem-modelos-ou-texturas-externas",
-      "owner_username": "higorsilvarosa",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-11T01:17:53.365Z",
-      "url": "https://www.tabnews.com.br/higorsilvarosa/space-infinity-um-shoot-em-up-3d-em-voxel-com-react-three-fiber-sem-modelos-ou-texturas-externas"
-    },
-    {
-      "id": "8d23b09f-f4b8-43ca-a8db-1f3c5cb73ff1",
-      "title": "Pergunta pra quem recebe pagamento e repassa pra vendedor ou parceiro: como vocês conferem se o dinheiro bate? Planilha, script, não conferem? Quero entender como é na prática",
-      "slug": "pergunta-pra-quem-recebe-pagamento-e-repassa-pra-vendedor-ou-parceiro-como-voces-conferem-se-o-dinheiro-bate-planilha-script-nao-conferem-quero-entender",
-      "owner_username": "Joao4123424",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-11T01:11:26.533Z",
-      "url": "https://www.tabnews.com.br/Joao4123424/pergunta-pra-quem-recebe-pagamento-e-repassa-pra-vendedor-ou-parceiro-como-voces-conferem-se-o-dinheiro-bate-planilha-script-nao-conferem-quero-entender"
-    },
-    {
-      "id": "184d7ec0-1a48-4118-a81c-f2d0bf71d3e0",
-      "title": "Criptografia pós-quântica: o que muda para Bitcoin, bancos e logins",
-      "slug": "criptografia-pos-quantica-o-que-muda-para-bitcoin-bancos-e-logins",
-      "owner_username": "mnzailabs",
-      "source_url": "https://mnzailabs.com/artigos/post-quantum-cryptography-bitcoin-banks-logins",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-11T00:34:05.816Z",
-      "url": "https://www.tabnews.com.br/mnzailabs/criptografia-pos-quantica-o-que-muda-para-bitcoin-bancos-e-logins"
+      "id": "e0f24f11-2ac1-4ca4-be09-30c3363a6924",
+      "title": "Omalauncher - Launcher Agêntico para Android",
+      "slug": "omalauncher-launcher-agentico-para-android",
+      "owner_username": "guberbim",
+      "source_url": "https://github.com/SimonSchubert/omalauncher",
+      "tabcoins": 7,
+      "children_deep_count": 1,
+      "published_at": "2026-12-09T17:29:30.339Z",
+      "url": "https://www.tabnews.com.br/guberbim/omalauncher-launcher-agentico-para-android"
     },
     {
       "id": "e605ca5e-40e2-4fe0-a0bd-0f3c096d344e",
@@ -68,48 +101,15 @@
       "url": "https://www.tabnews.com.br/Dev200bit/criei-um-programa-em-c-que-substitui-o-notepad-e-o-notepad-e-ainda-compila-scripts-para-exe"
     },
     {
-      "id": "e0f24f11-2ac1-4ca4-be09-30c3363a6924",
-      "title": "Omalauncher - Launcher Agêntico para Android",
-      "slug": "omalauncher-launcher-agentico-para-android",
-      "owner_username": "guberbim",
-      "source_url": "https://github.com/SimonSchubert/omalauncher",
-      "tabcoins": 4,
-      "children_deep_count": 1,
-      "published_at": "2026-12-09T17:29:30.339Z",
-      "url": "https://www.tabnews.com.br/guberbim/omalauncher-launcher-agentico-para-android"
-    },
-    {
-      "id": "19cfff99-e605-4a06-afd6-986704faee41",
-      "title": "[Pitch] DevDir.com.br 🇧🇷 Diretório de Desenvolvedores, para Ajudar a Encontrar Trampo",
-      "slug": "pitch-devdir-com-br-diretorio-de-desenvolvedores-para-ajudar-a-encontrar-trampo",
-      "owner_username": "teknolista",
-      "source_url": "https://wa.me/5511941062547?text=Me%20adicione",
-      "tabcoins": 6,
-      "children_deep_count": 6,
-      "published_at": "2026-12-08T14:20:59.048Z",
-      "url": "https://www.tabnews.com.br/teknolista/pitch-devdir-com-br-diretorio-de-desenvolvedores-para-ajudar-a-encontrar-trampo"
-    },
-    {
-      "id": "4ec099ee-9de5-4701-9bf6-2106dd693c5b",
-      "title": "Cruzei 5.571 municípios com os critérios do PL 5870/2026 e 85 mil contratos de shows do PNCP. Como fiz e o que deu errado no caminho",
-      "slug": "cruzei-5-571-municipios-com-os-criterios-do-pl-5870-2026-e-85-mil-contratos-de-shows-do-pncp-como-fiz-e-o-que-deu-errado-no-caminho",
-      "owner_username": "romulodm",
-      "source_url": "https://www.antesdoshow.com.br",
-      "tabcoins": 6,
-      "children_deep_count": 3,
-      "published_at": "2026-12-09T00:08:20.969Z",
-      "url": "https://www.tabnews.com.br/romulodm/cruzei-5-571-municipios-com-os-criterios-do-pl-5870-2026-e-85-mil-contratos-de-shows-do-pncp-como-fiz-e-o-que-deu-errado-no-caminho"
-    },
-    {
-      "id": "7a8f6de9-addc-4909-9a6b-43bd8f2429b5",
-      "title": "Pitch: MedQR: uma aplicação para armazenar informações médicas em QR Codes com leitura offline",
-      "slug": "medqr-uma-aplicacao-para-armazenar-informacoes-medicas-em-qr-codes-com-leitura-offline",
-      "owner_username": "cleitonlc",
-      "source_url": "https://medqr.isolutionstech.com.br/",
-      "tabcoins": 4,
-      "children_deep_count": 9,
-      "published_at": "2026-12-08T17:36:02.647Z",
-      "url": "https://www.tabnews.com.br/cleitonlc/medqr-uma-aplicacao-para-armazenar-informacoes-medicas-em-qr-codes-com-leitura-offline"
+      "id": "e1bb620e-3af1-4f52-b7cf-2b3fd07c7a53",
+      "title": "Pitch: IdleKit, várias contas de jogos de navegador em uma janela só",
+      "slug": "pitch-idlekit-varias-contas-de-jogos-de-navegador-em-uma-janela-so",
+      "owner_username": "peeedroferreira",
+      "source_url": null,
+      "tabcoins": 3,
+      "children_deep_count": 0,
+      "published_at": "2026-12-10T18:47:08.396Z",
+      "url": "https://www.tabnews.com.br/peeedroferreira/pitch-idlekit-varias-contas-de-jogos-de-navegador-em-uma-janela-so"
     }
   ]
 }
