@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-12T02:00:00.643Z",
+  "updated_at": "2026-12-13T00:45:11.536Z",
   "posts": [
+    {
+      "id": "f41cd92d-0fee-4a4d-8863-29a46ace167e",
+      "title": "Pitch: construo um gerenciador de downloads gratuito desde 2013 e queria a opinião de vocês",
+      "slug": "pitch-construo-um-gerenciador-de-downloads-gratuito-desde-2013-e-queria-a-opiniao-de-voces",
+      "owner_username": "persiandownloadmanager",
+      "source_url": "https://persiandownloadmanager.com",
+      "tabcoins": 4,
+      "children_deep_count": 0,
+      "published_at": "2026-12-12T10:40:56.057Z",
+      "url": "https://www.tabnews.com.br/persiandownloadmanager/pitch-construo-um-gerenciador-de-downloads-gratuito-desde-2013-e-queria-a-opiniao-de-voces"
+    },
+    {
+      "id": "d45559fe-b8a1-4b21-b072-4b61e1afe543",
+      "title": "Pitch: Fiz as rádios do GTA tocando \"ao vivo\" no navegador, sem backend nenhum",
+      "slug": "fiz-as-radios-do-gta-tocando-ao-vivo-no-navegador-sem-backend-nenhum",
+      "owner_username": "c0s0",
+      "source_url": "https://radio-wheel.marcosbb.com",
+      "tabcoins": 1,
+      "children_deep_count": 1,
+      "published_at": "2026-12-12T21:45:33.355Z",
+      "url": "https://www.tabnews.com.br/c0s0/fiz-as-radios-do-gta-tocando-ao-vivo-no-navegador-sem-backend-nenhum"
+    },
+    {
+      "id": "1771cedc-5f30-416a-85b2-286423ff9c0d",
+      "title": "O que acontece quando você digita uma URL e aperta Enter (com saídas reais do curl)",
+      "slug": "o-que-acontece-quando-voce-digita-uma-url-e-aperta-enter-com-saidas-reais-do-curl",
+      "owner_username": "prodready",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-13T00:29:36.182Z",
+      "url": "https://www.tabnews.com.br/prodready/o-que-acontece-quando-voce-digita-uma-url-e-aperta-enter-com-saidas-reais-do-curl"
+    },
+    {
+      "id": "f5433bcf-8fc7-432d-a333-232a0ac1f598",
+      "title": "Uso o Git como banco de dados temporal de indicadores econômicos, e hoje o site passou de 815 páginas",
+      "slug": "uso-o-git-como-banco-de-dados-temporal-de-indicadores-economicos-e-hoje-o-site-passou-de-815-paginas",
+      "owner_username": "iosbilario",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-12T23:36:04.474Z",
+      "url": "https://www.tabnews.com.br/iosbilario/uso-o-git-como-banco-de-dados-temporal-de-indicadores-economicos-e-hoje-o-site-passou-de-815-paginas"
+    },
+    {
+      "id": "63f84ded-e8f0-4e50-8d9e-6346f554e132",
+      "title": "Alguém com experiência em programação para drone?",
+      "slug": "alguem-com-experiencia-em-programacao-para-drone",
+      "owner_username": "phael",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-12T21:52:16.368Z",
+      "url": "https://www.tabnews.com.br/phael/alguem-com-experiencia-em-programacao-para-drone"
+    },
+    {
+      "id": "79fc675e-4476-4f16-9446-b8e595bdb50e",
+      "title": "Fiz o Abre no Dia: um site grátis onde amigos deixam presentes 3D na sua árvore e você só abre no dia 25",
+      "slug": "fiz-o-abre-no-dia-um-site-gratis-onde-amigos-deixam-presentes-3d-na-sua-arvore-e-voce-so-abre-no-dia-25",
+      "owner_username": "peteridophyta",
+      "source_url": "https://abrenodia.com.br",
+      "tabcoins": 4,
+      "children_deep_count": 1,
+      "published_at": "2026-12-11T15:31:45.946Z",
+      "url": "https://www.tabnews.com.br/peteridophyta/fiz-o-abre-no-dia-um-site-gratis-onde-amigos-deixam-presentes-3d-na-sua-arvore-e-voce-so-abre-no-dia-25"
+    },
     {
       "id": "85fbc73a-5955-43bd-b0ed-9574d5327666",
       "title": "[PITCH] O que aprendemos corrigindo valores pelo IPCA (e a API que saiu disso)",
@@ -13,92 +79,15 @@
       "url": "https://www.tabnews.com.br/aferiva/pitch-o-que-aprendemos-corrigindo-valores-pelo-ipca-e-a-api-que-saiu-disso"
     },
     {
-      "id": "79fc675e-4476-4f16-9446-b8e595bdb50e",
-      "title": "Fiz o Abre no Dia: um site grátis onde amigos deixam presentes 3D na sua árvore e você só abre no dia 25",
-      "slug": "fiz-o-abre-no-dia-um-site-gratis-onde-amigos-deixam-presentes-3d-na-sua-arvore-e-voce-so-abre-no-dia-25",
-      "owner_username": "peteridophyta",
-      "source_url": "https://abrenodia.com.br",
-      "tabcoins": 4,
-      "children_deep_count": 0,
-      "published_at": "2026-12-11T15:31:45.946Z",
-      "url": "https://www.tabnews.com.br/peteridophyta/fiz-o-abre-no-dia-um-site-gratis-onde-amigos-deixam-presentes-3d-na-sua-arvore-e-voce-so-abre-no-dia-25"
-    },
-    {
-      "id": "0ae78ab3-1276-4609-91fa-f05adf8fdc4b",
-      "title": "minicdc: CDC leve em Go — MySQL binlog → RabbitMQ, sem Debezium e sem Kafka",
-      "slug": "minicdc-cdc-leve-em-go-mysql-binlog-rabbitmq-sem-debezium-e-sem-kafka",
-      "owner_username": "damtaipu",
-      "source_url": "https://github.com/damtaipu/minicdc",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-12T01:25:44.395Z",
-      "url": "https://www.tabnews.com.br/damtaipu/minicdc-cdc-leve-em-go-mysql-binlog-rabbitmq-sem-debezium-e-sem-kafka"
-    },
-    {
-      "id": "ffdbe431-5438-48af-8b16-d20aab1b9c10",
-      "title": "Revisando os sinais que uma busca SETI jogou fora",
-      "slug": "revisando-os-sinais-que-uma-busca-seti-jogou-fora",
-      "owner_username": "jamespcluiz",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-12T01:02:53.766Z",
-      "url": "https://www.tabnews.com.br/jamespcluiz/revisando-os-sinais-que-uma-busca-seti-jogou-fora"
-    },
-    {
-      "id": "a2bab1c2-30fb-4afe-8bd8-a084ce828bad",
-      "title": "Quanto vale 1.234? Como evitar erros silenciosos ao importar um CSV em Python",
-      "slug": "quanto-vale-1-234-como-evitar-erros-silenciosos-ao-importar-um-csv-em-python",
-      "owner_username": "StimulEdu",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-12T00:52:46.496Z",
-      "url": "https://www.tabnews.com.br/StimulEdu/quanto-vale-1-234-como-evitar-erros-silenciosos-ao-importar-um-csv-em-python"
-    },
-    {
-      "id": "ae07f7bf-f6de-4d10-bb20-c94202f92720",
-      "title": "FortiGate IKEv2 no Linux: como contornei a falta de um cliente oficial usando Docker e WireGuard",
-      "slug": "fortigate-ikev2-no-linux-como-contornei-a-falta-de-um-cliente-oficial-usando-docker-e-wireguard",
-      "owner_username": "JeielMiranda",
-      "source_url": "https://jeielmiranda.com.br/blog/forticlient-vpn-containers/",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-12T00:03:08.487Z",
-      "url": "https://www.tabnews.com.br/JeielMiranda/fortigate-ikev2-no-linux-como-contornei-a-falta-de-um-cliente-oficial-usando-docker-e-wireguard"
-    },
-    {
       "id": "34709ce2-a961-4359-8a76-4fce4931f198",
       "title": "Dei memória a uma rede neural de truco para ela ler o adversário. Ela ficou mais forte por outro motivo",
       "slug": "dei-memoria-a-uma-rede-neural-de-truco-para-ela-ler-o-adversario-ela-ficou-mais-forte-por-outro-motivo",
       "owner_username": "rfoel",
       "source_url": "https://retrucada.com/blog/rede-neural-manias",
-      "tabcoins": 5,
+      "tabcoins": 6,
       "children_deep_count": 2,
       "published_at": "2026-12-10T15:24:31.628Z",
       "url": "https://www.tabnews.com.br/rfoel/dei-memoria-a-uma-rede-neural-de-truco-para-ela-ler-o-adversario-ela-ficou-mais-forte-por-outro-motivo"
-    },
-    {
-      "id": "e0f24f11-2ac1-4ca4-be09-30c3363a6924",
-      "title": "Omalauncher - Launcher Agêntico para Android",
-      "slug": "omalauncher-launcher-agentico-para-android",
-      "owner_username": "guberbim",
-      "source_url": "https://github.com/SimonSchubert/omalauncher",
-      "tabcoins": 7,
-      "children_deep_count": 1,
-      "published_at": "2026-12-09T17:29:30.339Z",
-      "url": "https://www.tabnews.com.br/guberbim/omalauncher-launcher-agentico-para-android"
-    },
-    {
-      "id": "e605ca5e-40e2-4fe0-a0bd-0f3c096d344e",
-      "title": "Pitch: Criei um programa em C++ que substitui o Notepad e o Notepad++ (v1.1 com Syntax Highlighting e compilação para .exe)",
-      "slug": "criei-um-programa-em-c-que-substitui-o-notepad-e-o-notepad-e-ainda-compila-scripts-para-exe",
-      "owner_username": "Dev200bit",
-      "source_url": "https://github.com/Developer200-bit/RungoPad",
-      "tabcoins": 4,
-      "children_deep_count": 4,
-      "published_at": "2026-12-09T17:58:07.050Z",
-      "url": "https://www.tabnews.com.br/Dev200bit/criei-um-programa-em-c-que-substitui-o-notepad-e-o-notepad-e-ainda-compila-scripts-para-exe"
     },
     {
       "id": "e1bb620e-3af1-4f52-b7cf-2b3fd07c7a53",
@@ -106,10 +95,21 @@
       "slug": "pitch-idlekit-varias-contas-de-jogos-de-navegador-em-uma-janela-so",
       "owner_username": "peeedroferreira",
       "source_url": null,
-      "tabcoins": 3,
+      "tabcoins": 4,
       "children_deep_count": 0,
       "published_at": "2026-12-10T18:47:08.396Z",
       "url": "https://www.tabnews.com.br/peeedroferreira/pitch-idlekit-varias-contas-de-jogos-de-navegador-em-uma-janela-so"
+    },
+    {
+      "id": "4b4ef715-2840-4a2f-8914-dc9d6e3f7742",
+      "title": "Tentando construir um pedaço de internet mais massa",
+      "slug": "tentando-construir-um-pedaco-de-internet-mais-massa",
+      "owner_username": "filipedeschamps",
+      "source_url": null,
+      "tabcoins": 298,
+      "children_deep_count": 786,
+      "published_at": "2022-05-06T15:20:01.158Z",
+      "url": "https://www.tabnews.com.br/filipedeschamps/tentando-construir-um-pedaco-de-internet-mais-massa"
     }
   ]
 }
