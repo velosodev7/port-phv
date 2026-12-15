@@ -1,16 +1,82 @@
 {
-  "updated_at": "2026-12-14T00:20:04.492Z",
+  "updated_at": "2026-12-15T05:56:25.356Z",
   "posts": [
     {
-      "id": "1771cedc-5f30-416a-85b2-286423ff9c0d",
-      "title": "O que acontece quando você digita uma URL e aperta Enter (com saídas reais do curl)",
-      "slug": "o-que-acontece-quando-voce-digita-uma-url-e-aperta-enter-com-saidas-reais-do-curl",
-      "owner_username": "prodready",
-      "source_url": null,
+      "id": "f3faaecf-da56-4057-81d5-fd29612c9792",
+      "title": "Fiz um sistema de vendas para cantina de igreja. É de graça, e o código é aberto.",
+      "slug": "fiz-um-sistema-de-vendas-para-cantina-de-igreja-e-de-graca-e-o-codigo-e-aberto",
+      "owner_username": "esmerio",
+      "source_url": "https://www.linkedin.com/pulse/fiz-um-sistema-de-vendas-para-cantina-igreja-%C3%A9-gra%C3%A7a-e-esmerio-neto-5e1wf/",
       "tabcoins": 8,
-      "children_deep_count": 3,
-      "published_at": "2026-12-13T00:29:36.182Z",
-      "url": "https://www.tabnews.com.br/prodready/o-que-acontece-quando-voce-digita-uma-url-e-aperta-enter-com-saidas-reais-do-curl"
+      "children_deep_count": 2,
+      "published_at": "2026-12-14T12:23:58.664Z",
+      "url": "https://www.tabnews.com.br/esmerio/fiz-um-sistema-de-vendas-para-cantina-de-igreja-e-de-graca-e-o-codigo-e-aberto"
+    },
+    {
+      "id": "f0d9e7fe-c26f-4527-9646-deb3c07f8d68",
+      "title": "Pitch: Brazil Flood Map",
+      "slug": "brazil-flood-map",
+      "owner_username": "dirs",
+      "source_url": null,
+      "tabcoins": 7,
+      "children_deep_count": 2,
+      "published_at": "2026-12-14T00:20:22.803Z",
+      "url": "https://www.tabnews.com.br/dirs/brazil-flood-map"
+    },
+    {
+      "id": "b0a90262-423a-43c6-b402-e578afb1967b",
+      "title": "Aspire no .NET: o que é e como começar",
+      "slug": "aspire-no-net-o-que-e-e-como-comecar",
+      "owner_username": "lzocateli",
+      "source_url": "https://zocate.li/posts/2026/net-aspire-o-que-e-como-implementar/",
+      "tabcoins": 4,
+      "children_deep_count": 0,
+      "published_at": "2026-12-14T17:31:27.981Z",
+      "url": "https://www.tabnews.com.br/lzocateli/aspire-no-net-o-que-e-e-como-comecar"
+    },
+    {
+      "id": "d342f72f-6bf0-405a-b6e9-23fb609e30a1",
+      "title": "[Pitch] FlowChord — como abrimos nosso editor de aulas de música para testes sem cadastro",
+      "slug": "pitch-flowchord-como-abrimos-nosso-editor-de-aulas-de-musica-para-testes-sem-cadastro",
+      "owner_username": "alansouzati",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-15T05:52:53.448Z",
+      "url": "https://www.tabnews.com.br/alansouzati/pitch-flowchord-como-abrimos-nosso-editor-de-aulas-de-musica-para-testes-sem-cadastro"
+    },
+    {
+      "id": "d990f5de-fa8c-4a44-8b21-2576f6057169",
+      "title": "Como transformar uma ilustração científica “achatada” em SVG editável",
+      "slug": "como-transformar-uma-ilustracao-cientifica-achatada-em-svg-editavel",
+      "owner_username": "julianmercer",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-15T05:24:22.750Z",
+      "url": "https://www.tabnews.com.br/julianmercer/como-transformar-uma-ilustracao-cientifica-achatada-em-svg-editavel"
+    },
+    {
+      "id": "57c9d9ca-7dea-40e9-8688-7d9f8c304dc3",
+      "title": "Pitch: Kontrol, o app de finanças que nasceu de uma planilha quebrada e foi do Java Swing ao Next.js",
+      "slug": "pitch-kontrol-o-app-de-financas-que-nasceu-de-uma-planilha-quebrada-e-foi-do-java-swing-ao-next-js",
+      "owner_username": "mthsleandro",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-15T04:38:21.850Z",
+      "url": "https://www.tabnews.com.br/mthsleandro/pitch-kontrol-o-app-de-financas-que-nasceu-de-uma-planilha-quebrada-e-foi-do-java-swing-ao-next-js"
+    },
+    {
+      "id": "8c20c066-ab60-4a7d-a08a-44564fad949c",
+      "title": "Pitch: TenKay, dados no navegador e a matemática de quando parar",
+      "slug": "pitch-tenkay-dados-no-navegador-e-a-matematica-de-quando-parar",
+      "owner_username": "MDawg74",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-15T04:19:58.803Z",
+      "url": "https://www.tabnews.com.br/MDawg74/pitch-tenkay-dados-no-navegador-e-a-matematica-de-quando-parar"
     },
     {
       "id": "0857a5a9-8184-411f-9db5-865ead823b0a",
@@ -18,8 +84,8 @@
       "slug": "liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows",
       "owner_username": "TitenQ",
       "source_url": null,
-      "tabcoins": 4,
-      "children_deep_count": 2,
+      "tabcoins": 5,
+      "children_deep_count": 4,
       "published_at": "2026-12-13T21:09:15.980Z",
       "url": "https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows"
     },
@@ -29,87 +95,21 @@
       "slug": "implementei-um-processador-mips-32-bits-pipeline-de-5-estagios-em-verilog-na-fpga-hazards-58-25-mhz-e-quando-perde-pro-monociclo",
       "owner_username": "josedercysilva",
       "source_url": "https://josedercysilva.github.io/pt/mips-pipeline-verilog/",
-      "tabcoins": 3,
-      "children_deep_count": 0,
+      "tabcoins": 5,
+      "children_deep_count": 1,
       "published_at": "2026-12-13T18:19:29.638Z",
       "url": "https://www.tabnews.com.br/josedercysilva/implementei-um-processador-mips-32-bits-pipeline-de-5-estagios-em-verilog-na-fpga-hazards-58-25-mhz-e-quando-perde-pro-monociclo"
     },
     {
-      "id": "42b459f2-9f01-48ee-beb1-78eb61020170",
-      "title": "MCP em todo produto: por que cada sistema meu agora conversa com IA",
-      "slug": "mcp-em-todo-produto-por-que-cada-sistema-meu-agora-conversa-com-ia",
-      "owner_username": "diogocostadev",
-      "source_url": "https://diogocosta.dev/blog/mcp-em-todo-produto",
-      "tabcoins": 1,
-      "children_deep_count": 1,
-      "published_at": "2026-12-13T19:27:09.277Z",
-      "url": "https://www.tabnews.com.br/diogocostadev/mcp-em-todo-produto-por-que-cada-sistema-meu-agora-conversa-com-ia"
-    },
-    {
-      "id": "d678a8ba-b878-471e-93b7-e17184e2f3c4",
-      "title": "Onde rodar agentes de IA (Claude Code, Codex) sem travar o seu notebook",
-      "slug": "onde-rodar-agentes-de-ia-claude-code-codex-sem-travar-o-seu-notebook",
-      "owner_username": "annaskokova",
+      "id": "1771cedc-5f30-416a-85b2-286423ff9c0d",
+      "title": "O que acontece quando você digita uma URL e aperta Enter (com saídas reais do curl)",
+      "slug": "o-que-acontece-quando-voce-digita-uma-url-e-aperta-enter-com-saidas-reais-do-curl",
+      "owner_username": "prodready",
       "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-13T23:57:50.207Z",
-      "url": "https://www.tabnews.com.br/annaskokova/onde-rodar-agentes-de-ia-claude-code-codex-sem-travar-o-seu-notebook"
-    },
-    {
-      "id": "c1247adb-3c7a-44ec-9606-e67e4080936a",
-      "title": "Airdrop: conceito, objetivos e as distribuições de maior valor da história",
-      "slug": "airdrop-conceito-objetivos-e-as-distribuicoes-de-maior-valor-da-historia",
-      "owner_username": "brawob789",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-13T21:55:32.294Z",
-      "url": "https://www.tabnews.com.br/brawob789/airdrop-conceito-objetivos-e-as-distribuicoes-de-maior-valor-da-historia"
-    },
-    {
-      "id": "9af26779-e662-408a-b9cc-4e8c41a1862f",
-      "title": "Compartilhando conteúdo técnico sobre Frontend e Computação",
-      "slug": "compartilhando-conteudo-tecnico-sobre-frontend-e-computacao",
-      "owner_username": "pedrosoares",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-13T19:16:43.947Z",
-      "url": "https://www.tabnews.com.br/pedrosoares/compartilhando-conteudo-tecnico-sobre-frontend-e-computacao"
-    },
-    {
-      "id": "79fc675e-4476-4f16-9446-b8e595bdb50e",
-      "title": "Fiz o Abre no Dia: um site grátis onde amigos deixam presentes 3D na sua árvore e você só abre no dia 25",
-      "slug": "fiz-o-abre-no-dia-um-site-gratis-onde-amigos-deixam-presentes-3d-na-sua-arvore-e-voce-so-abre-no-dia-25",
-      "owner_username": "peteridophyta",
-      "source_url": "https://abrenodia.com.br",
-      "tabcoins": 4,
-      "children_deep_count": 2,
-      "published_at": "2026-12-11T15:31:45.946Z",
-      "url": "https://www.tabnews.com.br/peteridophyta/fiz-o-abre-no-dia-um-site-gratis-onde-amigos-deixam-presentes-3d-na-sua-arvore-e-voce-so-abre-no-dia-25"
-    },
-    {
-      "id": "85fbc73a-5955-43bd-b0ed-9574d5327666",
-      "title": "[PITCH] O que aprendemos corrigindo valores pelo IPCA (e a API que saiu disso)",
-      "slug": "pitch-o-que-aprendemos-corrigindo-valores-pelo-ipca-e-a-api-que-saiu-disso",
-      "owner_username": "aferiva",
-      "source_url": "https://aferiva.com.br/?origem=tabnews",
-      "tabcoins": 4,
-      "children_deep_count": 1,
-      "published_at": "2026-12-11T20:00:56.085Z",
-      "url": "https://www.tabnews.com.br/aferiva/pitch-o-que-aprendemos-corrigindo-valores-pelo-ipca-e-a-api-que-saiu-disso"
-    },
-    {
-      "id": "f41cd92d-0fee-4a4d-8863-29a46ace167e",
-      "title": "Pitch: construo um gerenciador de downloads gratuito desde 2013 e queria a opinião de vocês",
-      "slug": "pitch-construo-um-gerenciador-de-downloads-gratuito-desde-2013-e-queria-a-opiniao-de-voces",
-      "owner_username": "persiandownloadmanager",
-      "source_url": "https://persiandownloadmanager.com",
-      "tabcoins": 4,
-      "children_deep_count": 0,
-      "published_at": "2026-12-12T10:40:56.057Z",
-      "url": "https://www.tabnews.com.br/persiandownloadmanager/pitch-construo-um-gerenciador-de-downloads-gratuito-desde-2013-e-queria-a-opiniao-de-voces"
+      "tabcoins": 9,
+      "children_deep_count": 4,
+      "published_at": "2026-12-13T00:29:36.182Z",
+      "url": "https://www.tabnews.com.br/prodready/o-que-acontece-quando-voce-digita-uma-url-e-aperta-enter-com-saidas-reais-do-curl"
     }
   ]
 }
