@@ -1,27 +1,71 @@
 {
-  "updated_at": "2026-12-15T05:56:25.356Z",
+  "updated_at": "2026-12-16T04:00:06.087Z",
   "posts": [
     {
-      "id": "f3faaecf-da56-4057-81d5-fd29612c9792",
-      "title": "Fiz um sistema de vendas para cantina de igreja. É de graça, e o código é aberto.",
-      "slug": "fiz-um-sistema-de-vendas-para-cantina-de-igreja-e-de-graca-e-o-codigo-e-aberto",
-      "owner_username": "esmerio",
-      "source_url": "https://www.linkedin.com/pulse/fiz-um-sistema-de-vendas-para-cantina-igreja-%C3%A9-gra%C3%A7a-e-esmerio-neto-5e1wf/",
-      "tabcoins": 8,
-      "children_deep_count": 2,
-      "published_at": "2026-12-14T12:23:58.664Z",
-      "url": "https://www.tabnews.com.br/esmerio/fiz-um-sistema-de-vendas-para-cantina-de-igreja-e-de-graca-e-o-codigo-e-aberto"
+      "id": "f05e8bbc-e585-4f25-bc16-c55c4dc84d55",
+      "title": "Não fui um bom programador",
+      "slug": "nao-fui-um-bom-programador",
+      "owner_username": "gneris",
+      "source_url": null,
+      "tabcoins": 5,
+      "children_deep_count": 8,
+      "published_at": "2026-12-15T00:06:50.972Z",
+      "url": "https://www.tabnews.com.br/gneris/nao-fui-um-bom-programador"
     },
     {
-      "id": "f0d9e7fe-c26f-4527-9646-deb3c07f8d68",
-      "title": "Pitch: Brazil Flood Map",
-      "slug": "brazil-flood-map",
-      "owner_username": "dirs",
+      "id": "8a0ad8d8-4b28-42d3-9f00-440b487a612b",
+      "title": "Pitch: mapa gratuito de calibradores grátis vs pagos no Brasil (dados do OpenStreetMap)",
+      "slug": "pitch-mapa-gratuito-de-calibradores-gratis-vs-pagos-no-brasil-dados-do-openstreetmap",
+      "owner_username": "bikerone23",
       "source_url": null,
-      "tabcoins": 7,
-      "children_deep_count": 2,
-      "published_at": "2026-12-14T00:20:22.803Z",
-      "url": "https://www.tabnews.com.br/dirs/brazil-flood-map"
+      "tabcoins": 3,
+      "children_deep_count": 0,
+      "published_at": "2026-12-15T16:40:52.118Z",
+      "url": "https://www.tabnews.com.br/bikerone23/pitch-mapa-gratuito-de-calibradores-gratis-vs-pagos-no-brasil-dados-do-openstreetmap"
+    },
+    {
+      "id": "e8ac1d60-169e-47ff-a45d-4b8935254ac4",
+      "title": "Criei o maior ecossistema cross-play da história: 56 builds prontas e 54 consoles/sistemas já verificados online no mesmo mundo",
+      "slug": "criei-o-maior-ecossistema-cross-play-da-historia-56-builds-prontas-e-54-consoles-sistemas-ja-verificados-online-no-mesmo-mundo",
+      "owner_username": "steffinity",
+      "source_url": "https://dreamtibia.steffinity.com/",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-16T03:25:01.802Z",
+      "url": "https://www.tabnews.com.br/steffinity/criei-o-maior-ecossistema-cross-play-da-historia-56-builds-prontas-e-54-consoles-sistemas-ja-verificados-online-no-mesmo-mundo"
+    },
+    {
+      "id": "affdf41c-6d7b-4ed1-8d69-cb754bcdbc4c",
+      "title": "Pitch: por que limpamos o reino ao trocar de região na busca de personagens do WoW",
+      "slug": "pitch-por-que-limpamos-o-reino-ao-trocar-de-regiao-na-busca-de-personagens-do-wow",
+      "owner_username": "Deynao",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-16T03:05:42.050Z",
+      "url": "https://www.tabnews.com.br/Deynao/pitch-por-que-limpamos-o-reino-ao-trocar-de-regiao-na-busca-de-personagens-do-wow"
+    },
+    {
+      "id": "bf319af5-fa21-4b9f-a82e-63149c8d5764",
+      "title": "Como vocês lidam com code review em PRs gigantes na era da IA?",
+      "slug": "como-voces-lidam-com-code-review-em-prs-gigantes-na-era-da-ia",
+      "owner_username": "lucaspaniago",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-16T03:00:14.932Z",
+      "url": "https://www.tabnews.com.br/lucaspaniago/como-voces-lidam-com-code-review-em-prs-gigantes-na-era-da-ia"
+    },
+    {
+      "id": "6991a220-386e-4020-9173-4298c169f277",
+      "title": "Montei uma newsletter tech gratuita usando IA no processo (e o que aprendi)",
+      "slug": "montei-uma-newsletter-tech-gratuita-usando-ia-no-processo-e-o-que-aprendi",
+      "owner_username": "techdojean",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-16T02:47:57.198Z",
+      "url": "https://www.tabnews.com.br/techdojean/montei-uma-newsletter-tech-gratuita-usando-ia-no-processo-e-o-que-aprendi"
     },
     {
       "id": "b0a90262-423a-43c6-b402-e578afb1967b",
@@ -35,48 +79,26 @@
       "url": "https://www.tabnews.com.br/lzocateli/aspire-no-net-o-que-e-e-como-comecar"
     },
     {
-      "id": "d342f72f-6bf0-405a-b6e9-23fb609e30a1",
-      "title": "[Pitch] FlowChord — como abrimos nosso editor de aulas de música para testes sem cadastro",
-      "slug": "pitch-flowchord-como-abrimos-nosso-editor-de-aulas-de-musica-para-testes-sem-cadastro",
-      "owner_username": "alansouzati",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-15T05:52:53.448Z",
-      "url": "https://www.tabnews.com.br/alansouzati/pitch-flowchord-como-abrimos-nosso-editor-de-aulas-de-musica-para-testes-sem-cadastro"
+      "id": "f3faaecf-da56-4057-81d5-fd29612c9792",
+      "title": "Fiz um sistema de vendas para cantina de igreja. É de graça, e o código é aberto.",
+      "slug": "fiz-um-sistema-de-vendas-para-cantina-de-igreja-e-de-graca-e-o-codigo-e-aberto",
+      "owner_username": "esmerio",
+      "source_url": "https://www.linkedin.com/pulse/fiz-um-sistema-de-vendas-para-cantina-igreja-%C3%A9-gra%C3%A7a-e-esmerio-neto-5e1wf/",
+      "tabcoins": 14,
+      "children_deep_count": 6,
+      "published_at": "2026-12-14T12:23:58.664Z",
+      "url": "https://www.tabnews.com.br/esmerio/fiz-um-sistema-de-vendas-para-cantina-de-igreja-e-de-graca-e-o-codigo-e-aberto"
     },
     {
-      "id": "d990f5de-fa8c-4a44-8b21-2576f6057169",
-      "title": "Como transformar uma ilustração científica “achatada” em SVG editável",
-      "slug": "como-transformar-uma-ilustracao-cientifica-achatada-em-svg-editavel",
-      "owner_username": "julianmercer",
+      "id": "f0d9e7fe-c26f-4527-9646-deb3c07f8d68",
+      "title": "Pitch: Brazil Flood Map",
+      "slug": "brazil-flood-map",
+      "owner_username": "dirs",
       "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-15T05:24:22.750Z",
-      "url": "https://www.tabnews.com.br/julianmercer/como-transformar-uma-ilustracao-cientifica-achatada-em-svg-editavel"
-    },
-    {
-      "id": "57c9d9ca-7dea-40e9-8688-7d9f8c304dc3",
-      "title": "Pitch: Kontrol, o app de finanças que nasceu de uma planilha quebrada e foi do Java Swing ao Next.js",
-      "slug": "pitch-kontrol-o-app-de-financas-que-nasceu-de-uma-planilha-quebrada-e-foi-do-java-swing-ao-next-js",
-      "owner_username": "mthsleandro",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-15T04:38:21.850Z",
-      "url": "https://www.tabnews.com.br/mthsleandro/pitch-kontrol-o-app-de-financas-que-nasceu-de-uma-planilha-quebrada-e-foi-do-java-swing-ao-next-js"
-    },
-    {
-      "id": "8c20c066-ab60-4a7d-a08a-44564fad949c",
-      "title": "Pitch: TenKay, dados no navegador e a matemática de quando parar",
-      "slug": "pitch-tenkay-dados-no-navegador-e-a-matematica-de-quando-parar",
-      "owner_username": "MDawg74",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-15T04:19:58.803Z",
-      "url": "https://www.tabnews.com.br/MDawg74/pitch-tenkay-dados-no-navegador-e-a-matematica-de-quando-parar"
+      "tabcoins": 7,
+      "children_deep_count": 3,
+      "published_at": "2026-12-14T00:20:22.803Z",
+      "url": "https://www.tabnews.com.br/dirs/brazil-flood-map"
     },
     {
       "id": "0857a5a9-8184-411f-9db5-865ead823b0a",
@@ -88,28 +110,6 @@
       "children_deep_count": 4,
       "published_at": "2026-12-13T21:09:15.980Z",
       "url": "https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows"
-    },
-    {
-      "id": "4038675a-0b04-4c1c-b784-809ce64e7337",
-      "title": "Implementei um processador MIPS 32-bits Pipeline de 5 estágios em Verilog na FPGA — hazards, 58,25 MHz e quando perde pro Monociclo",
-      "slug": "implementei-um-processador-mips-32-bits-pipeline-de-5-estagios-em-verilog-na-fpga-hazards-58-25-mhz-e-quando-perde-pro-monociclo",
-      "owner_username": "josedercysilva",
-      "source_url": "https://josedercysilva.github.io/pt/mips-pipeline-verilog/",
-      "tabcoins": 5,
-      "children_deep_count": 1,
-      "published_at": "2026-12-13T18:19:29.638Z",
-      "url": "https://www.tabnews.com.br/josedercysilva/implementei-um-processador-mips-32-bits-pipeline-de-5-estagios-em-verilog-na-fpga-hazards-58-25-mhz-e-quando-perde-pro-monociclo"
-    },
-    {
-      "id": "1771cedc-5f30-416a-85b2-286423ff9c0d",
-      "title": "O que acontece quando você digita uma URL e aperta Enter (com saídas reais do curl)",
-      "slug": "o-que-acontece-quando-voce-digita-uma-url-e-aperta-enter-com-saidas-reais-do-curl",
-      "owner_username": "prodready",
-      "source_url": null,
-      "tabcoins": 9,
-      "children_deep_count": 4,
-      "published_at": "2026-12-13T00:29:36.182Z",
-      "url": "https://www.tabnews.com.br/prodready/o-que-acontece-quando-voce-digita-uma-url-e-aperta-enter-com-saidas-reais-do-curl"
     }
   ]
 }
