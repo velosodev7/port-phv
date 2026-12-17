@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-16T19:13:24.680Z",
+  "updated_at": "2026-12-17T15:30:39.936Z",
   "posts": [
-    {
-      "id": "6ddb0b91-e05a-47c2-ba9d-2ebce70ee56f",
-      "title": "Todos os meus projetos rodam na AWS por US$ 6 por mês",
-      "slug": "todos-os-meus-projetos-rodam-na-aws-por-us-6-por-mes",
-      "owner_username": "rfoel",
-      "source_url": "https://rfoel.dev/blog/aws-quase-de-graca/",
-      "tabcoins": 10,
-      "children_deep_count": 11,
-      "published_at": "2026-12-15T12:59:45.531Z",
-      "url": "https://www.tabnews.com.br/rfoel/todos-os-meus-projetos-rodam-na-aws-por-us-6-por-mes"
-    },
     {
       "id": "c8448334-f022-4aae-bccf-eb1ce9b5c38d",
       "title": "Pitch: WhatsApp por REST + webhook, com exemplo Node.js sem dependências",
@@ -24,59 +13,81 @@
       "url": "https://www.tabnews.com.br/iagovelasco/pitch-whatsapp-por-rest-webhook-com-exemplo-node-js-sem-dependencias"
     },
     {
-      "id": "f18997a6-7c77-498c-a4b2-a770de2b8347",
-      "title": "Pitch: Fiz uma ferramenta open source em Rust para legendas e títulos animados, com CLI e servidor MCP",
-      "slug": "fiz-uma-ferramenta-open-source-em-rust-para-legendas-e-titulos-animados-com-cli-e-servidor-mcp",
-      "owner_username": "marqzdt",
+      "id": "3c4ffba8-7345-4be0-be03-672b40cbe925",
+      "title": "OpenAI: Exploits dinâmicos feitos por IA",
+      "slug": "openai-exploits-dinamicos-feitos-por-ia",
+      "owner_username": "Silva97",
+      "source_url": "https://blog.freedev.com.br/openai-exploits-din%C3%A2micos-feitos-por-ia-a9b5651e1981",
+      "tabcoins": 6,
+      "children_deep_count": 0,
+      "published_at": "2026-12-16T17:39:22.737Z",
+      "url": "https://www.tabnews.com.br/Silva97/openai-exploits-dinamicos-feitos-por-ia"
+    },
+    {
+      "id": "239dde37-0081-441b-b6d5-7109573b75dc",
+      "title": "Pitch: Abri sob licença MIT o framework de governança (AGENTS.md + JSON Schema) que uso para orquestrar agentes de IA em produção",
+      "slug": "abri-sob-licenca-mit-o-framework-de-governanca-agents-md-json-schema-que-uso-para-orquestrar-agentes-de-ia-em-producao",
+      "owner_username": "superpiposo",
+      "source_url": "https://github.com/superpiposo/agents-governance-framework",
+      "tabcoins": 3,
+      "children_deep_count": 2,
+      "published_at": "2026-12-16T22:00:54.507Z",
+      "url": "https://www.tabnews.com.br/superpiposo/abri-sob-licenca-mit-o-framework-de-governanca-agents-md-json-schema-que-uso-para-orquestrar-agentes-de-ia-em-producao"
+    },
+    {
+      "id": "5f356caf-271e-4fdf-b3d6-c35385fd34b4",
+      "title": "Preciso de um help na play store",
+      "slug": "preciso-de-um-help-na-play-store",
+      "owner_username": "santosfk",
+      "source_url": "https://hablase.app",
+      "tabcoins": 1,
+      "children_deep_count": 2,
+      "published_at": "2026-12-17T14:24:14.701Z",
+      "url": "https://www.tabnews.com.br/santosfk/preciso-de-um-help-na-play-store"
+    },
+    {
+      "id": "28dd4674-a70d-4c7f-9c41-74913c850db5",
+      "title": "API do PNCP na prática: 5 armadilhas que encontrei ao transformar licitações em JSON para agentes de IA",
+      "slug": "api-do-pncp-na-pratica-5-armadilhas-que-encontrei-ao-transformar-licitacoes-em-json-para-agentes-de-ia",
+      "owner_username": "BrazilDataTools",
       "source_url": null,
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-16T18:47:47.250Z",
-      "url": "https://www.tabnews.com.br/marqzdt/fiz-uma-ferramenta-open-source-em-rust-para-legendas-e-titulos-animados-com-cli-e-servidor-mcp"
+      "published_at": "2026-12-17T15:19:04.737Z",
+      "url": "https://www.tabnews.com.br/BrazilDataTools/api-do-pncp-na-pratica-5-armadilhas-que-encontrei-ao-transformar-licitacoes-em-json-para-agentes-de-ia"
     },
     {
-      "id": "e0ee04e8-ba97-4fdd-8879-38cdc1ad3f97",
-      "title": "Dark Basic Pro (só os antigos vão lembrar)",
-      "slug": "dark-basic-pro-so-os-antigos-vao-lembrar",
-      "owner_username": "Wellington79",
-      "source_url": "https://github.com/dark-basic-software-limited/dark-basic-pro",
+      "id": "22190445-e889-4bd4-9929-c5ff25bc7ee0",
+      "title": "Pitch: o que aprendi construindo e publicando três apps Android sozinho, do Android TV à localização em 15 idiomas",
+      "slug": "pitch-o-que-aprendi-construindo-e-publicando-tres-apps-android-sozinho-do-android-tv-a-localizacao-em-15-idiomas",
+      "owner_username": "jonasdesouzajr",
+      "source_url": null,
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-16T18:34:20.025Z",
-      "url": "https://www.tabnews.com.br/Wellington79/dark-basic-pro-so-os-antigos-vao-lembrar"
+      "published_at": "2026-12-17T14:02:08.584Z",
+      "url": "https://www.tabnews.com.br/jonasdesouzajr/pitch-o-que-aprendi-construindo-e-publicando-tres-apps-android-sozinho-do-android-tv-a-localizacao-em-15-idiomas"
     },
     {
-      "id": "276cddd3-c752-4c3a-9457-7b9ff1a02449",
-      "title": "IA encontra possíveis erros ou fraudes em centenas de artigos científicos",
-      "slug": "ia-encontra-possiveis-erros-ou-fraudes-em-centenas-de-artigos-cientificos",
-      "owner_username": "NewsletterOficial",
-      "source_url": "https://science.slashdot.org/story/26/12/16/0117251/ai-discovers-possible-errors-or-fraud-in-hundreds-of-science-papers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "id": "e94a6621-18bf-47ff-b4ca-802dc2e134b6",
+      "title": "Pitch: Web Audio API na prática: gerador de pulso de 165 Hz para tirar água do alto-falante e SSR multilíngue sem duplicar JS",
+      "slug": "web-audio-api-na-pratica-gerador-de-pulso-de-165-hz-para-tirar-agua-do-alto-falante-e-ssr-multilingue-sem-duplicar-js",
+      "owner_username": "jacksong",
+      "source_url": null,
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-16T18:11:52.308Z",
-      "url": "https://www.tabnews.com.br/NewsletterOficial/ia-encontra-possiveis-erros-ou-fraudes-em-centenas-de-artigos-cientificos"
+      "published_at": "2026-12-17T13:20:39.488Z",
+      "url": "https://www.tabnews.com.br/jacksong/web-audio-api-na-pratica-gerador-de-pulso-de-165-hz-para-tirar-agua-do-alto-falante-e-ssr-multilingue-sem-duplicar-js"
     },
     {
-      "id": "5460299c-964b-4269-b9ab-e7be6093b2a1",
-      "title": "Pitch: Painel estático de licitações abertas em MG com dados do PNCP",
-      "slug": "pitch-painel-estatico-de-licitacoes-abertas-em-mg-com-dados-do-pncp",
-      "owner_username": "ramongs1989",
-      "source_url": "https://licitacaomg.vercel.app/",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-16T17:53:32.677Z",
-      "url": "https://www.tabnews.com.br/ramongs1989/pitch-painel-estatico-de-licitacoes-abertas-em-mg-com-dados-do-pncp"
-    },
-    {
-      "id": "f3faaecf-da56-4057-81d5-fd29612c9792",
-      "title": "Fiz um sistema de vendas para cantina de igreja. É de graça, e o código é aberto.",
-      "slug": "fiz-um-sistema-de-vendas-para-cantina-de-igreja-e-de-graca-e-o-codigo-e-aberto",
-      "owner_username": "esmerio",
-      "source_url": "https://www.linkedin.com/pulse/fiz-um-sistema-de-vendas-para-cantina-igreja-%C3%A9-gra%C3%A7a-e-esmerio-neto-5e1wf/",
-      "tabcoins": 17,
-      "children_deep_count": 8,
-      "published_at": "2026-12-14T12:23:58.664Z",
-      "url": "https://www.tabnews.com.br/esmerio/fiz-um-sistema-de-vendas-para-cantina-de-igreja-e-de-graca-e-o-codigo-e-aberto"
+      "id": "6ddb0b91-e05a-47c2-ba9d-2ebce70ee56f",
+      "title": "Todos os meus projetos rodam na AWS por US$ 6 por mês",
+      "slug": "todos-os-meus-projetos-rodam-na-aws-por-us-6-por-mes",
+      "owner_username": "rfoel",
+      "source_url": "https://rfoel.dev/blog/aws-quase-de-graca/",
+      "tabcoins": 12,
+      "children_deep_count": 20,
+      "published_at": "2026-12-15T12:59:45.531Z",
+      "url": "https://www.tabnews.com.br/rfoel/todos-os-meus-projetos-rodam-na-aws-por-us-6-por-mes"
     },
     {
       "id": "f05e8bbc-e585-4f25-bc16-c55c4dc84d55",
@@ -84,32 +95,21 @@
       "slug": "nao-fui-um-bom-programador",
       "owner_username": "gneris",
       "source_url": null,
-      "tabcoins": 11,
-      "children_deep_count": 8,
+      "tabcoins": 12,
+      "children_deep_count": 10,
       "published_at": "2026-12-15T00:06:50.972Z",
       "url": "https://www.tabnews.com.br/gneris/nao-fui-um-bom-programador"
     },
     {
-      "id": "f0d9e7fe-c26f-4527-9646-deb3c07f8d68",
-      "title": "Pitch: Brazil Flood Map",
-      "slug": "brazil-flood-map",
-      "owner_username": "dirs",
-      "source_url": null,
-      "tabcoins": 7,
-      "children_deep_count": 3,
-      "published_at": "2026-12-14T00:20:22.803Z",
-      "url": "https://www.tabnews.com.br/dirs/brazil-flood-map"
-    },
-    {
-      "id": "0857a5a9-8184-411f-9db5-865ead823b0a",
-      "title": "Pitch: LiWD v0.2.0 Linux in Windows Desktop agora com 6 distros disponíveis para você instalar no Windows",
-      "slug": "liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows",
-      "owner_username": "TitenQ",
-      "source_url": null,
-      "tabcoins": 5,
-      "children_deep_count": 4,
-      "published_at": "2026-12-13T21:09:15.980Z",
-      "url": "https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows"
+      "id": "b0a90262-423a-43c6-b402-e578afb1967b",
+      "title": "Aspire no .NET: o que é e como começar",
+      "slug": "aspire-no-net-o-que-e-e-como-comecar",
+      "owner_username": "lzocateli",
+      "source_url": "https://zocate.li/posts/2026/net-aspire-o-que-e-como-implementar/",
+      "tabcoins": 4,
+      "children_deep_count": 0,
+      "published_at": "2026-12-14T17:31:27.981Z",
+      "url": "https://www.tabnews.com.br/lzocateli/aspire-no-net-o-que-e-e-como-comecar"
     }
   ]
 }
