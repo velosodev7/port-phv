@@ -1,16 +1,60 @@
 {
-  "updated_at": "2026-12-17T15:30:39.936Z",
+  "updated_at": "2026-12-18T15:30:14.097Z",
   "posts": [
     {
-      "id": "c8448334-f022-4aae-bccf-eb1ce9b5c38d",
-      "title": "Pitch: WhatsApp por REST + webhook, com exemplo Node.js sem dependências",
-      "slug": "pitch-whatsapp-por-rest-webhook-com-exemplo-node-js-sem-dependencias",
-      "owner_username": "iagovelasco",
+      "id": "25cb6cbd-ca15-45eb-9088-0a170f7aba55",
+      "title": "O problema do SaaS não é a Empresa de IA, mas sim a IA.",
+      "slug": "o-problema-do-saas-nao-e-a-empresa-de-ia-mas-sim-a-ia",
+      "owner_username": "welovetech",
       "source_url": null,
-      "tabcoins": 7,
-      "children_deep_count": 4,
-      "published_at": "2026-12-16T14:05:56.117Z",
-      "url": "https://www.tabnews.com.br/iagovelasco/pitch-whatsapp-por-rest-webhook-com-exemplo-node-js-sem-dependencias"
+      "tabcoins": 5,
+      "children_deep_count": 6,
+      "published_at": "2026-12-17T17:03:14.522Z",
+      "url": "https://www.tabnews.com.br/welovetech/o-problema-do-saas-nao-e-a-empresa-de-ia-mas-sim-a-ia"
+    },
+    {
+      "id": "2bc497ff-8fd8-4c5d-8e9c-5b64f5a40e56",
+      "title": ".local, .lan, home.arpa ou .internal: qual sufixo usar na rede de casa (e o que muda no HTTPS)",
+      "slug": "local-lan-home-arpa-ou-internal-qual-sufixo-usar-na-rede-de-casa-e-o-que-muda-no-https",
+      "owner_username": "bmarino01",
+      "source_url": "https://blog.brumarino.com/dominio-rede-casa/?de=tabnews",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-18T15:18:02.789Z",
+      "url": "https://www.tabnews.com.br/bmarino01/local-lan-home-arpa-ou-internal-qual-sufixo-usar-na-rede-de-casa-e-o-que-muda-no-https"
+    },
+    {
+      "id": "e66f820b-91f1-4c84-892c-816718948524",
+      "title": "Memoria de autoskills aberta",
+      "slug": "memoria-de-autoskills-aberta",
+      "owner_username": "EdilsonMaia",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-18T14:59:09.305Z",
+      "url": "https://www.tabnews.com.br/EdilsonMaia/memoria-de-autoskills-aberta"
+    },
+    {
+      "id": "687c11e8-f6f5-47bc-a951-e69e83810aa1",
+      "title": "Spec2Repo: agentes de IA passam em 91,9% dos testes, mas só 8,7% dos projetos saem completos",
+      "slug": "spec2repo-agentes-de-ia-passam-em-91-9-por-cento-dos-testes-mas-so-8-7-por-cento-dos-projetos-saem-completos",
+      "owner_username": "antikilahdjs",
+      "source_url": "https://blog.jefersonjeronimoai.online/2026/12/10/hf-paper-2612-13254/",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-18T14:58:47.115Z",
+      "url": "https://www.tabnews.com.br/antikilahdjs/spec2repo-agentes-de-ia-passam-em-91-9-por-cento-dos-testes-mas-so-8-7-por-cento-dos-projetos-saem-completos"
+    },
+    {
+      "id": "b2111127-fde0-47ca-845c-1c2ebd8729f6",
+      "title": "Pitch: como a equipe FeedTamer fez uma extensão entender qualquer link de canal do YouTube e ocultar os Shorts por padrão",
+      "slug": "pitch-como-a-equipe-feedtamer-fez-uma-extensao-entender-qualquer-link-de-canal-do-youtube-e-ocultar-os-shorts-por-padrao",
+      "owner_username": "FeedTamer",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-18T14:33:36.647Z",
+      "url": "https://www.tabnews.com.br/FeedTamer/pitch-como-a-equipe-feedtamer-fez-uma-extensao-entender-qualquer-link-de-canal-do-youtube-e-ocultar-os-shorts-por-padrao"
     },
     {
       "id": "3c4ffba8-7345-4be0-be03-672b40cbe925",
@@ -18,10 +62,32 @@
       "slug": "openai-exploits-dinamicos-feitos-por-ia",
       "owner_username": "Silva97",
       "source_url": "https://blog.freedev.com.br/openai-exploits-din%C3%A2micos-feitos-por-ia-a9b5651e1981",
-      "tabcoins": 6,
+      "tabcoins": 7,
       "children_deep_count": 0,
       "published_at": "2026-12-16T17:39:22.737Z",
       "url": "https://www.tabnews.com.br/Silva97/openai-exploits-dinamicos-feitos-por-ia"
+    },
+    {
+      "id": "c8448334-f022-4aae-bccf-eb1ce9b5c38d",
+      "title": "Pitch: WhatsApp por REST + webhook, com exemplo Node.js sem dependências",
+      "slug": "pitch-whatsapp-por-rest-webhook-com-exemplo-node-js-sem-dependencias",
+      "owner_username": "iagovelasco",
+      "source_url": null,
+      "tabcoins": 6,
+      "children_deep_count": 4,
+      "published_at": "2026-12-16T14:05:56.117Z",
+      "url": "https://www.tabnews.com.br/iagovelasco/pitch-whatsapp-por-rest-webhook-com-exemplo-node-js-sem-dependencias"
+    },
+    {
+      "id": "4e222cf9-f041-450f-b837-6e09acd144b1",
+      "title": "2 anos mantendo um SaaS multi-tenant sozinho: da VPS configurada na marra ao incidente de segurança e à escala com agentes de IA",
+      "slug": "2-anos-mantendo-um-saas-multi-tenant-sozinho-da-vps-configurada-na-marra-ao-incidente-de-seguranca-e-a-escala-com-agentes-de-ia",
+      "owner_username": "superpiposo",
+      "source_url": null,
+      "tabcoins": 4,
+      "children_deep_count": 2,
+      "published_at": "2026-12-16T17:46:38.548Z",
+      "url": "https://www.tabnews.com.br/superpiposo/2-anos-mantendo-um-saas-multi-tenant-sozinho-da-vps-configurada-na-marra-ao-incidente-de-seguranca-e-a-escala-com-agentes-de-ia"
     },
     {
       "id": "239dde37-0081-441b-b6d5-7109573b75dc",
@@ -30,86 +96,20 @@
       "owner_username": "superpiposo",
       "source_url": "https://github.com/superpiposo/agents-governance-framework",
       "tabcoins": 3,
-      "children_deep_count": 2,
+      "children_deep_count": 3,
       "published_at": "2026-12-16T22:00:54.507Z",
       "url": "https://www.tabnews.com.br/superpiposo/abri-sob-licenca-mit-o-framework-de-governanca-agents-md-json-schema-que-uso-para-orquestrar-agentes-de-ia-em-producao"
     },
     {
-      "id": "5f356caf-271e-4fdf-b3d6-c35385fd34b4",
-      "title": "Preciso de um help na play store",
-      "slug": "preciso-de-um-help-na-play-store",
-      "owner_username": "santosfk",
-      "source_url": "https://hablase.app",
-      "tabcoins": 1,
-      "children_deep_count": 2,
-      "published_at": "2026-12-17T14:24:14.701Z",
-      "url": "https://www.tabnews.com.br/santosfk/preciso-de-um-help-na-play-store"
-    },
-    {
-      "id": "28dd4674-a70d-4c7f-9c41-74913c850db5",
-      "title": "API do PNCP na prática: 5 armadilhas que encontrei ao transformar licitações em JSON para agentes de IA",
-      "slug": "api-do-pncp-na-pratica-5-armadilhas-que-encontrei-ao-transformar-licitacoes-em-json-para-agentes-de-ia",
-      "owner_username": "BrazilDataTools",
+      "id": "8a0ad8d8-4b28-42d3-9f00-440b487a612b",
+      "title": "Pitch: mapa gratuito de calibradores grátis vs pagos no Brasil (dados do OpenStreetMap)",
+      "slug": "pitch-mapa-gratuito-de-calibradores-gratis-vs-pagos-no-brasil-dados-do-openstreetmap",
+      "owner_username": "bikerone23",
       "source_url": null,
-      "tabcoins": 1,
+      "tabcoins": 3,
       "children_deep_count": 0,
-      "published_at": "2026-12-17T15:19:04.737Z",
-      "url": "https://www.tabnews.com.br/BrazilDataTools/api-do-pncp-na-pratica-5-armadilhas-que-encontrei-ao-transformar-licitacoes-em-json-para-agentes-de-ia"
-    },
-    {
-      "id": "22190445-e889-4bd4-9929-c5ff25bc7ee0",
-      "title": "Pitch: o que aprendi construindo e publicando três apps Android sozinho, do Android TV à localização em 15 idiomas",
-      "slug": "pitch-o-que-aprendi-construindo-e-publicando-tres-apps-android-sozinho-do-android-tv-a-localizacao-em-15-idiomas",
-      "owner_username": "jonasdesouzajr",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-17T14:02:08.584Z",
-      "url": "https://www.tabnews.com.br/jonasdesouzajr/pitch-o-que-aprendi-construindo-e-publicando-tres-apps-android-sozinho-do-android-tv-a-localizacao-em-15-idiomas"
-    },
-    {
-      "id": "e94a6621-18bf-47ff-b4ca-802dc2e134b6",
-      "title": "Pitch: Web Audio API na prática: gerador de pulso de 165 Hz para tirar água do alto-falante e SSR multilíngue sem duplicar JS",
-      "slug": "web-audio-api-na-pratica-gerador-de-pulso-de-165-hz-para-tirar-agua-do-alto-falante-e-ssr-multilingue-sem-duplicar-js",
-      "owner_username": "jacksong",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-17T13:20:39.488Z",
-      "url": "https://www.tabnews.com.br/jacksong/web-audio-api-na-pratica-gerador-de-pulso-de-165-hz-para-tirar-agua-do-alto-falante-e-ssr-multilingue-sem-duplicar-js"
-    },
-    {
-      "id": "6ddb0b91-e05a-47c2-ba9d-2ebce70ee56f",
-      "title": "Todos os meus projetos rodam na AWS por US$ 6 por mês",
-      "slug": "todos-os-meus-projetos-rodam-na-aws-por-us-6-por-mes",
-      "owner_username": "rfoel",
-      "source_url": "https://rfoel.dev/blog/aws-quase-de-graca/",
-      "tabcoins": 12,
-      "children_deep_count": 20,
-      "published_at": "2026-12-15T12:59:45.531Z",
-      "url": "https://www.tabnews.com.br/rfoel/todos-os-meus-projetos-rodam-na-aws-por-us-6-por-mes"
-    },
-    {
-      "id": "f05e8bbc-e585-4f25-bc16-c55c4dc84d55",
-      "title": "Não fui um bom programador",
-      "slug": "nao-fui-um-bom-programador",
-      "owner_username": "gneris",
-      "source_url": null,
-      "tabcoins": 12,
-      "children_deep_count": 10,
-      "published_at": "2026-12-15T00:06:50.972Z",
-      "url": "https://www.tabnews.com.br/gneris/nao-fui-um-bom-programador"
-    },
-    {
-      "id": "b0a90262-423a-43c6-b402-e578afb1967b",
-      "title": "Aspire no .NET: o que é e como começar",
-      "slug": "aspire-no-net-o-que-e-e-como-comecar",
-      "owner_username": "lzocateli",
-      "source_url": "https://zocate.li/posts/2026/net-aspire-o-que-e-como-implementar/",
-      "tabcoins": 4,
-      "children_deep_count": 0,
-      "published_at": "2026-12-14T17:31:27.981Z",
-      "url": "https://www.tabnews.com.br/lzocateli/aspire-no-net-o-que-e-e-como-comecar"
+      "published_at": "2026-12-15T16:40:52.118Z",
+      "url": "https://www.tabnews.com.br/bikerone23/pitch-mapa-gratuito-de-calibradores-gratis-vs-pagos-no-brasil-dados-do-openstreetmap"
     }
   ]
 }
