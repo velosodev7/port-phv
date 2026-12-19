@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-18T15:30:14.097Z",
+  "updated_at": "2026-12-19T14:49:08.886Z",
   "posts": [
     {
-      "id": "25cb6cbd-ca15-45eb-9088-0a170f7aba55",
-      "title": "O problema do SaaS não é a Empresa de IA, mas sim a IA.",
-      "slug": "o-problema-do-saas-nao-e-a-empresa-de-ia-mas-sim-a-ia",
-      "owner_username": "welovetech",
-      "source_url": null,
-      "tabcoins": 5,
-      "children_deep_count": 6,
-      "published_at": "2026-12-17T17:03:14.522Z",
-      "url": "https://www.tabnews.com.br/welovetech/o-problema-do-saas-nao-e-a-empresa-de-ia-mas-sim-a-ia"
-    },
-    {
-      "id": "2bc497ff-8fd8-4c5d-8e9c-5b64f5a40e56",
-      "title": ".local, .lan, home.arpa ou .internal: qual sufixo usar na rede de casa (e o que muda no HTTPS)",
-      "slug": "local-lan-home-arpa-ou-internal-qual-sufixo-usar-na-rede-de-casa-e-o-que-muda-no-https",
-      "owner_username": "bmarino01",
-      "source_url": "https://blog.brumarino.com/dominio-rede-casa/?de=tabnews",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-18T15:18:02.789Z",
-      "url": "https://www.tabnews.com.br/bmarino01/local-lan-home-arpa-ou-internal-qual-sufixo-usar-na-rede-de-casa-e-o-que-muda-no-https"
-    },
-    {
-      "id": "e66f820b-91f1-4c84-892c-816718948524",
-      "title": "Memoria de autoskills aberta",
-      "slug": "memoria-de-autoskills-aberta",
-      "owner_username": "EdilsonMaia",
+      "id": "89591989-f1e9-42e5-ae7e-4ba55bc8b98f",
+      "title": "MCP no NestJS e o que muda quando a IA ganha permissão nas suas APIs",
+      "slug": "mcp-no-nestjs-e-o-que-muda-quando-a-ia-ganha-permissao-nas-suas-apis",
+      "owner_username": "Tomaz",
       "source_url": null,
       "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-18T14:59:09.305Z",
-      "url": "https://www.tabnews.com.br/EdilsonMaia/memoria-de-autoskills-aberta"
+      "children_deep_count": 1,
+      "published_at": "2026-12-19T13:04:57.084Z",
+      "url": "https://www.tabnews.com.br/Tomaz/mcp-no-nestjs-e-o-que-muda-quando-a-ia-ganha-permissao-nas-suas-apis"
     },
     {
-      "id": "687c11e8-f6f5-47bc-a951-e69e83810aa1",
-      "title": "Spec2Repo: agentes de IA passam em 91,9% dos testes, mas só 8,7% dos projetos saem completos",
-      "slug": "spec2repo-agentes-de-ia-passam-em-91-9-por-cento-dos-testes-mas-so-8-7-por-cento-dos-projetos-saem-completos",
-      "owner_username": "antikilahdjs",
-      "source_url": "https://blog.jefersonjeronimoai.online/2026/12/10/hf-paper-2612-13254/",
+      "id": "641384ed-7901-44b1-a6d3-7dac32354713",
+      "title": "As questões do ENEM em que só 6% acertaram, segundo os microdados do INEP",
+      "slug": "as-questoes-do-enem-em-que-so-6-por-cento-acertaram-segundo-os-microdados-do-inep",
+      "owner_username": "henriquezw",
+      "source_url": "https://nogabarito.com.br/questoes/enem/mais-erradas",
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-18T14:58:47.115Z",
-      "url": "https://www.tabnews.com.br/antikilahdjs/spec2repo-agentes-de-ia-passam-em-91-9-por-cento-dos-testes-mas-so-8-7-por-cento-dos-projetos-saem-completos"
+      "published_at": "2026-12-19T14:04:07.324Z",
+      "url": "https://www.tabnews.com.br/henriquezw/as-questoes-do-enem-em-que-so-6-por-cento-acertaram-segundo-os-microdados-do-inep"
     },
     {
-      "id": "b2111127-fde0-47ca-845c-1c2ebd8729f6",
-      "title": "Pitch: como a equipe FeedTamer fez uma extensão entender qualquer link de canal do YouTube e ocultar os Shorts por padrão",
-      "slug": "pitch-como-a-equipe-feedtamer-fez-uma-extensao-entender-qualquer-link-de-canal-do-youtube-e-ocultar-os-shorts-por-padrao",
-      "owner_username": "FeedTamer",
+      "id": "a71c13c8-6ce6-415c-9daf-ae42b56dca51",
+      "title": "Como desativar a dublagem automática do YouTube no iPhone e traduzir vídeos para português sem voz robótica",
+      "slug": "como-desativar-a-dublagem-automatica-do-youtube-no-iphone-e-traduzir-videos-para-portugues-sem-voz-robotica",
+      "owner_username": "croontv",
+      "source_url": "https://github.com/croondottv/live-dubbing-benchmark",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-19T13:59:26.458Z",
+      "url": "https://www.tabnews.com.br/croontv/como-desativar-a-dublagem-automatica-do-youtube-no-iphone-e-traduzir-videos-para-portugues-sem-voz-robotica"
+    },
+    {
+      "id": "8d89f9cb-719f-4078-8fbe-9f8112cb966c",
+      "title": "🔥 O Melhor da Semana no TabNews #44",
+      "slug": "o-melhor-da-semana-no-tabnews-44",
+      "owner_username": "TabNewsDigest",
       "source_url": null,
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-18T14:33:36.647Z",
-      "url": "https://www.tabnews.com.br/FeedTamer/pitch-como-a-equipe-feedtamer-fez-uma-extensao-entender-qualquer-link-de-canal-do-youtube-e-ocultar-os-shorts-por-padrao"
+      "published_at": "2026-12-19T11:00:04.824Z",
+      "url": "https://www.tabnews.com.br/TabNewsDigest/o-melhor-da-semana-no-tabnews-44"
+    },
+    {
+      "id": "3c71ecab-3620-4c53-9b12-b7d2bdbfb9b4",
+      "title": "Voice AI: o Mito dos 300ms na Verificação",
+      "slug": "voice-ai-o-mito-dos-300ms-na-verificacao",
+      "owner_username": "kenimo49",
+      "source_url": "https://kenimoto.dev/pt/blog/voice-ai-verification-latency-tradeoff/",
+      "tabcoins": 3,
+      "children_deep_count": 4,
+      "published_at": "2026-12-18T12:00:09.040Z",
+      "url": "https://www.tabnews.com.br/kenimo49/voice-ai-o-mito-dos-300ms-na-verificacao"
     },
     {
       "id": "3c4ffba8-7345-4be0-be03-672b40cbe925",
@@ -68,15 +68,15 @@
       "url": "https://www.tabnews.com.br/Silva97/openai-exploits-dinamicos-feitos-por-ia"
     },
     {
-      "id": "c8448334-f022-4aae-bccf-eb1ce9b5c38d",
-      "title": "Pitch: WhatsApp por REST + webhook, com exemplo Node.js sem dependências",
-      "slug": "pitch-whatsapp-por-rest-webhook-com-exemplo-node-js-sem-dependencias",
-      "owner_username": "iagovelasco",
+      "id": "25cb6cbd-ca15-45eb-9088-0a170f7aba55",
+      "title": "O problema do SaaS não é a Empresa de IA, mas sim a IA.",
+      "slug": "o-problema-do-saas-nao-e-a-empresa-de-ia-mas-sim-a-ia",
+      "owner_username": "welovetech",
       "source_url": null,
-      "tabcoins": 6,
-      "children_deep_count": 4,
-      "published_at": "2026-12-16T14:05:56.117Z",
-      "url": "https://www.tabnews.com.br/iagovelasco/pitch-whatsapp-por-rest-webhook-com-exemplo-node-js-sem-dependencias"
+      "tabcoins": 5,
+      "children_deep_count": 6,
+      "published_at": "2026-12-17T17:03:14.522Z",
+      "url": "https://www.tabnews.com.br/welovetech/o-problema-do-saas-nao-e-a-empresa-de-ia-mas-sim-a-ia"
     },
     {
       "id": "4e222cf9-f041-450f-b837-6e09acd144b1",
@@ -84,8 +84,8 @@
       "slug": "2-anos-mantendo-um-saas-multi-tenant-sozinho-da-vps-configurada-na-marra-ao-incidente-de-seguranca-e-a-escala-com-agentes-de-ia",
       "owner_username": "superpiposo",
       "source_url": null,
-      "tabcoins": 4,
-      "children_deep_count": 2,
+      "tabcoins": 5,
+      "children_deep_count": 1,
       "published_at": "2026-12-16T17:46:38.548Z",
       "url": "https://www.tabnews.com.br/superpiposo/2-anos-mantendo-um-saas-multi-tenant-sozinho-da-vps-configurada-na-marra-ao-incidente-de-seguranca-e-a-escala-com-agentes-de-ia"
     },
@@ -96,20 +96,20 @@
       "owner_username": "superpiposo",
       "source_url": "https://github.com/superpiposo/agents-governance-framework",
       "tabcoins": 3,
-      "children_deep_count": 3,
+      "children_deep_count": 9,
       "published_at": "2026-12-16T22:00:54.507Z",
       "url": "https://www.tabnews.com.br/superpiposo/abri-sob-licenca-mit-o-framework-de-governanca-agents-md-json-schema-que-uso-para-orquestrar-agentes-de-ia-em-producao"
     },
     {
-      "id": "8a0ad8d8-4b28-42d3-9f00-440b487a612b",
-      "title": "Pitch: mapa gratuito de calibradores grátis vs pagos no Brasil (dados do OpenStreetMap)",
-      "slug": "pitch-mapa-gratuito-de-calibradores-gratis-vs-pagos-no-brasil-dados-do-openstreetmap",
-      "owner_username": "bikerone23",
-      "source_url": null,
-      "tabcoins": 3,
-      "children_deep_count": 0,
-      "published_at": "2026-12-15T16:40:52.118Z",
-      "url": "https://www.tabnews.com.br/bikerone23/pitch-mapa-gratuito-de-calibradores-gratis-vs-pagos-no-brasil-dados-do-openstreetmap"
+      "id": "f3faaecf-da56-4057-81d5-fd29612c9792",
+      "title": "Fiz um sistema de vendas para cantina de igreja. É de graça, e o código é aberto.",
+      "slug": "fiz-um-sistema-de-vendas-para-cantina-de-igreja-e-de-graca-e-o-codigo-e-aberto",
+      "owner_username": "esmerio",
+      "source_url": "https://www.linkedin.com/pulse/fiz-um-sistema-de-vendas-para-cantina-igreja-%C3%A9-gra%C3%A7a-e-esmerio-neto-5e1wf/",
+      "tabcoins": 18,
+      "children_deep_count": 10,
+      "published_at": "2026-12-14T12:23:58.664Z",
+      "url": "https://www.tabnews.com.br/esmerio/fiz-um-sistema-de-vendas-para-cantina-de-igreja-e-de-graca-e-o-codigo-e-aberto"
     }
   ]
 }
