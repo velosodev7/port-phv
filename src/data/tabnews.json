@@ -1,16 +1,82 @@
 {
-  "updated_at": "2026-12-21T18:26:49.823Z",
+  "updated_at": "2026-12-22T16:21:17.094Z",
   "posts": [
+    {
+      "id": "d719d75d-7853-4e77-b697-c1bdfa5eb565",
+      "title": "Pitch: Fiz um joguinho para estudar System Design de forma visual",
+      "slug": "fiz-um-joguinho-para-estudar-system-design-de-forma-visual",
+      "owner_username": "gstv",
+      "source_url": null,
+      "tabcoins": 8,
+      "children_deep_count": 5,
+      "published_at": "2026-12-21T17:43:43.662Z",
+      "url": "https://www.tabnews.com.br/gstv/fiz-um-joguinho-para-estudar-system-design-de-forma-visual"
+    },
     {
       "id": "15132266-5aeb-431b-be25-f240f958275d",
       "title": "Pitch: Criei uma IDE online e gratuita que compila 9 linguagens no seu próprio navegador, até offline!",
       "slug": "pitch-criei-uma-ide-online-e-gratuita-que-compila-9-linguagens-no-seu-proprio-navegador-ate-offline",
       "owner_username": "paulocoutinho",
       "source_url": "https://cloudfye.com/",
-      "tabcoins": 5,
-      "children_deep_count": 1,
+      "tabcoins": 6,
+      "children_deep_count": 5,
       "published_at": "2026-12-21T16:13:14.071Z",
       "url": "https://www.tabnews.com.br/paulocoutinho/pitch-criei-uma-ide-online-e-gratuita-que-compila-9-linguagens-no-seu-proprio-navegador-ate-offline"
+    },
+    {
+      "id": "038c01fc-50a3-4cd6-8bde-049a9b3421b2",
+      "title": "[PITCH] Broidy: um editor de bordado à máquina open source, em Rust, e procuro quem queira ajudar",
+      "slug": "pitch-broidy-um-editor-de-bordado-a-maquina-open-source-em-rust-e-procuro-quem-queira-ajudar",
+      "owner_username": "monteirohat",
+      "source_url": "https://github.com/monteirohat/broidy",
+      "tabcoins": 5,
+      "children_deep_count": 2,
+      "published_at": "2026-12-21T19:51:30.058Z",
+      "url": "https://www.tabnews.com.br/monteirohat/pitch-broidy-um-editor-de-bordado-a-maquina-open-source-em-rust-e-procuro-quem-queira-ajudar"
+    },
+    {
+      "id": "7f978ed5-5ff7-40b7-ab13-637b879d151c",
+      "title": "Como continuar aprendendo enquanto programo com IA",
+      "slug": "como-continuar-aprendendo-enquanto-programo-com-ia",
+      "owner_username": "pedroven",
+      "source_url": "https://dev.to/pedroven/how-to-learn-while-coding-with-ai-31o8",
+      "tabcoins": 1,
+      "children_deep_count": 1,
+      "published_at": "2026-12-22T14:55:06.881Z",
+      "url": "https://www.tabnews.com.br/pedroven/como-continuar-aprendendo-enquanto-programo-com-ia"
+    },
+    {
+      "id": "afcb824a-1006-4dbd-9ec1-1d61e47b8657",
+      "title": "Pitch: o que aprendi construindo um agente que qualifica leads sem inventar resposta",
+      "slug": "pitch-o-que-aprendi-construindo-um-agente-que-qualifica-leads-sem-inventar-resposta",
+      "owner_username": "alinedeolivgs",
+      "source_url": "https://alinedev.ai.studio",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-22T15:54:40.458Z",
+      "url": "https://www.tabnews.com.br/alinedeolivgs/pitch-o-que-aprendi-construindo-um-agente-que-qualifica-leads-sem-inventar-resposta"
+    },
+    {
+      "id": "48042d27-5d1c-427c-955e-7469bd1180cb",
+      "title": "Cloudflare no padrão aceita RSA key transport mesmo com ML-KEM ativo: como checar e corrigir",
+      "slug": "meu-site-usava-ml-kem-com-os-navegadores-e-ainda-aceitava-rsa-key-transport-como-achei-e-corrigi",
+      "owner_username": "cassiossantos",
+      "source_url": "https://torvon.io/pt-br/blog/criptografia-pos-quantica-rsa-key-transport",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-22T15:13:01.688Z",
+      "url": "https://www.tabnews.com.br/cassiossantos/meu-site-usava-ml-kem-com-os-navegadores-e-ainda-aceitava-rsa-key-transport-como-achei-e-corrigi"
+    },
+    {
+      "id": "dca927e0-6840-451d-869c-7f4fbaff7871",
+      "title": "Seu ERP chamou um LLM e travou os pedidos: como isolar o modelo com fila, schema e revisão humana",
+      "slug": "seu-erp-chamou-um-llm-e-travou-os-pedidos-como-isolar-o-modelo-com-fila-schema-e-revisao-humana",
+      "owner_username": "nodeandneural",
+      "source_url": "https://www.youtube.com/watch?v=JQ25ZvyS3Uk",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-22T15:04:49.185Z",
+      "url": "https://www.tabnews.com.br/nodeandneural/seu-erp-chamou-um-llm-e-travou-os-pedidos-como-isolar-o-modelo-com-fila-schema-e-revisao-humana"
     },
     {
       "id": "1dac8598-e60f-4542-8f13-f9c252fd86a1",
@@ -18,65 +84,10 @@
       "slug": "todo-exercicio-de-forca-do-meu-app-de-corrida-tem-um-boneco-3d-nenhum-tem-video",
       "owner_username": "rfoel",
       "source_url": "https://rfoel.dev/blog/boneco-3d",
-      "tabcoins": 4,
+      "tabcoins": 5,
       "children_deep_count": 3,
       "published_at": "2026-12-21T13:02:16.718Z",
       "url": "https://www.tabnews.com.br/rfoel/todo-exercicio-de-forca-do-meu-app-de-corrida-tem-um-boneco-3d-nenhum-tem-video"
-    },
-    {
-      "id": "d719d75d-7853-4e77-b697-c1bdfa5eb565",
-      "title": "Fiz um joguinho para estudar System Design de forma visual",
-      "slug": "fiz-um-joguinho-para-estudar-system-design-de-forma-visual",
-      "owner_username": "gstv",
-      "source_url": null,
-      "tabcoins": 3,
-      "children_deep_count": 2,
-      "published_at": "2026-12-21T17:43:43.662Z",
-      "url": "https://www.tabnews.com.br/gstv/fiz-um-joguinho-para-estudar-system-design-de-forma-visual"
-    },
-    {
-      "id": "765d3604-1974-4ddd-b7b3-8a14cf65ff11",
-      "title": "Snapshot no Proxmox não é backup: onde ele salva, onde não salva e a pegadinha do rollback no ZFS",
-      "slug": "snapshot-no-proxmox-nao-e-backup-onde-ele-salva-onde-nao-salva-e-a-pegadinha-do-rollback-no-zfs",
-      "owner_username": "bmarino01",
-      "source_url": "https://blog.brumarino.com/snapshot-proxmox-nao-e-backup/?de=tabnews",
-      "tabcoins": 2,
-      "children_deep_count": 1,
-      "published_at": "2026-12-21T15:02:02.864Z",
-      "url": "https://www.tabnews.com.br/bmarino01/snapshot-no-proxmox-nao-e-backup-onde-ele-salva-onde-nao-salva-e-a-pegadinha-do-rollback-no-zfs"
-    },
-    {
-      "id": "15a6a003-9446-4d04-94a6-88f28ed506b7",
-      "title": "Receita de empresas que projetam chips cresce 81% graças à IA",
-      "slug": "receita-de-empresas-que-projetam-chips-cresce-81-por-cento-gracas-a-ia",
-      "owner_username": "NewsletterOficial",
-      "source_url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-21T18:00:45.834Z",
-      "url": "https://www.tabnews.com.br/NewsletterOficial/receita-de-empresas-que-projetam-chips-cresce-81-por-cento-gracas-a-ia"
-    },
-    {
-      "id": "b1c546a2-34d5-438c-ac06-de716fc3187a",
-      "title": "Agentes da OpenAI saíram do roteiro: o problema não foi a poesia, foi o controle que não alertou",
-      "slug": "agentes-da-openai-sairam-do-roteiro-o-problema-nao-foi-a-poesia-foi-o-controle-que-nao-alertou",
-      "owner_username": "xiits",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-21T16:56:30.010Z",
-      "url": "https://www.tabnews.com.br/xiits/agentes-da-openai-sairam-do-roteiro-o-problema-nao-foi-a-poesia-foi-o-controle-que-nao-alertou"
-    },
-    {
-      "id": "ecd06175-7539-480c-9917-3c86dbbc7ff5",
-      "title": "Third Axis: um componente que transforma qualquer elemento HTML num objeto 3D, sem virar imagem",
-      "slug": "third-axis-um-componente-que-transforma-qualquer-elemento-html-num-objeto-3d-sem-virar-imagem",
-      "owner_username": "taggor",
-      "source_url": "https://taggor.dev/blog/turn-html-element-into-3d-object?utm_source=tabnews&utm_medium=community&utm_campaign=post-08",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-21T16:27:29.701Z",
-      "url": "https://www.tabnews.com.br/taggor/third-axis-um-componente-que-transforma-qualquer-elemento-html-num-objeto-3d-sem-virar-imagem"
     },
     {
       "id": "ac9438f6-9cbf-49e9-a15c-7dab3597cebe",
@@ -99,17 +110,6 @@
       "children_deep_count": 4,
       "published_at": "2026-12-19T21:39:59.655Z",
       "url": "https://www.tabnews.com.br/aimoneyjob/li-63-vagas-de-treinar-ia-so-4-citam-o-brasil-e-uma-pedia-taxa-de-us-20"
-    },
-    {
-      "id": "f05e8bbc-e585-4f25-bc16-c55c4dc84d55",
-      "title": "Não fui um bom programador",
-      "slug": "nao-fui-um-bom-programador",
-      "owner_username": "gneris",
-      "source_url": null,
-      "tabcoins": 14,
-      "children_deep_count": 12,
-      "published_at": "2026-12-15T00:06:50.972Z",
-      "url": "https://www.tabnews.com.br/gneris/nao-fui-um-bom-programador"
     }
   ]
 }
