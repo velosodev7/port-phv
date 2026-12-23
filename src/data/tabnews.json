@@ -1,14 +1,69 @@
 {
-  "updated_at": "2026-12-22T16:21:17.094Z",
+  "updated_at": "2026-12-23T16:08:59.371Z",
   "posts": [
+    {
+      "id": "c23cbf5b-e995-4f23-bab5-f2edabb5c55d",
+      "title": "O tokenizer 32K do nanochat divide o português",
+      "slug": "o-tokenizer-32k-do-nanochat-divide-o-portugues",
+      "owner_username": "kenimo49",
+      "source_url": "https://kenimoto.dev/pt/blog/nanochat-tokenizer-32768-portugues/",
+      "tabcoins": 4,
+      "children_deep_count": 1,
+      "published_at": "2026-12-23T12:00:04.640Z",
+      "url": "https://www.tabnews.com.br/kenimo49/o-tokenizer-32k-do-nanochat-divide-o-portugues"
+    },
+    {
+      "id": "0d8c20c1-4da1-454c-990a-d1e46d75e3cc",
+      "title": "Fiz uma alternativa open source e local às ferramentas pagas de cortes com IA",
+      "slug": "fiz-uma-alternativa-open-source-e-local-as-ferramentas-pagas-de-cortes-com-ia",
+      "owner_username": "progsemfronteiras",
+      "source_url": "https://github.com/robson-melo-dev/livecut",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-23T15:57:48.012Z",
+      "url": "https://www.tabnews.com.br/progsemfronteiras/fiz-uma-alternativa-open-source-e-local-as-ferramentas-pagas-de-cortes-com-ia"
+    },
+    {
+      "id": "94b83f62-7038-4412-aaa8-c2d868c07abd",
+      "title": "Pitch: como fazer um PDF caber em 2 MB sem chutar a qualidade",
+      "slug": "como-fazer-um-pdf-caber-em-2-mb-sem-chutar-a-qualidade",
+      "owner_username": "Imgnetic",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-23T15:55:11.702Z",
+      "url": "https://www.tabnews.com.br/Imgnetic/como-fazer-um-pdf-caber-em-2-mb-sem-chutar-a-qualidade"
+    },
+    {
+      "id": "a363cbb1-9623-4e12-b751-c971bb6f84c6",
+      "title": "Apresentando o Enxamecast, streaming de vídeo por torrent feito em Rust",
+      "slug": "apresentando-o-enxamecast-streaming-de-video-por-torrent-feito-em-rust",
+      "owner_username": "kadu2023",
+      "source_url": "https://ce4555678.github.io/enxamecast/pt-br",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-23T15:19:19.403Z",
+      "url": "https://www.tabnews.com.br/kadu2023/apresentando-o-enxamecast-streaming-de-video-por-torrent-feito-em-rust"
+    },
+    {
+      "id": "9eef7c00-d99f-441a-a816-3f6ae53bb277",
+      "title": "Como organizei um ebook com IA sem pedir o texto inteiro de uma vez (prompts que usei)",
+      "slug": "como-organizei-um-ebook-com-ia-sem-pedir-o-texto-inteiro-de-uma-vez-prompts-que-usei",
+      "owner_username": "iaproductacademy",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-23T15:14:23.274Z",
+      "url": "https://www.tabnews.com.br/iaproductacademy/como-organizei-um-ebook-com-ia-sem-pedir-o-texto-inteiro-de-uma-vez-prompts-que-usei"
+    },
     {
       "id": "d719d75d-7853-4e77-b697-c1bdfa5eb565",
       "title": "Pitch: Fiz um joguinho para estudar System Design de forma visual",
       "slug": "fiz-um-joguinho-para-estudar-system-design-de-forma-visual",
       "owner_username": "gstv",
       "source_url": null,
-      "tabcoins": 8,
-      "children_deep_count": 5,
+      "tabcoins": 14,
+      "children_deep_count": 10,
       "published_at": "2026-12-21T17:43:43.662Z",
       "url": "https://www.tabnews.com.br/gstv/fiz-um-joguinho-para-estudar-system-design-de-forma-visual"
     },
@@ -19,7 +74,7 @@
       "owner_username": "paulocoutinho",
       "source_url": "https://cloudfye.com/",
       "tabcoins": 6,
-      "children_deep_count": 5,
+      "children_deep_count": 7,
       "published_at": "2026-12-21T16:13:14.071Z",
       "url": "https://www.tabnews.com.br/paulocoutinho/pitch-criei-uma-ide-online-e-gratuita-que-compila-9-linguagens-no-seu-proprio-navegador-ate-offline"
     },
@@ -29,54 +84,10 @@
       "slug": "pitch-broidy-um-editor-de-bordado-a-maquina-open-source-em-rust-e-procuro-quem-queira-ajudar",
       "owner_username": "monteirohat",
       "source_url": "https://github.com/monteirohat/broidy",
-      "tabcoins": 5,
+      "tabcoins": 6,
       "children_deep_count": 2,
       "published_at": "2026-12-21T19:51:30.058Z",
       "url": "https://www.tabnews.com.br/monteirohat/pitch-broidy-um-editor-de-bordado-a-maquina-open-source-em-rust-e-procuro-quem-queira-ajudar"
-    },
-    {
-      "id": "7f978ed5-5ff7-40b7-ab13-637b879d151c",
-      "title": "Como continuar aprendendo enquanto programo com IA",
-      "slug": "como-continuar-aprendendo-enquanto-programo-com-ia",
-      "owner_username": "pedroven",
-      "source_url": "https://dev.to/pedroven/how-to-learn-while-coding-with-ai-31o8",
-      "tabcoins": 1,
-      "children_deep_count": 1,
-      "published_at": "2026-12-22T14:55:06.881Z",
-      "url": "https://www.tabnews.com.br/pedroven/como-continuar-aprendendo-enquanto-programo-com-ia"
-    },
-    {
-      "id": "afcb824a-1006-4dbd-9ec1-1d61e47b8657",
-      "title": "Pitch: o que aprendi construindo um agente que qualifica leads sem inventar resposta",
-      "slug": "pitch-o-que-aprendi-construindo-um-agente-que-qualifica-leads-sem-inventar-resposta",
-      "owner_username": "alinedeolivgs",
-      "source_url": "https://alinedev.ai.studio",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-22T15:54:40.458Z",
-      "url": "https://www.tabnews.com.br/alinedeolivgs/pitch-o-que-aprendi-construindo-um-agente-que-qualifica-leads-sem-inventar-resposta"
-    },
-    {
-      "id": "48042d27-5d1c-427c-955e-7469bd1180cb",
-      "title": "Cloudflare no padrão aceita RSA key transport mesmo com ML-KEM ativo: como checar e corrigir",
-      "slug": "meu-site-usava-ml-kem-com-os-navegadores-e-ainda-aceitava-rsa-key-transport-como-achei-e-corrigi",
-      "owner_username": "cassiossantos",
-      "source_url": "https://torvon.io/pt-br/blog/criptografia-pos-quantica-rsa-key-transport",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-22T15:13:01.688Z",
-      "url": "https://www.tabnews.com.br/cassiossantos/meu-site-usava-ml-kem-com-os-navegadores-e-ainda-aceitava-rsa-key-transport-como-achei-e-corrigi"
-    },
-    {
-      "id": "dca927e0-6840-451d-869c-7f4fbaff7871",
-      "title": "Seu ERP chamou um LLM e travou os pedidos: como isolar o modelo com fila, schema e revisão humana",
-      "slug": "seu-erp-chamou-um-llm-e-travou-os-pedidos-como-isolar-o-modelo-com-fila-schema-e-revisao-humana",
-      "owner_username": "nodeandneural",
-      "source_url": "https://www.youtube.com/watch?v=JQ25ZvyS3Uk",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-22T15:04:49.185Z",
-      "url": "https://www.tabnews.com.br/nodeandneural/seu-erp-chamou-um-llm-e-travou-os-pedidos-como-isolar-o-modelo-com-fila-schema-e-revisao-humana"
     },
     {
       "id": "1dac8598-e60f-4542-8f13-f9c252fd86a1",
@@ -90,26 +101,15 @@
       "url": "https://www.tabnews.com.br/rfoel/todo-exercicio-de-forca-do-meu-app-de-corrida-tem-um-boneco-3d-nenhum-tem-video"
     },
     {
-      "id": "ac9438f6-9cbf-49e9-a15c-7dab3597cebe",
-      "title": "Pitch: Fiz o Percepto: caderno interativo open-source para entender Deep Learning do Perceptron ao RAG direto no navegador",
-      "slug": "fiz-o-percepto-caderno-interativo-open-source-para-entender-deep-learning-do-perceptron-ao-rag-direto-no-navegador",
-      "owner_username": "pgump",
+      "id": "a0e2299e-304e-4d42-839c-9bbbfeedc203",
+      "title": "Divulgue seu projeto Open Source aqui.",
+      "slug": "divulgue-seu-projeto-open-source-aqui",
+      "owner_username": "GermanSparrow",
       "source_url": null,
-      "tabcoins": 3,
-      "children_deep_count": 3,
-      "published_at": "2026-12-19T21:47:58.395Z",
-      "url": "https://www.tabnews.com.br/pgump/fiz-o-percepto-caderno-interativo-open-source-para-entender-deep-learning-do-perceptron-ao-rag-direto-no-navegador"
-    },
-    {
-      "id": "8cf4d494-3726-486a-872d-2e3ffa158e79",
-      "title": "Pitch: Li 63 vagas de \"treinar IA\". Só 4 citam o Brasil (e os sinais de alerta)",
-      "slug": "li-63-vagas-de-treinar-ia-so-4-citam-o-brasil-e-uma-pedia-taxa-de-us-20",
-      "owner_username": "aimoneyjob",
-      "source_url": null,
-      "tabcoins": 3,
-      "children_deep_count": 4,
-      "published_at": "2026-12-19T21:39:59.655Z",
-      "url": "https://www.tabnews.com.br/aimoneyjob/li-63-vagas-de-treinar-ia-so-4-citam-o-brasil-e-uma-pedia-taxa-de-us-20"
+      "tabcoins": 11,
+      "children_deep_count": 23,
+      "published_at": "2026-11-22T23:04:48.996Z",
+      "url": "https://www.tabnews.com.br/GermanSparrow/divulgue-seu-projeto-open-source-aqui"
     }
   ]
 }
