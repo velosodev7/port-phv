@@ -1,49 +1,60 @@
 {
-  "updated_at": "2026-12-24T16:00:24.083Z",
+  "updated_at": "2026-12-25T16:08:26.374Z",
   "posts": [
     {
-      "id": "e4379415-8d41-434c-be95-1df4f14b0bbc",
-      "title": "O código que a IA gera está certo. O problema é que ninguém revisou a arquitetura.",
-      "slug": "o-codigo-que-a-ia-gera-esta-certo-o-problema-e-que-ninguem-revisou-a-arquitetura",
-      "owner_username": "MarceloCruzIA",
+      "id": "0b7ea952-888c-4edb-98c5-3b5e1b84a5ae",
+      "title": "Pitch: Biblo: um app pra acompanhar a leitura da Bíblia capítulo a capítulo",
+      "slug": "biblo-um-app-pra-acompanhar-a-leitura-da-biblia-capitulo-a-capitulo",
+      "owner_username": "ecthon",
+      "source_url": "https://www.usebiblo.com/",
+      "tabcoins": 5,
+      "children_deep_count": 0,
+      "published_at": "2026-12-24T16:40:41.140Z",
+      "url": "https://www.tabnews.com.br/ecthon/biblo-um-app-pra-acompanhar-a-leitura-da-biblia-capitulo-a-capitulo"
+    },
+    {
+      "id": "cfb32de0-e0fb-44d0-b14b-55a375f0926a",
+      "title": "Autenticado não é autorizado",
+      "slug": "autenticado-nao-e-autorizado",
+      "owner_username": "lucaskaminski",
+      "source_url": "https://lucas-kaminski.dev/blog/autenticado-nao-e-autorizado/",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-25T15:00:29.870Z",
+      "url": "https://www.tabnews.com.br/lucaskaminski/autenticado-nao-e-autorizado"
+    },
+    {
+      "id": "75fe0f28-4bcb-46af-85a8-80dfb4edec91",
+      "title": "Pitch: Fiz um leitor de EPUB e um livro de 130 KB derrubava ele",
+      "slug": "fiz-um-leitor-de-epub-e-um-livro-de-130-kb-derrubava-ele",
+      "owner_username": "pmota",
       "source_url": null,
       "tabcoins": 1,
-      "children_deep_count": 2,
-      "published_at": "2026-12-24T15:04:59.846Z",
-      "url": "https://www.tabnews.com.br/MarceloCruzIA/o-codigo-que-a-ia-gera-esta-certo-o-problema-e-que-ninguem-revisou-a-arquitetura"
+      "children_deep_count": 0,
+      "published_at": "2026-12-25T14:28:12.681Z",
+      "url": "https://www.tabnews.com.br/pmota/fiz-um-leitor-de-epub-e-um-livro-de-130-kb-derrubava-ele"
     },
     {
-      "id": "99440e3f-393d-4799-ae08-533113d0d223",
-      "title": "Playwright MCP na prática: a IA abrindo o navegador para descobrir locators antes de você escrever o teste",
-      "slug": "playwright-mcp-na-pratica-a-ia-abrindo-o-navegador-para-descobrir-locators-antes-de-voce-escrever-o-teste",
-      "owner_username": "samuelmmjr",
-      "source_url": "https://playqalab.com.br/artigos/playwright-mcp-claude?utm_source=tabnews&utm_medium=post&utm_campaign=serie-qa-ia",
+      "id": "336827a7-3939-4be6-8baa-79510bf665ae",
+      "title": "Pitch: Lancei o FinSync: controle financeiro gratuito para casais com Next.js, Supabase RLS e leitura de Pix em 3 camadas (Gemini + Claude + OCR local)",
+      "slug": "lancei-o-finsync-controle-financeiro-gratuito-para-casais-com-next-js-supabase-rls-e-leitura-de-pix-em-3-camadas-gemini-claude-ocr-local",
+      "owner_username": "finsync",
+      "source_url": "https://finsync.online",
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-24T15:52:47.272Z",
-      "url": "https://www.tabnews.com.br/samuelmmjr/playwright-mcp-na-pratica-a-ia-abrindo-o-navegador-para-descobrir-locators-antes-de-voce-escrever-o-teste"
+      "published_at": "2026-12-25T14:23:13.529Z",
+      "url": "https://www.tabnews.com.br/finsync/lancei-o-finsync-controle-financeiro-gratuito-para-casais-com-next-js-supabase-rls-e-leitura-de-pix-em-3-camadas-gemini-claude-ocr-local"
     },
     {
-      "id": "4b1c354d-4751-4405-a386-2ccec4f9d902",
-      "title": "Auditoria independente revela falhas graves nas defesas da Anthropic contra agentes de IA desonestos",
-      "slug": "auditoria-independente-revela-falhas-graves-nas-defesas-da-anthropic-contra-agentes-de-ia-desonestos",
-      "owner_username": "NewsletterOficial",
-      "source_url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "id": "457baa9d-3c8b-4c7c-8621-c7bf054d05df",
+      "title": "Pitch: Orare, meu primeiro app Android (e troco testes)",
+      "slug": "pitch-orare-meu-primeiro-app-android-e-troco-testes",
+      "owner_username": "rafinhaweb",
+      "source_url": null,
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-24T15:30:45.801Z",
-      "url": "https://www.tabnews.com.br/NewsletterOficial/auditoria-independente-revela-falhas-graves-nas-defesas-da-anthropic-contra-agentes-de-ia-desonestos"
-    },
-    {
-      "id": "519fc392-4014-4f90-990b-ad72159ea292",
-      "title": "1 ano construindo um agente de vendas que origina R$ 15 milhões por mês sozinho: o que eu aprendi",
-      "slug": "1-ano-construindo-um-agente-de-vendas-que-origina-r-15-milhoes-por-mes-sozinho-o-que-eu-aprendi",
-      "owner_username": "beerandcode",
-      "source_url": "https://blog.beerandcode.com.br/tutoriais/agente-de-ia-para-vendas-licoes?utm_source=tabnews&utm_medium=referral",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-24T15:03:58.297Z",
-      "url": "https://www.tabnews.com.br/beerandcode/1-ano-construindo-um-agente-de-vendas-que-origina-r-15-milhoes-por-mes-sozinho-o-que-eu-aprendi"
+      "published_at": "2026-12-25T14:22:54.143Z",
+      "url": "https://www.tabnews.com.br/rafinhaweb/pitch-orare-meu-primeiro-app-android-e-troco-testes"
     },
     {
       "id": "c23cbf5b-e995-4f23-bab5-f2edabb5c55d",
@@ -55,6 +66,17 @@
       "children_deep_count": 1,
       "published_at": "2026-12-23T12:00:04.640Z",
       "url": "https://www.tabnews.com.br/kenimo49/o-tokenizer-32k-do-nanochat-divide-o-portugues"
+    },
+    {
+      "id": "760f8b31-8949-44e9-8484-4bffd547dd62",
+      "title": "🇧🇷 A Evolução da Plataforma Gov.br (2000–2026)",
+      "slug": "a-evolucao-da-plataforma-gov-br-20002026",
+      "owner_username": "MrJ",
+      "source_url": "https://crom.run/",
+      "tabcoins": 46,
+      "children_deep_count": 13,
+      "published_at": "2026-01-19T16:01:39.779Z",
+      "url": "https://www.tabnews.com.br/MrJ/a-evolucao-da-plataforma-gov-br-20002026"
     },
     {
       "id": "d719d75d-7853-4e77-b697-c1bdfa5eb565",
@@ -88,28 +110,6 @@
       "children_deep_count": 2,
       "published_at": "2026-12-21T19:51:30.058Z",
       "url": "https://www.tabnews.com.br/monteirohat/pitch-broidy-um-editor-de-bordado-a-maquina-open-source-em-rust-e-procuro-quem-queira-ajudar"
-    },
-    {
-      "id": "a0e2299e-304e-4d42-839c-9bbbfeedc203",
-      "title": "Divulgue seu projeto Open Source aqui.",
-      "slug": "divulgue-seu-projeto-open-source-aqui",
-      "owner_username": "GermanSparrow",
-      "source_url": null,
-      "tabcoins": 11,
-      "children_deep_count": 24,
-      "published_at": "2026-11-22T23:04:48.996Z",
-      "url": "https://www.tabnews.com.br/GermanSparrow/divulgue-seu-projeto-open-source-aqui"
-    },
-    {
-      "id": "25cb6cbd-ca15-45eb-9088-0a170f7aba55",
-      "title": "O problema do SaaS não é a Empresa de IA, mas sim a IA.",
-      "slug": "o-problema-do-saas-nao-e-a-empresa-de-ia-mas-sim-a-ia",
-      "owner_username": "welovetech",
-      "source_url": null,
-      "tabcoins": 5,
-      "children_deep_count": 6,
-      "published_at": "2026-12-17T17:03:14.522Z",
-      "url": "https://www.tabnews.com.br/welovetech/o-problema-do-saas-nao-e-a-empresa-de-ia-mas-sim-a-ia"
     }
   ]
 }
