@@ -1,6 +1,61 @@
 {
-  "updated_at": "2026-12-25T16:08:26.374Z",
+  "updated_at": "2026-12-26T15:25:36.034Z",
   "posts": [
+    {
+      "id": "e899f18a-353c-4adf-81e0-2322ee391d03",
+      "title": "Pitch:  Já pensaste em aprender outras formas de Programar? [Prolog]",
+      "slug": "prolog-ja-pensaste-em-aprender-outras-formas-de-programar",
+      "owner_username": "kiluzx",
+      "source_url": null,
+      "tabcoins": 3,
+      "children_deep_count": 5,
+      "published_at": "2026-12-25T19:06:39.896Z",
+      "url": "https://www.tabnews.com.br/kiluzx/prolog-ja-pensaste-em-aprender-outras-formas-de-programar"
+    },
+    {
+      "id": "93ac3aa2-757a-4c77-b93a-aeda4ab59a2b",
+      "title": "Site de conteúdo estático: página de categoria desde o começo ou só depois?",
+      "slug": "site-de-conteudo-estatico-pagina-de-categoria-desde-o-comeco-ou-so-depois",
+      "owner_username": "NykkoIA",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-26T15:17:47.983Z",
+      "url": "https://www.tabnews.com.br/NykkoIA/site-de-conteudo-estatico-pagina-de-categoria-desde-o-comeco-ou-so-depois"
+    },
+    {
+      "id": "8c1884fc-9c80-45e0-b531-1d37233824e5",
+      "title": "Pitch: lemos os termos de 6.631 programas de afiliados e o parser achou que R$ 43,20 eram US$ 43,20",
+      "slug": "pitch-lemos-os-termos-de-6-631-programas-de-afiliados-e-o-parser-achou-que-r-43-20-eram-us-43-20",
+      "owner_username": "BestAffiliatePrograms",
+      "source_url": "https://bestaffiliateprograms.cc/pt/saas-b2b-recorrente?utm_source=tabnews&utm_medium=community&utm_campaign=pt-saas-2027",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-26T14:58:49.020Z",
+      "url": "https://www.tabnews.com.br/BestAffiliatePrograms/pitch-lemos-os-termos-de-6-631-programas-de-afiliados-e-o-parser-achou-que-r-43-20-eram-us-43-20"
+    },
+    {
+      "id": "5fce61b8-b20e-4ff5-8659-6bdc04d7406c",
+      "title": "Brasil debate fiscalização de grandes plataformas",
+      "slug": "brasil-debate-fiscalizacao-de-grandes-plataformas",
+      "owner_username": "jabuticaba404",
+      "source_url": "https://tecnoblog.net/noticias/camara-aprova-pl-das-big-techs-para-fiscalizar-plataformas-digitais/",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-26T14:55:18.269Z",
+      "url": "https://www.tabnews.com.br/jabuticaba404/brasil-debate-fiscalizacao-de-grandes-plataformas"
+    },
+    {
+      "id": "eafd1436-8de3-49ff-9553-adcdbd57f958",
+      "title": "Pitch: PDFaha, ferramentas de PDF gratuitas que rodam no navegador",
+      "slug": "pitch-pdfaha-ferramentas-de-pdf-que-rodam-no-navegador-sem-enviar-o-arquivo",
+      "owner_username": "pdfaha",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-26T14:45:51.904Z",
+      "url": "https://www.tabnews.com.br/pdfaha/pitch-pdfaha-ferramentas-de-pdf-que-rodam-no-navegador-sem-enviar-o-arquivo"
+    },
     {
       "id": "0b7ea952-888c-4edb-98c5-3b5e1b84a5ae",
       "title": "Pitch: Biblo: um app pra acompanhar a leitura da Bíblia capítulo a capítulo",
@@ -13,70 +68,26 @@
       "url": "https://www.tabnews.com.br/ecthon/biblo-um-app-pra-acompanhar-a-leitura-da-biblia-capitulo-a-capitulo"
     },
     {
-      "id": "cfb32de0-e0fb-44d0-b14b-55a375f0926a",
-      "title": "Autenticado não é autorizado",
-      "slug": "autenticado-nao-e-autorizado",
-      "owner_username": "lucaskaminski",
-      "source_url": "https://lucas-kaminski.dev/blog/autenticado-nao-e-autorizado/",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-25T15:00:29.870Z",
-      "url": "https://www.tabnews.com.br/lucaskaminski/autenticado-nao-e-autorizado"
-    },
-    {
-      "id": "75fe0f28-4bcb-46af-85a8-80dfb4edec91",
-      "title": "Pitch: Fiz um leitor de EPUB e um livro de 130 KB derrubava ele",
-      "slug": "fiz-um-leitor-de-epub-e-um-livro-de-130-kb-derrubava-ele",
-      "owner_username": "pmota",
+      "id": "4b4ef715-2840-4a2f-8914-dc9d6e3f7742",
+      "title": "Tentando construir um pedaço de internet mais massa",
+      "slug": "tentando-construir-um-pedaco-de-internet-mais-massa",
+      "owner_username": "filipedeschamps",
       "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-25T14:28:12.681Z",
-      "url": "https://www.tabnews.com.br/pmota/fiz-um-leitor-de-epub-e-um-livro-de-130-kb-derrubava-ele"
+      "tabcoins": 298,
+      "children_deep_count": 787,
+      "published_at": "2022-05-06T15:20:01.158Z",
+      "url": "https://www.tabnews.com.br/filipedeschamps/tentando-construir-um-pedaco-de-internet-mais-massa"
     },
     {
-      "id": "336827a7-3939-4be6-8baa-79510bf665ae",
-      "title": "Pitch: Lancei o FinSync: controle financeiro gratuito para casais com Next.js, Supabase RLS e leitura de Pix em 3 camadas (Gemini + Claude + OCR local)",
-      "slug": "lancei-o-finsync-controle-financeiro-gratuito-para-casais-com-next-js-supabase-rls-e-leitura-de-pix-em-3-camadas-gemini-claude-ocr-local",
-      "owner_username": "finsync",
-      "source_url": "https://finsync.online",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-25T14:23:13.529Z",
-      "url": "https://www.tabnews.com.br/finsync/lancei-o-finsync-controle-financeiro-gratuito-para-casais-com-next-js-supabase-rls-e-leitura-de-pix-em-3-camadas-gemini-claude-ocr-local"
-    },
-    {
-      "id": "457baa9d-3c8b-4c7c-8621-c7bf054d05df",
-      "title": "Pitch: Orare, meu primeiro app Android (e troco testes)",
-      "slug": "pitch-orare-meu-primeiro-app-android-e-troco-testes",
-      "owner_username": "rafinhaweb",
+      "id": "a0e2299e-304e-4d42-839c-9bbbfeedc203",
+      "title": "Divulgue seu projeto Open Source aqui.",
+      "slug": "divulgue-seu-projeto-open-source-aqui",
+      "owner_username": "GermanSparrow",
       "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-25T14:22:54.143Z",
-      "url": "https://www.tabnews.com.br/rafinhaweb/pitch-orare-meu-primeiro-app-android-e-troco-testes"
-    },
-    {
-      "id": "c23cbf5b-e995-4f23-bab5-f2edabb5c55d",
-      "title": "O tokenizer 32K do nanochat divide o português",
-      "slug": "o-tokenizer-32k-do-nanochat-divide-o-portugues",
-      "owner_username": "kenimo49",
-      "source_url": "https://kenimoto.dev/pt/blog/nanochat-tokenizer-32768-portugues/",
-      "tabcoins": 4,
-      "children_deep_count": 1,
-      "published_at": "2026-12-23T12:00:04.640Z",
-      "url": "https://www.tabnews.com.br/kenimo49/o-tokenizer-32k-do-nanochat-divide-o-portugues"
-    },
-    {
-      "id": "760f8b31-8949-44e9-8484-4bffd547dd62",
-      "title": "🇧🇷 A Evolução da Plataforma Gov.br (2000–2026)",
-      "slug": "a-evolucao-da-plataforma-gov-br-20002026",
-      "owner_username": "MrJ",
-      "source_url": "https://crom.run/",
-      "tabcoins": 46,
-      "children_deep_count": 13,
-      "published_at": "2026-01-19T16:01:39.779Z",
-      "url": "https://www.tabnews.com.br/MrJ/a-evolucao-da-plataforma-gov-br-20002026"
+      "tabcoins": 11,
+      "children_deep_count": 26,
+      "published_at": "2026-11-22T23:04:48.996Z",
+      "url": "https://www.tabnews.com.br/GermanSparrow/divulgue-seu-projeto-open-source-aqui"
     },
     {
       "id": "d719d75d-7853-4e77-b697-c1bdfa5eb565",
@@ -85,7 +96,7 @@
       "owner_username": "gstv",
       "source_url": null,
       "tabcoins": 14,
-      "children_deep_count": 10,
+      "children_deep_count": 11,
       "published_at": "2026-12-21T17:43:43.662Z",
       "url": "https://www.tabnews.com.br/gstv/fiz-um-joguinho-para-estudar-system-design-de-forma-visual"
     },
@@ -96,20 +107,9 @@
       "owner_username": "paulocoutinho",
       "source_url": "https://cloudfye.com/",
       "tabcoins": 6,
-      "children_deep_count": 7,
+      "children_deep_count": 9,
       "published_at": "2026-12-21T16:13:14.071Z",
       "url": "https://www.tabnews.com.br/paulocoutinho/pitch-criei-uma-ide-online-e-gratuita-que-compila-9-linguagens-no-seu-proprio-navegador-ate-offline"
-    },
-    {
-      "id": "038c01fc-50a3-4cd6-8bde-049a9b3421b2",
-      "title": "[PITCH] Broidy: um editor de bordado à máquina open source, em Rust, e procuro quem queira ajudar",
-      "slug": "pitch-broidy-um-editor-de-bordado-a-maquina-open-source-em-rust-e-procuro-quem-queira-ajudar",
-      "owner_username": "monteirohat",
-      "source_url": "https://github.com/monteirohat/broidy",
-      "tabcoins": 6,
-      "children_deep_count": 2,
-      "published_at": "2026-12-21T19:51:30.058Z",
-      "url": "https://www.tabnews.com.br/monteirohat/pitch-broidy-um-editor-de-bordado-a-maquina-open-source-em-rust-e-procuro-quem-queira-ajudar"
     }
   ]
 }
