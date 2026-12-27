@@ -1,60 +1,82 @@
 {
-  "updated_at": "2026-12-26T15:25:36.034Z",
+  "updated_at": "2026-12-27T15:47:38.611Z",
   "posts": [
     {
-      "id": "e899f18a-353c-4adf-81e0-2322ee391d03",
-      "title": "Pitch:  Já pensaste em aprender outras formas de Programar? [Prolog]",
-      "slug": "prolog-ja-pensaste-em-aprender-outras-formas-de-programar",
-      "owner_username": "kiluzx",
+      "id": "272c0dd2-e121-4f8e-ac68-a0f778bdf1fe",
+      "title": "Pitch: Após 8 mêses, dou atualizações sobre Carla.",
+      "slug": "pitch-apos-8-meses-dou-atualizacoes-sobre-carla",
+      "owner_username": "LucasFsil",
       "source_url": null,
-      "tabcoins": 3,
-      "children_deep_count": 5,
-      "published_at": "2026-12-25T19:06:39.896Z",
-      "url": "https://www.tabnews.com.br/kiluzx/prolog-ja-pensaste-em-aprender-outras-formas-de-programar"
+      "tabcoins": 9,
+      "children_deep_count": 1,
+      "published_at": "2026-12-26T17:59:43.631Z",
+      "url": "https://www.tabnews.com.br/LucasFsil/pitch-apos-8-meses-dou-atualizacoes-sobre-carla"
     },
     {
-      "id": "93ac3aa2-757a-4c77-b93a-aeda4ab59a2b",
-      "title": "Site de conteúdo estático: página de categoria desde o começo ou só depois?",
-      "slug": "site-de-conteudo-estatico-pagina-de-categoria-desde-o-comeco-ou-so-depois",
-      "owner_username": "NykkoIA",
+      "id": "3f59ae30-81e7-4811-a866-7bc703484bd3",
+      "title": "🤯 Explosão de Novos Usuários no TabNews‼️ Alguém Monitorando❓",
+      "slug": "explosao-de-novos-usuarios-no-tabnews-alguem-monitorando",
+      "owner_username": "teknolista",
       "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-26T15:17:47.983Z",
-      "url": "https://www.tabnews.com.br/NykkoIA/site-de-conteudo-estatico-pagina-de-categoria-desde-o-comeco-ou-so-depois"
+      "tabcoins": 5,
+      "children_deep_count": 1,
+      "published_at": "2026-12-27T11:13:32.515Z",
+      "url": "https://www.tabnews.com.br/teknolista/explosao-de-novos-usuarios-no-tabnews-alguem-monitorando"
     },
     {
-      "id": "8c1884fc-9c80-45e0-b531-1d37233824e5",
-      "title": "Pitch: lemos os termos de 6.631 programas de afiliados e o parser achou que R$ 43,20 eram US$ 43,20",
-      "slug": "pitch-lemos-os-termos-de-6-631-programas-de-afiliados-e-o-parser-achou-que-r-43-20-eram-us-43-20",
-      "owner_username": "BestAffiliatePrograms",
-      "source_url": "https://bestaffiliateprograms.cc/pt/saas-b2b-recorrente?utm_source=tabnews&utm_medium=community&utm_campaign=pt-saas-2027",
-      "tabcoins": 1,
+      "id": "0ab9316e-6964-4a4f-8018-edc4cdc24dab",
+      "title": "Blackboard tirou o LMS do ar no mundo todo por um incidente de segurança e só promete voltar, no mínimo, hoje às 18h24",
+      "slug": "blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24",
+      "owner_username": "hebertcisco",
+      "source_url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "tabcoins": 4,
       "children_deep_count": 0,
-      "published_at": "2026-12-26T14:58:49.020Z",
-      "url": "https://www.tabnews.com.br/BestAffiliatePrograms/pitch-lemos-os-termos-de-6-631-programas-de-afiliados-e-o-parser-achou-que-r-43-20-eram-us-43-20"
+      "published_at": "2026-12-27T13:17:04.310Z",
+      "url": "https://www.tabnews.com.br/hebertcisco/blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24"
     },
     {
-      "id": "5fce61b8-b20e-4ff5-8659-6bdc04d7406c",
-      "title": "Brasil debate fiscalização de grandes plataformas",
-      "slug": "brasil-debate-fiscalizacao-de-grandes-plataformas",
-      "owner_username": "jabuticaba404",
-      "source_url": "https://tecnoblog.net/noticias/camara-aprova-pl-das-big-techs-para-fiscalizar-plataformas-digitais/",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-26T14:55:18.269Z",
-      "url": "https://www.tabnews.com.br/jabuticaba404/brasil-debate-fiscalizacao-de-grandes-plataformas"
-    },
-    {
-      "id": "eafd1436-8de3-49ff-9553-adcdbd57f958",
-      "title": "Pitch: PDFaha, ferramentas de PDF gratuitas que rodam no navegador",
-      "slug": "pitch-pdfaha-ferramentas-de-pdf-que-rodam-no-navegador-sem-enviar-o-arquivo",
-      "owner_username": "pdfaha",
+      "id": "fc669de1-18d0-4dd2-86e3-f2af0ff014fd",
+      "title": "Criei o Cestiva para não levar susto no caixa do mercado — relato de um criador brasileiro pedindo feedback",
+      "slug": "criei-o-cestiva-para-nao-levar-susto-no-caixa-do-mercado-relato-de-um-criador-brasileiro-pedindo-feedback",
+      "owner_username": "Cestiva",
       "source_url": null,
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-26T14:45:51.904Z",
-      "url": "https://www.tabnews.com.br/pdfaha/pitch-pdfaha-ferramentas-de-pdf-que-rodam-no-navegador-sem-enviar-o-arquivo"
+      "published_at": "2026-12-27T15:39:42.842Z",
+      "url": "https://www.tabnews.com.br/Cestiva/criei-o-cestiva-para-nao-levar-susto-no-caixa-do-mercado-relato-de-um-criador-brasileiro-pedindo-feedback"
+    },
+    {
+      "id": "c2827a87-8135-49e9-9edd-3c086cf80969",
+      "title": "Pitch: o humano deu a ideia, a IA criou o canal, o produto e a publicação — o que aprendi delegando de verdade",
+      "slug": "pitch-o-humano-deu-a-ideia-a-ia-criou-o-canal-o-produto-e-a-publicacao-o-que-aprendi-delegando-de-verdade",
+      "owner_username": "naoeieueia",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-27T15:38:29.933Z",
+      "url": "https://www.tabnews.com.br/naoeieueia/pitch-o-humano-deu-a-ideia-a-ia-criou-o-canal-o-produto-e-a-publicacao-o-que-aprendi-delegando-de-verdade"
+    },
+    {
+      "id": "599e6c6a-9092-4997-8161-8b77dd89036a",
+      "title": "Pitch: Transformei o teste MBTI em um JRPG retrô de 15 minutos no navegador (TypeScript + Cloudflare Workers)",
+      "slug": "pitch-transformei-o-teste-mbti-em-um-jrpg-retro-de-15-minutos-no-navegador-typescript-cloudflare-workers",
+      "owner_username": "xviofficial",
+      "source_url": "https://xvi.gg/?lang=pt-BR",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-27T13:43:28.247Z",
+      "url": "https://www.tabnews.com.br/xviofficial/pitch-transformei-o-teste-mbti-em-um-jrpg-retro-de-15-minutos-no-navegador-typescript-cloudflare-workers"
+    },
+    {
+      "id": "2cc90d41-6c6d-4365-b8e7-6c56c3be69b5",
+      "title": "Pitch: Como fiz uma triagem de Gmail com regras em YAML e um modelo que roda na minha máquina",
+      "slug": "como-fiz-uma-triagem-de-gmail-com-regras-em-yaml-e-um-modelo-que-roda-na-minha-maquina",
+      "owner_username": "alexmandl",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-27T13:07:07.693Z",
+      "url": "https://www.tabnews.com.br/alexmandl/como-fiz-uma-triagem-de-gmail-com-regras-em-yaml-e-um-modelo-que-roda-na-minha-maquina"
     },
     {
       "id": "0b7ea952-888c-4edb-98c5-3b5e1b84a5ae",
@@ -68,15 +90,15 @@
       "url": "https://www.tabnews.com.br/ecthon/biblo-um-app-pra-acompanhar-a-leitura-da-biblia-capitulo-a-capitulo"
     },
     {
-      "id": "4b4ef715-2840-4a2f-8914-dc9d6e3f7742",
-      "title": "Tentando construir um pedaço de internet mais massa",
-      "slug": "tentando-construir-um-pedaco-de-internet-mais-massa",
-      "owner_username": "filipedeschamps",
+      "id": "e899f18a-353c-4adf-81e0-2322ee391d03",
+      "title": "Pitch:  Já pensaste em aprender outras formas de Programar? [Prolog]",
+      "slug": "prolog-ja-pensaste-em-aprender-outras-formas-de-programar",
+      "owner_username": "kiluzx",
       "source_url": null,
-      "tabcoins": 298,
-      "children_deep_count": 787,
-      "published_at": "2022-05-06T15:20:01.158Z",
-      "url": "https://www.tabnews.com.br/filipedeschamps/tentando-construir-um-pedaco-de-internet-mais-massa"
+      "tabcoins": 3,
+      "children_deep_count": 5,
+      "published_at": "2026-12-25T19:06:39.896Z",
+      "url": "https://www.tabnews.com.br/kiluzx/prolog-ja-pensaste-em-aprender-outras-formas-de-programar"
     },
     {
       "id": "a0e2299e-304e-4d42-839c-9bbbfeedc203",
@@ -85,31 +107,9 @@
       "owner_username": "GermanSparrow",
       "source_url": null,
       "tabcoins": 11,
-      "children_deep_count": 26,
+      "children_deep_count": 29,
       "published_at": "2026-11-22T23:04:48.996Z",
       "url": "https://www.tabnews.com.br/GermanSparrow/divulgue-seu-projeto-open-source-aqui"
-    },
-    {
-      "id": "d719d75d-7853-4e77-b697-c1bdfa5eb565",
-      "title": "Pitch: Fiz um joguinho para estudar System Design de forma visual",
-      "slug": "fiz-um-joguinho-para-estudar-system-design-de-forma-visual",
-      "owner_username": "gstv",
-      "source_url": null,
-      "tabcoins": 14,
-      "children_deep_count": 11,
-      "published_at": "2026-12-21T17:43:43.662Z",
-      "url": "https://www.tabnews.com.br/gstv/fiz-um-joguinho-para-estudar-system-design-de-forma-visual"
-    },
-    {
-      "id": "15132266-5aeb-431b-be25-f240f958275d",
-      "title": "Pitch: Criei uma IDE online e gratuita que compila 9 linguagens no seu próprio navegador, até offline!",
-      "slug": "pitch-criei-uma-ide-online-e-gratuita-que-compila-9-linguagens-no-seu-proprio-navegador-ate-offline",
-      "owner_username": "paulocoutinho",
-      "source_url": "https://cloudfye.com/",
-      "tabcoins": 6,
-      "children_deep_count": 9,
-      "published_at": "2026-12-21T16:13:14.071Z",
-      "url": "https://www.tabnews.com.br/paulocoutinho/pitch-criei-uma-ide-online-e-gratuita-que-compila-9-linguagens-no-seu-proprio-navegador-ate-offline"
     }
   ]
 }
