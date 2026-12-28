@@ -1,27 +1,71 @@
 {
-  "updated_at": "2026-12-27T15:47:38.611Z",
+  "updated_at": "2026-12-28T19:37:44.151Z",
   "posts": [
-    {
-      "id": "272c0dd2-e121-4f8e-ac68-a0f778bdf1fe",
-      "title": "Pitch: Após 8 mêses, dou atualizações sobre Carla.",
-      "slug": "pitch-apos-8-meses-dou-atualizacoes-sobre-carla",
-      "owner_username": "LucasFsil",
-      "source_url": null,
-      "tabcoins": 9,
-      "children_deep_count": 1,
-      "published_at": "2026-12-26T17:59:43.631Z",
-      "url": "https://www.tabnews.com.br/LucasFsil/pitch-apos-8-meses-dou-atualizacoes-sobre-carla"
-    },
     {
       "id": "3f59ae30-81e7-4811-a866-7bc703484bd3",
       "title": "🤯 Explosão de Novos Usuários no TabNews‼️ Alguém Monitorando❓",
       "slug": "explosao-de-novos-usuarios-no-tabnews-alguem-monitorando",
       "owner_username": "teknolista",
       "source_url": null,
-      "tabcoins": 5,
-      "children_deep_count": 1,
+      "tabcoins": 7,
+      "children_deep_count": 9,
       "published_at": "2026-12-27T11:13:32.515Z",
       "url": "https://www.tabnews.com.br/teknolista/explosao-de-novos-usuarios-no-tabnews-alguem-monitorando"
+    },
+    {
+      "id": "1e2387a4-50ae-4202-b67b-866886735933",
+      "title": "Pitch: Lancei o Atalaia v0.1.0: watchdog open source (MIT) para agentes de IA em produção com alertas grátis e LGPD-by-design",
+      "slug": "lancei-o-atalaia-v0-1-0-watchdog-open-source-mit-para-agentes-de-ia-em-producao-com-alertas-gratis-e-lgpd-by-design",
+      "owner_username": "brunomachadonoronhacreator",
+      "source_url": "https://github.com/brunomachadonoronha-creator/atalaia-ai",
+      "tabcoins": 2,
+      "children_deep_count": 4,
+      "published_at": "2026-12-28T05:36:30.300Z",
+      "url": "https://www.tabnews.com.br/brunomachadonoronhacreator/lancei-o-atalaia-v0-1-0-watchdog-open-source-mit-para-agentes-de-ia-em-producao-com-alertas-gratis-e-lgpd-by-design"
+    },
+    {
+      "id": "1f6fdeff-b165-4e35-8b18-c0b24325b35b",
+      "title": "[Pitch] Obrigado pelas 5 estrelas no LuwiCheats! ⭐",
+      "slug": "pitch-obrigado-pelas-5-estrelas-no-luwicheats",
+      "owner_username": "lucasgab2230",
+      "source_url": "https://github.com/lucasgab2230/LuwiCheats",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-28T19:32:14.773Z",
+      "url": "https://www.tabnews.com.br/lucasgab2230/pitch-obrigado-pelas-5-estrelas-no-luwicheats"
+    },
+    {
+      "id": "50c3fd5b-3253-4059-8edc-47c90b5f6010",
+      "title": "[PITCH] Três ferramentas para resolver problemas reais de planilhas, sem mensalidade e com preço livre",
+      "slug": "pitch-tres-ferramentas-para-resolver-problemas-reais-de-planilhas-sem-mensalidade-e-com-preco-livre",
+      "owner_username": "aureliowozhiak",
+      "source_url": "https://aureliowozhiak.com/act/",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-28T19:13:49.655Z",
+      "url": "https://www.tabnews.com.br/aureliowozhiak/pitch-tres-ferramentas-para-resolver-problemas-reais-de-planilhas-sem-mensalidade-e-com-preco-livre"
+    },
+    {
+      "id": "dbc4e8da-2c5d-46a8-a3c5-768df8b6805c",
+      "title": "Relato, dev jr!",
+      "slug": "relato-dev-jr",
+      "owner_username": "Denver",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-28T18:47:31.830Z",
+      "url": "https://www.tabnews.com.br/Denver/relato-dev-jr"
+    },
+    {
+      "id": "f983bb34-b41f-42b6-94c1-511913119a86",
+      "title": "Microsoft prepara driver nativo que pode deixar SSDs NVMe até 34% mais rápidos no Windows 11",
+      "slug": "microsoft-prepara-driver-nativo-que-pode-deixar-ssds-nvme-ate-34-por-cento-mais-rapidos-no-windows-11",
+      "owner_username": "NewsletterOficial",
+      "source_url": "https://tecnoblog.net/noticias/microsoft-quer-deixar-seu-ssd-34-mais-rapido-no-windows/",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-28T18:30:45.693Z",
+      "url": "https://www.tabnews.com.br/NewsletterOficial/microsoft-prepara-driver-nativo-que-pode-deixar-ssds-nvme-ate-34-por-cento-mais-rapidos-no-windows-11"
     },
     {
       "id": "0ab9316e-6964-4a4f-8018-edc4cdc24dab",
@@ -35,81 +79,37 @@
       "url": "https://www.tabnews.com.br/hebertcisco/blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24"
     },
     {
-      "id": "fc669de1-18d0-4dd2-86e3-f2af0ff014fd",
-      "title": "Criei o Cestiva para não levar susto no caixa do mercado — relato de um criador brasileiro pedindo feedback",
-      "slug": "criei-o-cestiva-para-nao-levar-susto-no-caixa-do-mercado-relato-de-um-criador-brasileiro-pedindo-feedback",
-      "owner_username": "Cestiva",
+      "id": "272c0dd2-e121-4f8e-ac68-a0f778bdf1fe",
+      "title": "Pitch: Após 8 mêses, dou atualizações sobre Carla.",
+      "slug": "pitch-apos-8-meses-dou-atualizacoes-sobre-carla",
+      "owner_username": "LucasFsil",
       "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-27T15:39:42.842Z",
-      "url": "https://www.tabnews.com.br/Cestiva/criei-o-cestiva-para-nao-levar-susto-no-caixa-do-mercado-relato-de-um-criador-brasileiro-pedindo-feedback"
+      "tabcoins": 9,
+      "children_deep_count": 2,
+      "published_at": "2026-12-26T17:59:43.631Z",
+      "url": "https://www.tabnews.com.br/LucasFsil/pitch-apos-8-meses-dou-atualizacoes-sobre-carla"
     },
     {
-      "id": "c2827a87-8135-49e9-9edd-3c086cf80969",
-      "title": "Pitch: o humano deu a ideia, a IA criou o canal, o produto e a publicação — o que aprendi delegando de verdade",
-      "slug": "pitch-o-humano-deu-a-ideia-a-ia-criou-o-canal-o-produto-e-a-publicacao-o-que-aprendi-delegando-de-verdade",
-      "owner_username": "naoeieueia",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-27T15:38:29.933Z",
-      "url": "https://www.tabnews.com.br/naoeieueia/pitch-o-humano-deu-a-ideia-a-ia-criou-o-canal-o-produto-e-a-publicacao-o-que-aprendi-delegando-de-verdade"
+      "id": "038c01fc-50a3-4cd6-8bde-049a9b3421b2",
+      "title": "[PITCH] Broidy: um editor de bordado à máquina open source, em Rust, e procuro quem queira ajudar",
+      "slug": "pitch-broidy-um-editor-de-bordado-a-maquina-open-source-em-rust-e-procuro-quem-queira-ajudar",
+      "owner_username": "monteirohat",
+      "source_url": "https://github.com/monteirohat/broidy",
+      "tabcoins": 6,
+      "children_deep_count": 4,
+      "published_at": "2026-12-21T19:51:30.058Z",
+      "url": "https://www.tabnews.com.br/monteirohat/pitch-broidy-um-editor-de-bordado-a-maquina-open-source-em-rust-e-procuro-quem-queira-ajudar"
     },
     {
-      "id": "599e6c6a-9092-4997-8161-8b77dd89036a",
-      "title": "Pitch: Transformei o teste MBTI em um JRPG retrô de 15 minutos no navegador (TypeScript + Cloudflare Workers)",
-      "slug": "pitch-transformei-o-teste-mbti-em-um-jrpg-retro-de-15-minutos-no-navegador-typescript-cloudflare-workers",
-      "owner_username": "xviofficial",
-      "source_url": "https://xvi.gg/?lang=pt-BR",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-27T13:43:28.247Z",
-      "url": "https://www.tabnews.com.br/xviofficial/pitch-transformei-o-teste-mbti-em-um-jrpg-retro-de-15-minutos-no-navegador-typescript-cloudflare-workers"
-    },
-    {
-      "id": "2cc90d41-6c6d-4365-b8e7-6c56c3be69b5",
-      "title": "Pitch: Como fiz uma triagem de Gmail com regras em YAML e um modelo que roda na minha máquina",
-      "slug": "como-fiz-uma-triagem-de-gmail-com-regras-em-yaml-e-um-modelo-que-roda-na-minha-maquina",
-      "owner_username": "alexmandl",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-27T13:07:07.693Z",
-      "url": "https://www.tabnews.com.br/alexmandl/como-fiz-uma-triagem-de-gmail-com-regras-em-yaml-e-um-modelo-que-roda-na-minha-maquina"
-    },
-    {
-      "id": "0b7ea952-888c-4edb-98c5-3b5e1b84a5ae",
-      "title": "Pitch: Biblo: um app pra acompanhar a leitura da Bíblia capítulo a capítulo",
-      "slug": "biblo-um-app-pra-acompanhar-a-leitura-da-biblia-capitulo-a-capitulo",
-      "owner_username": "ecthon",
-      "source_url": "https://www.usebiblo.com/",
+      "id": "030d2ee6-0a7e-4a96-9b82-864825a65a37",
+      "title": "[ BUG ] Falha permite enviar mensagem em grupos fechados no WhatsApp",
+      "slug": "bug-falha-permite-enviar-mensagem-em-grupos-fechados-no-whatsapp",
+      "owner_username": "jonatanfroes",
+      "source_url": "https://www.jornalopcao.com.br/tecnologia/empresa-goiana-de-ia-detecta-falha-de-seguranca-grave-no-aplicativo-whatsapp-544454/",
       "tabcoins": 5,
-      "children_deep_count": 0,
-      "published_at": "2026-12-24T16:40:41.140Z",
-      "url": "https://www.tabnews.com.br/ecthon/biblo-um-app-pra-acompanhar-a-leitura-da-biblia-capitulo-a-capitulo"
-    },
-    {
-      "id": "e899f18a-353c-4adf-81e0-2322ee391d03",
-      "title": "Pitch:  Já pensaste em aprender outras formas de Programar? [Prolog]",
-      "slug": "prolog-ja-pensaste-em-aprender-outras-formas-de-programar",
-      "owner_username": "kiluzx",
-      "source_url": null,
-      "tabcoins": 3,
-      "children_deep_count": 5,
-      "published_at": "2026-12-25T19:06:39.896Z",
-      "url": "https://www.tabnews.com.br/kiluzx/prolog-ja-pensaste-em-aprender-outras-formas-de-programar"
-    },
-    {
-      "id": "a0e2299e-304e-4d42-839c-9bbbfeedc203",
-      "title": "Divulgue seu projeto Open Source aqui.",
-      "slug": "divulgue-seu-projeto-open-source-aqui",
-      "owner_username": "GermanSparrow",
-      "source_url": null,
-      "tabcoins": 11,
-      "children_deep_count": 29,
-      "published_at": "2026-11-22T23:04:48.996Z",
-      "url": "https://www.tabnews.com.br/GermanSparrow/divulgue-seu-projeto-open-source-aqui"
+      "children_deep_count": 2,
+      "published_at": "2023-10-30T18:59:42.549Z",
+      "url": "https://www.tabnews.com.br/jonatanfroes/bug-falha-permite-enviar-mensagem-em-grupos-fechados-no-whatsapp"
     }
   ]
 }
