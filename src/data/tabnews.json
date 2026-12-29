@@ -1,71 +1,82 @@
 {
-  "updated_at": "2026-12-28T19:37:44.151Z",
+  "updated_at": "2026-12-29T16:53:03.076Z",
   "posts": [
+    {
+      "id": "b2a0c6ab-fc4b-4da3-925e-32b16dfc7faa",
+      "title": "Pitch: Visualizador DXF 100% client-side no navegador: parsing ASCII R12–R2018, medição IEEE-754 e conformidade LGPD sem upload",
+      "slug": "visualizador-dxf-100-por-cento-client-side-no-navegador-parsing-ascii-r12r2018-medicao-ieee-754-e-conformidade-lgpd-sem-upload",
+      "owner_username": "leon202404",
+      "source_url": "https://stlutils.com/pt-BR/dxf-viewer?utm_source=tabnews.com.br",
+      "tabcoins": 4,
+      "children_deep_count": 0,
+      "published_at": "2026-12-29T10:34:58.685Z",
+      "url": "https://www.tabnews.com.br/leon202404/visualizador-dxf-100-por-cento-client-side-no-navegador-parsing-ascii-r12r2018-medicao-ieee-754-e-conformidade-lgpd-sem-upload"
+    },
+    {
+      "id": "ff47015c-b03e-45e2-afbf-8a9dd55a2fcb",
+      "title": "PHP 8.2 perde o suporte de segurança em 31 de dezembro, e quem usa o PPA antigo do Ubuntu já ficou sem as correções de dezembro",
+      "slug": "php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-e-quem-usa-o-ppa-antigo-do-ubuntu-ja-ficou-sem-as-correcoes-de-dezembro",
+      "owner_username": "hebertcisco",
+      "source_url": "https://www.ryan-ops.com/en/blog/php-8-2-end-of-life/",
+      "tabcoins": 2,
+      "children_deep_count": 0,
+      "published_at": "2026-12-29T15:36:46.331Z",
+      "url": "https://www.tabnews.com.br/hebertcisco/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-e-quem-usa-o-ppa-antigo-do-ubuntu-ja-ficou-sem-as-correcoes-de-dezembro"
+    },
+    {
+      "id": "9c6db19b-90fb-4389-bf7f-d87383606752",
+      "title": "Pitch: era pra ser um escritório quieto, agora tem uma cidade embaixo do bueiro",
+      "slug": "pitch-era-pra-ser-um-escritorio-quieto-agora-tem-uma-cidade-embaixo-do-bueiro",
+      "owner_username": "banju",
+      "source_url": null,
+      "tabcoins": 2,
+      "children_deep_count": 0,
+      "published_at": "2026-12-29T15:08:11.255Z",
+      "url": "https://www.tabnews.com.br/banju/pitch-era-pra-ser-um-escritorio-quieto-agora-tem-uma-cidade-embaixo-do-bueiro"
+    },
+    {
+      "id": "d767bc9c-69f1-4537-a5e7-f82bcc585ab3",
+      "title": "Transformei meu celular Android num painel de atalhos para o Mac",
+      "slug": "transformei-meu-celular-android-num-painel-de-atalhos-para-o-mac",
+      "owner_username": "gpaiva",
+      "source_url": "https://ogabspaiva.com.br/teclapad?utm_source=tabnews&utm_medium=social&utm_campaign=acesso_antecipado",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-29T16:49:01.510Z",
+      "url": "https://www.tabnews.com.br/gpaiva/transformei-meu-celular-android-num-painel-de-atalhos-para-o-mac"
+    },
+    {
+      "id": "d44dbfea-8428-4d8e-a92c-6e563ec8a670",
+      "title": "4 armadilhas silenciosas ao processar cadeias de opções dos EUA em Python",
+      "slug": "4-armadilhas-silenciosas-ao-processar-cadeias-de-opcoes-dos-eua-em-python",
+      "owner_username": "TangKengZai",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-29T15:39:59.400Z",
+      "url": "https://www.tabnews.com.br/TangKengZai/4-armadilhas-silenciosas-ao-processar-cadeias-de-opcoes-dos-eua-em-python"
+    },
+    {
+      "id": "272c0dd2-e121-4f8e-ac68-a0f778bdf1fe",
+      "title": "Pitch: Após 8 mêses, dou atualizações sobre Carla.",
+      "slug": "pitch-apos-8-meses-dou-atualizacoes-sobre-carla",
+      "owner_username": "LucasFsil",
+      "source_url": null,
+      "tabcoins": 10,
+      "children_deep_count": 2,
+      "published_at": "2026-12-26T17:59:43.631Z",
+      "url": "https://www.tabnews.com.br/LucasFsil/pitch-apos-8-meses-dou-atualizacoes-sobre-carla"
+    },
     {
       "id": "3f59ae30-81e7-4811-a866-7bc703484bd3",
       "title": "🤯 Explosão de Novos Usuários no TabNews‼️ Alguém Monitorando❓",
       "slug": "explosao-de-novos-usuarios-no-tabnews-alguem-monitorando",
       "owner_username": "teknolista",
       "source_url": null,
-      "tabcoins": 7,
-      "children_deep_count": 9,
+      "tabcoins": 8,
+      "children_deep_count": 10,
       "published_at": "2026-12-27T11:13:32.515Z",
       "url": "https://www.tabnews.com.br/teknolista/explosao-de-novos-usuarios-no-tabnews-alguem-monitorando"
-    },
-    {
-      "id": "1e2387a4-50ae-4202-b67b-866886735933",
-      "title": "Pitch: Lancei o Atalaia v0.1.0: watchdog open source (MIT) para agentes de IA em produção com alertas grátis e LGPD-by-design",
-      "slug": "lancei-o-atalaia-v0-1-0-watchdog-open-source-mit-para-agentes-de-ia-em-producao-com-alertas-gratis-e-lgpd-by-design",
-      "owner_username": "brunomachadonoronhacreator",
-      "source_url": "https://github.com/brunomachadonoronha-creator/atalaia-ai",
-      "tabcoins": 2,
-      "children_deep_count": 4,
-      "published_at": "2026-12-28T05:36:30.300Z",
-      "url": "https://www.tabnews.com.br/brunomachadonoronhacreator/lancei-o-atalaia-v0-1-0-watchdog-open-source-mit-para-agentes-de-ia-em-producao-com-alertas-gratis-e-lgpd-by-design"
-    },
-    {
-      "id": "1f6fdeff-b165-4e35-8b18-c0b24325b35b",
-      "title": "[Pitch] Obrigado pelas 5 estrelas no LuwiCheats! ⭐",
-      "slug": "pitch-obrigado-pelas-5-estrelas-no-luwicheats",
-      "owner_username": "lucasgab2230",
-      "source_url": "https://github.com/lucasgab2230/LuwiCheats",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-28T19:32:14.773Z",
-      "url": "https://www.tabnews.com.br/lucasgab2230/pitch-obrigado-pelas-5-estrelas-no-luwicheats"
-    },
-    {
-      "id": "50c3fd5b-3253-4059-8edc-47c90b5f6010",
-      "title": "[PITCH] Três ferramentas para resolver problemas reais de planilhas, sem mensalidade e com preço livre",
-      "slug": "pitch-tres-ferramentas-para-resolver-problemas-reais-de-planilhas-sem-mensalidade-e-com-preco-livre",
-      "owner_username": "aureliowozhiak",
-      "source_url": "https://aureliowozhiak.com/act/",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-28T19:13:49.655Z",
-      "url": "https://www.tabnews.com.br/aureliowozhiak/pitch-tres-ferramentas-para-resolver-problemas-reais-de-planilhas-sem-mensalidade-e-com-preco-livre"
-    },
-    {
-      "id": "dbc4e8da-2c5d-46a8-a3c5-768df8b6805c",
-      "title": "Relato, dev jr!",
-      "slug": "relato-dev-jr",
-      "owner_username": "Denver",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-28T18:47:31.830Z",
-      "url": "https://www.tabnews.com.br/Denver/relato-dev-jr"
-    },
-    {
-      "id": "f983bb34-b41f-42b6-94c1-511913119a86",
-      "title": "Microsoft prepara driver nativo que pode deixar SSDs NVMe até 34% mais rápidos no Windows 11",
-      "slug": "microsoft-prepara-driver-nativo-que-pode-deixar-ssds-nvme-ate-34-por-cento-mais-rapidos-no-windows-11",
-      "owner_username": "NewsletterOficial",
-      "source_url": "https://tecnoblog.net/noticias/microsoft-quer-deixar-seu-ssd-34-mais-rapido-no-windows/",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-28T18:30:45.693Z",
-      "url": "https://www.tabnews.com.br/NewsletterOficial/microsoft-prepara-driver-nativo-que-pode-deixar-ssds-nvme-ate-34-por-cento-mais-rapidos-no-windows-11"
     },
     {
       "id": "0ab9316e-6964-4a4f-8018-edc4cdc24dab",
@@ -79,26 +90,15 @@
       "url": "https://www.tabnews.com.br/hebertcisco/blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24"
     },
     {
-      "id": "272c0dd2-e121-4f8e-ac68-a0f778bdf1fe",
-      "title": "Pitch: Após 8 mêses, dou atualizações sobre Carla.",
-      "slug": "pitch-apos-8-meses-dou-atualizacoes-sobre-carla",
-      "owner_username": "LucasFsil",
-      "source_url": null,
-      "tabcoins": 9,
-      "children_deep_count": 2,
-      "published_at": "2026-12-26T17:59:43.631Z",
-      "url": "https://www.tabnews.com.br/LucasFsil/pitch-apos-8-meses-dou-atualizacoes-sobre-carla"
-    },
-    {
-      "id": "038c01fc-50a3-4cd6-8bde-049a9b3421b2",
-      "title": "[PITCH] Broidy: um editor de bordado à máquina open source, em Rust, e procuro quem queira ajudar",
-      "slug": "pitch-broidy-um-editor-de-bordado-a-maquina-open-source-em-rust-e-procuro-quem-queira-ajudar",
-      "owner_username": "monteirohat",
-      "source_url": "https://github.com/monteirohat/broidy",
-      "tabcoins": 6,
+      "id": "1e2387a4-50ae-4202-b67b-866886735933",
+      "title": "Pitch: Lancei o Atalaia v0.1.0: watchdog open source (MIT) para agentes de IA em produção com alertas grátis e LGPD-by-design",
+      "slug": "lancei-o-atalaia-v0-1-0-watchdog-open-source-mit-para-agentes-de-ia-em-producao-com-alertas-gratis-e-lgpd-by-design",
+      "owner_username": "brunomachadonoronhacreator",
+      "source_url": "https://github.com/brunomachadonoronha-creator/atalaia-ai",
+      "tabcoins": 2,
       "children_deep_count": 4,
-      "published_at": "2026-12-21T19:51:30.058Z",
-      "url": "https://www.tabnews.com.br/monteirohat/pitch-broidy-um-editor-de-bordado-a-maquina-open-source-em-rust-e-procuro-quem-queira-ajudar"
+      "published_at": "2026-12-28T05:36:30.300Z",
+      "url": "https://www.tabnews.com.br/brunomachadonoronhacreator/lancei-o-atalaia-v0-1-0-watchdog-open-source-mit-para-agentes-de-ia-em-producao-com-alertas-gratis-e-lgpd-by-design"
     },
     {
       "id": "030d2ee6-0a7e-4a96-9b82-864825a65a37",
