@@ -1,93 +1,60 @@
 {
-  "updated_at": "2026-12-29T16:53:03.076Z",
+  "updated_at": "2026-12-30T16:42:44.120Z",
   "posts": [
+    {
+      "id": "e2e656a1-d270-4d4b-8757-61efb4c61b06",
+      "title": "How I Built an Open-Source Micro-SaaS with Next.js, Gemini API, Prisma, and Stripe Webhooks",
+      "slug": "how-i-built-an-open-source-micro-saas-with-next-js-gemini-api-prisma-and-stripe-webhooks",
+      "owner_username": "moisesdev",
+      "source_url": "https://github.com/moisesz10/Briefify",
+      "tabcoins": 1,
+      "children_deep_count": 1,
+      "published_at": "2026-12-30T15:50:10.402Z",
+      "url": "https://www.tabnews.com.br/moisesdev/how-i-built-an-open-source-micro-saas-with-next-js-gemini-api-prisma-and-stripe-webhooks"
+    },
+    {
+      "id": "afd5d625-30a2-4209-9621-3fe37de22f45",
+      "title": "85% das pessoas pulavam o tutorial. O que o Plants vs. Zombies me ensinou sobre isso",
+      "slug": "85-por-cento-das-pessoas-pulavam-o-tutorial-o-que-o-plants-vs-zombies-me-ensinou-sobre-isso",
+      "owner_username": "rfoel",
+      "source_url": "https://retrucada.com/blog/aprender-jogando",
+      "tabcoins": 1,
+      "children_deep_count": 1,
+      "published_at": "2026-12-30T15:24:34.053Z",
+      "url": "https://www.tabnews.com.br/rfoel/85-por-cento-das-pessoas-pulavam-o-tutorial-o-que-o-plants-vs-zombies-me-ensinou-sobre-isso"
+    },
+    {
+      "id": "93513751-7d1c-4f75-8596-8d94dd1f06ac",
+      "title": "Criei um aplicativo para me ajudar nos estudos e reuniões e disponibilizei gratuitamente na Play Store",
+      "slug": "criei-um-aplicativo-para-me-ajudar-nos-estudos-e-reunioes-e-disponibilizei-gratuitamente-na-play-store",
+      "owner_username": "marcosvinicius",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-30T16:42:03.770Z",
+      "url": "https://www.tabnews.com.br/marcosvinicius/criei-um-aplicativo-para-me-ajudar-nos-estudos-e-reunioes-e-disponibilizei-gratuitamente-na-play-store"
+    },
+    {
+      "id": "b85020dc-8abd-474d-aca6-f4ba3a6efa66",
+      "title": "Sou ilusionista e não bloqueei os robôs que escaneiam meu site. Conduzi a atenção deles para um jogo 2048 — e eles ficaram jogando",
+      "slug": "sou-ilusionista-e-nao-bloqueei-os-robos-que-escaneiam-meu-site-conduzi-a-atencao-deles-para-um-jogo-2048-e-eles-ficaram-jogando",
+      "owner_username": "thiper",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-30T16:04:44.024Z",
+      "url": "https://www.tabnews.com.br/thiper/sou-ilusionista-e-nao-bloqueei-os-robos-que-escaneiam-meu-site-conduzi-a-atencao-deles-para-um-jogo-2048-e-eles-ficaram-jogando"
+    },
     {
       "id": "b2a0c6ab-fc4b-4da3-925e-32b16dfc7faa",
       "title": "Pitch: Visualizador DXF 100% client-side no navegador: parsing ASCII R12–R2018, medição IEEE-754 e conformidade LGPD sem upload",
       "slug": "visualizador-dxf-100-por-cento-client-side-no-navegador-parsing-ascii-r12r2018-medicao-ieee-754-e-conformidade-lgpd-sem-upload",
       "owner_username": "leon202404",
       "source_url": "https://stlutils.com/pt-BR/dxf-viewer?utm_source=tabnews.com.br",
-      "tabcoins": 4,
+      "tabcoins": 5,
       "children_deep_count": 0,
       "published_at": "2026-12-29T10:34:58.685Z",
       "url": "https://www.tabnews.com.br/leon202404/visualizador-dxf-100-por-cento-client-side-no-navegador-parsing-ascii-r12r2018-medicao-ieee-754-e-conformidade-lgpd-sem-upload"
-    },
-    {
-      "id": "ff47015c-b03e-45e2-afbf-8a9dd55a2fcb",
-      "title": "PHP 8.2 perde o suporte de segurança em 31 de dezembro, e quem usa o PPA antigo do Ubuntu já ficou sem as correções de dezembro",
-      "slug": "php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-e-quem-usa-o-ppa-antigo-do-ubuntu-ja-ficou-sem-as-correcoes-de-dezembro",
-      "owner_username": "hebertcisco",
-      "source_url": "https://www.ryan-ops.com/en/blog/php-8-2-end-of-life/",
-      "tabcoins": 2,
-      "children_deep_count": 0,
-      "published_at": "2026-12-29T15:36:46.331Z",
-      "url": "https://www.tabnews.com.br/hebertcisco/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-e-quem-usa-o-ppa-antigo-do-ubuntu-ja-ficou-sem-as-correcoes-de-dezembro"
-    },
-    {
-      "id": "9c6db19b-90fb-4389-bf7f-d87383606752",
-      "title": "Pitch: era pra ser um escritório quieto, agora tem uma cidade embaixo do bueiro",
-      "slug": "pitch-era-pra-ser-um-escritorio-quieto-agora-tem-uma-cidade-embaixo-do-bueiro",
-      "owner_username": "banju",
-      "source_url": null,
-      "tabcoins": 2,
-      "children_deep_count": 0,
-      "published_at": "2026-12-29T15:08:11.255Z",
-      "url": "https://www.tabnews.com.br/banju/pitch-era-pra-ser-um-escritorio-quieto-agora-tem-uma-cidade-embaixo-do-bueiro"
-    },
-    {
-      "id": "d767bc9c-69f1-4537-a5e7-f82bcc585ab3",
-      "title": "Transformei meu celular Android num painel de atalhos para o Mac",
-      "slug": "transformei-meu-celular-android-num-painel-de-atalhos-para-o-mac",
-      "owner_username": "gpaiva",
-      "source_url": "https://ogabspaiva.com.br/teclapad?utm_source=tabnews&utm_medium=social&utm_campaign=acesso_antecipado",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-29T16:49:01.510Z",
-      "url": "https://www.tabnews.com.br/gpaiva/transformei-meu-celular-android-num-painel-de-atalhos-para-o-mac"
-    },
-    {
-      "id": "d44dbfea-8428-4d8e-a92c-6e563ec8a670",
-      "title": "4 armadilhas silenciosas ao processar cadeias de opções dos EUA em Python",
-      "slug": "4-armadilhas-silenciosas-ao-processar-cadeias-de-opcoes-dos-eua-em-python",
-      "owner_username": "TangKengZai",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-29T15:39:59.400Z",
-      "url": "https://www.tabnews.com.br/TangKengZai/4-armadilhas-silenciosas-ao-processar-cadeias-de-opcoes-dos-eua-em-python"
-    },
-    {
-      "id": "272c0dd2-e121-4f8e-ac68-a0f778bdf1fe",
-      "title": "Pitch: Após 8 mêses, dou atualizações sobre Carla.",
-      "slug": "pitch-apos-8-meses-dou-atualizacoes-sobre-carla",
-      "owner_username": "LucasFsil",
-      "source_url": null,
-      "tabcoins": 10,
-      "children_deep_count": 2,
-      "published_at": "2026-12-26T17:59:43.631Z",
-      "url": "https://www.tabnews.com.br/LucasFsil/pitch-apos-8-meses-dou-atualizacoes-sobre-carla"
-    },
-    {
-      "id": "3f59ae30-81e7-4811-a866-7bc703484bd3",
-      "title": "🤯 Explosão de Novos Usuários no TabNews‼️ Alguém Monitorando❓",
-      "slug": "explosao-de-novos-usuarios-no-tabnews-alguem-monitorando",
-      "owner_username": "teknolista",
-      "source_url": null,
-      "tabcoins": 8,
-      "children_deep_count": 10,
-      "published_at": "2026-12-27T11:13:32.515Z",
-      "url": "https://www.tabnews.com.br/teknolista/explosao-de-novos-usuarios-no-tabnews-alguem-monitorando"
-    },
-    {
-      "id": "0ab9316e-6964-4a4f-8018-edc4cdc24dab",
-      "title": "Blackboard tirou o LMS do ar no mundo todo por um incidente de segurança e só promete voltar, no mínimo, hoje às 18h24",
-      "slug": "blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24",
-      "owner_username": "hebertcisco",
-      "source_url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "tabcoins": 4,
-      "children_deep_count": 0,
-      "published_at": "2026-12-27T13:17:04.310Z",
-      "url": "https://www.tabnews.com.br/hebertcisco/blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24"
     },
     {
       "id": "1e2387a4-50ae-4202-b67b-866886735933",
@@ -101,15 +68,48 @@
       "url": "https://www.tabnews.com.br/brunomachadonoronhacreator/lancei-o-atalaia-v0-1-0-watchdog-open-source-mit-para-agentes-de-ia-em-producao-com-alertas-gratis-e-lgpd-by-design"
     },
     {
-      "id": "030d2ee6-0a7e-4a96-9b82-864825a65a37",
-      "title": "[ BUG ] Falha permite enviar mensagem em grupos fechados no WhatsApp",
-      "slug": "bug-falha-permite-enviar-mensagem-em-grupos-fechados-no-whatsapp",
-      "owner_username": "jonatanfroes",
-      "source_url": "https://www.jornalopcao.com.br/tecnologia/empresa-goiana-de-ia-detecta-falha-de-seguranca-grave-no-aplicativo-whatsapp-544454/",
-      "tabcoins": 5,
+      "id": "6be975d5-571f-43e2-8a0d-3491dd17d843",
+      "title": "Desenvolvi um bot para meu grupo morto de WhatsApp — agora ele reviveu e eu não dou conta de tanta mensagem 😂",
+      "slug": "desenvolvi-um-bot-para-meu-grupo-morto-de-whatsapp-agora-ele-reviveu-e-eu-nao-dou-conta-de-tanta-mensagem",
+      "owner_username": "dumaz",
+      "source_url": null,
+      "tabcoins": 22,
+      "children_deep_count": 27,
+      "published_at": "2025-04-26T15:23:26.783Z",
+      "url": "https://www.tabnews.com.br/dumaz/desenvolvi-um-bot-para-meu-grupo-morto-de-whatsapp-agora-ele-reviveu-e-eu-nao-dou-conta-de-tanta-mensagem"
+    },
+    {
+      "id": "3f59ae30-81e7-4811-a866-7bc703484bd3",
+      "title": "🤯 Explosão de Novos Usuários no TabNews‼️ Alguém Monitorando❓",
+      "slug": "explosao-de-novos-usuarios-no-tabnews-alguem-monitorando",
+      "owner_username": "teknolista",
+      "source_url": null,
+      "tabcoins": 12,
+      "children_deep_count": 11,
+      "published_at": "2026-12-27T11:13:32.515Z",
+      "url": "https://www.tabnews.com.br/teknolista/explosao-de-novos-usuarios-no-tabnews-alguem-monitorando"
+    },
+    {
+      "id": "cf9bf889-d76c-4cc7-ab63-e0020f4f1ab7",
+      "title": "Automação de cobrança: o que decidir antes de deixar o sistema cobrar sozinho",
+      "slug": "automacao-de-cobranca-o-que-decidir-antes-de-deixar-o-sistema-cobrar-sozinho",
+      "owner_username": "NayaraMartins",
+      "source_url": null,
+      "tabcoins": 11,
+      "children_deep_count": 6,
+      "published_at": "2026-09-04T02:55:49.808Z",
+      "url": "https://www.tabnews.com.br/NayaraMartins/automacao-de-cobranca-o-que-decidir-antes-de-deixar-o-sistema-cobrar-sozinho"
+    },
+    {
+      "id": "272c0dd2-e121-4f8e-ac68-a0f778bdf1fe",
+      "title": "Pitch: Após 8 mêses, dou atualizações sobre Carla.",
+      "slug": "pitch-apos-8-meses-dou-atualizacoes-sobre-carla",
+      "owner_username": "LucasFsil",
+      "source_url": null,
+      "tabcoins": 10,
       "children_deep_count": 2,
-      "published_at": "2023-10-30T18:59:42.549Z",
-      "url": "https://www.tabnews.com.br/jonatanfroes/bug-falha-permite-enviar-mensagem-em-grupos-fechados-no-whatsapp"
+      "published_at": "2026-12-26T17:59:43.631Z",
+      "url": "https://www.tabnews.com.br/LucasFsil/pitch-apos-8-meses-dou-atualizacoes-sobre-carla"
     }
   ]
 }
