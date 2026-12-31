@@ -1,49 +1,71 @@
 {
-  "updated_at": "2026-12-30T16:42:44.120Z",
+  "updated_at": "2026-12-31T16:54:33.344Z",
   "posts": [
     {
-      "id": "e2e656a1-d270-4d4b-8757-61efb4c61b06",
-      "title": "How I Built an Open-Source Micro-SaaS with Next.js, Gemini API, Prisma, and Stripe Webhooks",
-      "slug": "how-i-built-an-open-source-micro-saas-with-next-js-gemini-api-prisma-and-stripe-webhooks",
-      "owner_username": "moisesdev",
-      "source_url": "https://github.com/moisesz10/Briefify",
-      "tabcoins": 1,
+      "id": "6067c00a-1403-443d-8657-1b708ae3d767",
+      "title": "Criei uma engine open-source de animação Pixel Art 2.5D (HD-2D) em 60fps para agentes de IA — 100% local, grátis (MIT) e com suporte nativo a PT-BR",
+      "slug": "criei-uma-engine-open-source-de-animacao-pixel-art-2-5d-hd-2d-em-60fps-para-agentes-de-ia-100-por-cento-local-gratis-mit-e-com-suporte-nativo-a-pt-br",
+      "owner_username": "WangHao711",
+      "source_url": "https://github.com/watercabbageRR/TypeScAnime",
+      "tabcoins": 4,
       "children_deep_count": 1,
-      "published_at": "2026-12-30T15:50:10.402Z",
-      "url": "https://www.tabnews.com.br/moisesdev/how-i-built-an-open-source-micro-saas-with-next-js-gemini-api-prisma-and-stripe-webhooks"
+      "published_at": "2026-12-31T14:21:00.551Z",
+      "url": "https://www.tabnews.com.br/WangHao711/criei-uma-engine-open-source-de-animacao-pixel-art-2-5d-hd-2d-em-60fps-para-agentes-de-ia-100-por-cento-local-gratis-mit-e-com-suporte-nativo-a-pt-br"
     },
     {
-      "id": "afd5d625-30a2-4209-9621-3fe37de22f45",
-      "title": "85% das pessoas pulavam o tutorial. O que o Plants vs. Zombies me ensinou sobre isso",
-      "slug": "85-por-cento-das-pessoas-pulavam-o-tutorial-o-que-o-plants-vs-zombies-me-ensinou-sobre-isso",
-      "owner_username": "rfoel",
-      "source_url": "https://retrucada.com/blog/aprender-jogando",
-      "tabcoins": 1,
-      "children_deep_count": 1,
-      "published_at": "2026-12-30T15:24:34.053Z",
-      "url": "https://www.tabnews.com.br/rfoel/85-por-cento-das-pessoas-pulavam-o-tutorial-o-que-o-plants-vs-zombies-me-ensinou-sobre-isso"
+      "id": "5493b53c-2341-444e-ad8e-973101887b19",
+      "title": "Todos os devs e até leigos da area tech estão desenvolvendo algo vibe codado ou até codado na mão mas ninguém está usando",
+      "slug": "todos-os-devs-e-ate-leigos-da-area-tech-estao-desenvolvendo-algo-vibe-codado-ou-ate-codado-na-mao-mas-ninguem-esta-usando",
+      "owner_username": "Joao4123424",
+      "source_url": null,
+      "tabcoins": 2,
+      "children_deep_count": 6,
+      "published_at": "2026-12-30T18:19:40.654Z",
+      "url": "https://www.tabnews.com.br/Joao4123424/todos-os-devs-e-ate-leigos-da-area-tech-estao-desenvolvendo-algo-vibe-codado-ou-ate-codado-na-mao-mas-ninguem-esta-usando"
     },
     {
-      "id": "93513751-7d1c-4f75-8596-8d94dd1f06ac",
-      "title": "Criei um aplicativo para me ajudar nos estudos e reuniões e disponibilizei gratuitamente na Play Store",
-      "slug": "criei-um-aplicativo-para-me-ajudar-nos-estudos-e-reunioes-e-disponibilizei-gratuitamente-na-play-store",
-      "owner_username": "marcosvinicius",
+      "id": "80effcd9-8e67-453b-bbff-3c1310f6b97e",
+      "title": "Procuro testadores para o meu segundo jogo Android, No Corre (troco testes)",
+      "slug": "procuro-testadores-para-o-meu-segundo-jogo-android-no-corre-troco-testes",
+      "owner_username": "jproma23",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 1,
+      "published_at": "2026-12-31T16:38:49.065Z",
+      "url": "https://www.tabnews.com.br/jproma23/procuro-testadores-para-o-meu-segundo-jogo-android-no-corre-troco-testes"
+    },
+    {
+      "id": "f148ee27-2cb7-4f80-8ddb-a0e8087ee18d",
+      "title": "Engenheiros da SpaceX são flagrados usando secretamente a IA da Anthropic para treinar o Grok",
+      "slug": "engenheiros-da-spacex-sao-flagrados-usando-secretamente-a-ia-da-anthropic-para-treinar-o-grok",
+      "owner_username": "NewsletterOficial",
+      "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2026-12-31T16:38:45.999Z",
+      "url": "https://www.tabnews.com.br/NewsletterOficial/engenheiros-da-spacex-sao-flagrados-usando-secretamente-a-ia-da-anthropic-para-treinar-o-grok"
+    },
+    {
+      "id": "c2326012-4d01-475f-993b-4c654b9636a2",
+      "title": "Pitch: por que duas horas extras a R$ 50 aumentam um orçamento em R$ 133,34?",
+      "slug": "pitch-por-que-duas-horas-extras-a-r-50-aumentam-um-orcamento-em-r-133-34",
+      "owner_username": "eduardomidas",
       "source_url": null,
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-30T16:42:03.770Z",
-      "url": "https://www.tabnews.com.br/marcosvinicius/criei-um-aplicativo-para-me-ajudar-nos-estudos-e-reunioes-e-disponibilizei-gratuitamente-na-play-store"
+      "published_at": "2026-12-31T16:18:22.138Z",
+      "url": "https://www.tabnews.com.br/eduardomidas/pitch-por-que-duas-horas-extras-a-r-50-aumentam-um-orcamento-em-r-133-34"
     },
     {
-      "id": "b85020dc-8abd-474d-aca6-f4ba3a6efa66",
-      "title": "Sou ilusionista e não bloqueei os robôs que escaneiam meu site. Conduzi a atenção deles para um jogo 2048 — e eles ficaram jogando",
-      "slug": "sou-ilusionista-e-nao-bloqueei-os-robos-que-escaneiam-meu-site-conduzi-a-atencao-deles-para-um-jogo-2048-e-eles-ficaram-jogando",
-      "owner_username": "thiper",
+      "id": "30ac0c87-7712-4aa0-9541-bcd19001a75c",
+      "title": "Pitch: li 22 mil licitações abertas, e 3 são para assinar o Claude",
+      "slug": "pitch-li-22-mil-licitacoes-abertas-e-3-sao-para-assinar-o-claude",
+      "owner_username": "eltinjpa",
       "source_url": null,
       "tabcoins": 1,
       "children_deep_count": 0,
-      "published_at": "2026-12-30T16:04:44.024Z",
-      "url": "https://www.tabnews.com.br/thiper/sou-ilusionista-e-nao-bloqueei-os-robos-que-escaneiam-meu-site-conduzi-a-atencao-deles-para-um-jogo-2048-e-eles-ficaram-jogando"
+      "published_at": "2026-12-31T15:47:00.564Z",
+      "url": "https://www.tabnews.com.br/eltinjpa/pitch-li-22-mil-licitacoes-abertas-e-3-sao-para-assinar-o-claude"
     },
     {
       "id": "b2a0c6ab-fc4b-4da3-925e-32b16dfc7faa",
@@ -57,59 +79,37 @@
       "url": "https://www.tabnews.com.br/leon202404/visualizador-dxf-100-por-cento-client-side-no-navegador-parsing-ascii-r12r2018-medicao-ieee-754-e-conformidade-lgpd-sem-upload"
     },
     {
-      "id": "1e2387a4-50ae-4202-b67b-866886735933",
-      "title": "Pitch: Lancei o Atalaia v0.1.0: watchdog open source (MIT) para agentes de IA em produção com alertas grátis e LGPD-by-design",
-      "slug": "lancei-o-atalaia-v0-1-0-watchdog-open-source-mit-para-agentes-de-ia-em-producao-com-alertas-gratis-e-lgpd-by-design",
-      "owner_username": "brunomachadonoronhacreator",
-      "source_url": "https://github.com/brunomachadonoronha-creator/atalaia-ai",
-      "tabcoins": 2,
+      "id": "d159875e-36f8-4f65-ae65-350607046e2b",
+      "title": "Abrimos 33 sites brasileiros, não clicamos em nada e contamos os cookies",
+      "slug": "abrimos-33-sites-brasileiros-nao-clicamos-em-nada-e-contamos-os-cookies",
+      "owner_username": "nevue",
+      "source_url": "https://github.com/nevueweb/cookies-before-you-click/blob/main/brasil.md",
+      "tabcoins": 3,
       "children_deep_count": 4,
-      "published_at": "2026-12-28T05:36:30.300Z",
-      "url": "https://www.tabnews.com.br/brunomachadonoronhacreator/lancei-o-atalaia-v0-1-0-watchdog-open-source-mit-para-agentes-de-ia-em-producao-com-alertas-gratis-e-lgpd-by-design"
+      "published_at": "2026-12-29T20:05:29.646Z",
+      "url": "https://www.tabnews.com.br/nevue/abrimos-33-sites-brasileiros-nao-clicamos-em-nada-e-contamos-os-cookies"
     },
     {
-      "id": "6be975d5-571f-43e2-8a0d-3491dd17d843",
-      "title": "Desenvolvi um bot para meu grupo morto de WhatsApp — agora ele reviveu e eu não dou conta de tanta mensagem 😂",
-      "slug": "desenvolvi-um-bot-para-meu-grupo-morto-de-whatsapp-agora-ele-reviveu-e-eu-nao-dou-conta-de-tanta-mensagem",
-      "owner_username": "dumaz",
-      "source_url": null,
-      "tabcoins": 22,
-      "children_deep_count": 27,
-      "published_at": "2025-04-26T15:23:26.783Z",
-      "url": "https://www.tabnews.com.br/dumaz/desenvolvi-um-bot-para-meu-grupo-morto-de-whatsapp-agora-ele-reviveu-e-eu-nao-dou-conta-de-tanta-mensagem"
+      "id": "36b567a7-2a0f-468c-80c8-3db2c4c165f3",
+      "title": "Pitch: fui resolver a lista de material dos meus filhos e acabei com 18 mil escolas",
+      "slug": "pitch-fui-resolver-a-lista-de-material-dos-meus-filhos-e-acabei-com-18-mil-escolas",
+      "owner_username": "lmeilibr",
+      "source_url": "https://listasdematerial.com.br",
+      "tabcoins": 3,
+      "children_deep_count": 5,
+      "published_at": "2026-12-29T17:03:52.626Z",
+      "url": "https://www.tabnews.com.br/lmeilibr/pitch-fui-resolver-a-lista-de-material-dos-meus-filhos-e-acabei-com-18-mil-escolas"
     },
     {
-      "id": "3f59ae30-81e7-4811-a866-7bc703484bd3",
-      "title": "🤯 Explosão de Novos Usuários no TabNews‼️ Alguém Monitorando❓",
-      "slug": "explosao-de-novos-usuarios-no-tabnews-alguem-monitorando",
-      "owner_username": "teknolista",
+      "id": "f38cb87a-818f-4eb8-b749-93d169cfbb87",
+      "title": "Seu sistema aceita CNPJ com letras?",
+      "slug": "seu-sistema-aceita-cnpj-com-letras",
+      "owner_username": "ChessAPIs",
       "source_url": null,
-      "tabcoins": 12,
-      "children_deep_count": 11,
-      "published_at": "2026-12-27T11:13:32.515Z",
-      "url": "https://www.tabnews.com.br/teknolista/explosao-de-novos-usuarios-no-tabnews-alguem-monitorando"
-    },
-    {
-      "id": "cf9bf889-d76c-4cc7-ab63-e0020f4f1ab7",
-      "title": "Automação de cobrança: o que decidir antes de deixar o sistema cobrar sozinho",
-      "slug": "automacao-de-cobranca-o-que-decidir-antes-de-deixar-o-sistema-cobrar-sozinho",
-      "owner_username": "NayaraMartins",
-      "source_url": null,
-      "tabcoins": 11,
-      "children_deep_count": 6,
-      "published_at": "2026-09-04T02:55:49.808Z",
-      "url": "https://www.tabnews.com.br/NayaraMartins/automacao-de-cobranca-o-que-decidir-antes-de-deixar-o-sistema-cobrar-sozinho"
-    },
-    {
-      "id": "272c0dd2-e121-4f8e-ac68-a0f778bdf1fe",
-      "title": "Pitch: Após 8 mêses, dou atualizações sobre Carla.",
-      "slug": "pitch-apos-8-meses-dou-atualizacoes-sobre-carla",
-      "owner_username": "LucasFsil",
-      "source_url": null,
-      "tabcoins": 10,
-      "children_deep_count": 2,
-      "published_at": "2026-12-26T17:59:43.631Z",
-      "url": "https://www.tabnews.com.br/LucasFsil/pitch-apos-8-meses-dou-atualizacoes-sobre-carla"
+      "tabcoins": 3,
+      "children_deep_count": 1,
+      "published_at": "2026-12-28T22:58:11.458Z",
+      "url": "https://www.tabnews.com.br/ChessAPIs/seu-sistema-aceita-cnpj-com-letras"
     }
   ]
 }
