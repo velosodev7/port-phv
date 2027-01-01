@@ -1,16 +1,71 @@
 {
-  "updated_at": "2026-12-31T16:54:33.344Z",
+  "updated_at": "2027-01-01T17:00:12.402Z",
   "posts": [
     {
       "id": "6067c00a-1403-443d-8657-1b708ae3d767",
-      "title": "Criei uma engine open-source de animação Pixel Art 2.5D (HD-2D) em 60fps para agentes de IA — 100% local, grátis (MIT) e com suporte nativo a PT-BR",
+      "title": "Pitch: Criei uma engine open-source de animação Pixel Art 2.5D (HD-2D) em 60fps para agentes de IA — 100% local, grátis (MIT) e com suporte nativo a PT-BR",
       "slug": "criei-uma-engine-open-source-de-animacao-pixel-art-2-5d-hd-2d-em-60fps-para-agentes-de-ia-100-por-cento-local-gratis-mit-e-com-suporte-nativo-a-pt-br",
       "owner_username": "WangHao711",
       "source_url": "https://github.com/watercabbageRR/TypeScAnime",
-      "tabcoins": 4,
-      "children_deep_count": 1,
+      "tabcoins": 5,
+      "children_deep_count": 3,
       "published_at": "2026-12-31T14:21:00.551Z",
       "url": "https://www.tabnews.com.br/WangHao711/criei-uma-engine-open-source-de-animacao-pixel-art-2-5d-hd-2d-em-60fps-para-agentes-de-ia-100-por-cento-local-gratis-mit-e-com-suporte-nativo-a-pt-br"
+    },
+    {
+      "id": "202af172-9ee0-4c79-bebb-5983ac44159d",
+      "title": "O problema não é lançar. É o primeiro cliente encontrar o erro",
+      "slug": "o-problema-nao-e-lancar-e-o-primeiro-cliente-encontrar-o-erro",
+      "owner_username": "AndreCosolinQA",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2027-01-01T16:30:59.268Z",
+      "url": "https://www.tabnews.com.br/AndreCosolinQA/o-problema-nao-e-lancar-e-o-primeiro-cliente-encontrar-o-erro"
+    },
+    {
+      "id": "7eda10f2-e22a-46b9-84cd-465bf1245c26",
+      "title": "Pitch: ABRID, um jogo de hacking com história, grátis no navegador",
+      "slug": "pitch-abrid-um-jogo-de-hacking-com-historia-gratis-no-navegador",
+      "owner_username": "abrid",
+      "source_url": "https://game.abrid.be/play/",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2027-01-01T16:10:46.318Z",
+      "url": "https://www.tabnews.com.br/abrid/pitch-abrid-um-jogo-de-hacking-com-historia-gratis-no-navegador"
+    },
+    {
+      "id": "b51c34b1-558b-48e9-9458-d9396714788a",
+      "title": "Pitch: TropaHub 3.0 — o que aprendi construindo um bot social e administrativo para WhatsApp",
+      "slug": "pitch-tropahub-3-0-o-que-aprendi-construindo-um-bot-social-e-administrativo-para-whatsapp",
+      "owner_username": "Tropahub",
+      "source_url": null,
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2027-01-01T13:36:36.714Z",
+      "url": "https://www.tabnews.com.br/Tropahub/pitch-tropahub-3-0-o-que-aprendi-construindo-um-bot-social-e-administrativo-para-whatsapp"
+    },
+    {
+      "id": "f39afaab-0450-4ced-bd48-9cc34de3670b",
+      "title": "220 nF em 400 Hz: como testar a conversão de unidades em um cálculo de reatância",
+      "slug": "220-nf-em-400-hz-como-testar-a-conversao-de-unidades-em-um-calculo-de-reatancia",
+      "owner_username": "HassanALRowaie",
+      "source_url": "https://worldcalculate.com/science/capacitive-reactance/",
+      "tabcoins": 1,
+      "children_deep_count": 0,
+      "published_at": "2027-01-01T13:35:24.716Z",
+      "url": "https://www.tabnews.com.br/HassanALRowaie/220-nf-em-400-hz-como-testar-a-conversao-de-unidades-em-um-calculo-de-reatancia"
+    },
+    {
+      "id": "d159875e-36f8-4f65-ae65-350607046e2b",
+      "title": "Abrimos 33 sites brasileiros, não clicamos em nada e contamos os cookies",
+      "slug": "abrimos-33-sites-brasileiros-nao-clicamos-em-nada-e-contamos-os-cookies",
+      "owner_username": "nevue",
+      "source_url": "https://github.com/nevueweb/cookies-before-you-click/blob/main/brasil.md",
+      "tabcoins": 3,
+      "children_deep_count": 5,
+      "published_at": "2026-12-29T20:05:29.646Z",
+      "url": "https://www.tabnews.com.br/nevue/abrimos-33-sites-brasileiros-nao-clicamos-em-nada-e-contamos-os-cookies"
     },
     {
       "id": "5493b53c-2341-444e-ad8e-973101887b19",
@@ -24,72 +79,6 @@
       "url": "https://www.tabnews.com.br/Joao4123424/todos-os-devs-e-ate-leigos-da-area-tech-estao-desenvolvendo-algo-vibe-codado-ou-ate-codado-na-mao-mas-ninguem-esta-usando"
     },
     {
-      "id": "80effcd9-8e67-453b-bbff-3c1310f6b97e",
-      "title": "Procuro testadores para o meu segundo jogo Android, No Corre (troco testes)",
-      "slug": "procuro-testadores-para-o-meu-segundo-jogo-android-no-corre-troco-testes",
-      "owner_username": "jproma23",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 1,
-      "published_at": "2026-12-31T16:38:49.065Z",
-      "url": "https://www.tabnews.com.br/jproma23/procuro-testadores-para-o-meu-segundo-jogo-android-no-corre-troco-testes"
-    },
-    {
-      "id": "f148ee27-2cb7-4f80-8ddb-a0e8087ee18d",
-      "title": "Engenheiros da SpaceX são flagrados usando secretamente a IA da Anthropic para treinar o Grok",
-      "slug": "engenheiros-da-spacex-sao-flagrados-usando-secretamente-a-ia-da-anthropic-para-treinar-o-grok",
-      "owner_username": "NewsletterOficial",
-      "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-31T16:38:45.999Z",
-      "url": "https://www.tabnews.com.br/NewsletterOficial/engenheiros-da-spacex-sao-flagrados-usando-secretamente-a-ia-da-anthropic-para-treinar-o-grok"
-    },
-    {
-      "id": "c2326012-4d01-475f-993b-4c654b9636a2",
-      "title": "Pitch: por que duas horas extras a R$ 50 aumentam um orçamento em R$ 133,34?",
-      "slug": "pitch-por-que-duas-horas-extras-a-r-50-aumentam-um-orcamento-em-r-133-34",
-      "owner_username": "eduardomidas",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-31T16:18:22.138Z",
-      "url": "https://www.tabnews.com.br/eduardomidas/pitch-por-que-duas-horas-extras-a-r-50-aumentam-um-orcamento-em-r-133-34"
-    },
-    {
-      "id": "30ac0c87-7712-4aa0-9541-bcd19001a75c",
-      "title": "Pitch: li 22 mil licitações abertas, e 3 são para assinar o Claude",
-      "slug": "pitch-li-22-mil-licitacoes-abertas-e-3-sao-para-assinar-o-claude",
-      "owner_username": "eltinjpa",
-      "source_url": null,
-      "tabcoins": 1,
-      "children_deep_count": 0,
-      "published_at": "2026-12-31T15:47:00.564Z",
-      "url": "https://www.tabnews.com.br/eltinjpa/pitch-li-22-mil-licitacoes-abertas-e-3-sao-para-assinar-o-claude"
-    },
-    {
-      "id": "b2a0c6ab-fc4b-4da3-925e-32b16dfc7faa",
-      "title": "Pitch: Visualizador DXF 100% client-side no navegador: parsing ASCII R12–R2018, medição IEEE-754 e conformidade LGPD sem upload",
-      "slug": "visualizador-dxf-100-por-cento-client-side-no-navegador-parsing-ascii-r12r2018-medicao-ieee-754-e-conformidade-lgpd-sem-upload",
-      "owner_username": "leon202404",
-      "source_url": "https://stlutils.com/pt-BR/dxf-viewer?utm_source=tabnews.com.br",
-      "tabcoins": 5,
-      "children_deep_count": 0,
-      "published_at": "2026-12-29T10:34:58.685Z",
-      "url": "https://www.tabnews.com.br/leon202404/visualizador-dxf-100-por-cento-client-side-no-navegador-parsing-ascii-r12r2018-medicao-ieee-754-e-conformidade-lgpd-sem-upload"
-    },
-    {
-      "id": "d159875e-36f8-4f65-ae65-350607046e2b",
-      "title": "Abrimos 33 sites brasileiros, não clicamos em nada e contamos os cookies",
-      "slug": "abrimos-33-sites-brasileiros-nao-clicamos-em-nada-e-contamos-os-cookies",
-      "owner_username": "nevue",
-      "source_url": "https://github.com/nevueweb/cookies-before-you-click/blob/main/brasil.md",
-      "tabcoins": 3,
-      "children_deep_count": 4,
-      "published_at": "2026-12-29T20:05:29.646Z",
-      "url": "https://www.tabnews.com.br/nevue/abrimos-33-sites-brasileiros-nao-clicamos-em-nada-e-contamos-os-cookies"
-    },
-    {
       "id": "36b567a7-2a0f-468c-80c8-3db2c4c165f3",
       "title": "Pitch: fui resolver a lista de material dos meus filhos e acabei com 18 mil escolas",
       "slug": "pitch-fui-resolver-a-lista-de-material-dos-meus-filhos-e-acabei-com-18-mil-escolas",
@@ -101,15 +90,26 @@
       "url": "https://www.tabnews.com.br/lmeilibr/pitch-fui-resolver-a-lista-de-material-dos-meus-filhos-e-acabei-com-18-mil-escolas"
     },
     {
-      "id": "f38cb87a-818f-4eb8-b749-93d169cfbb87",
-      "title": "Seu sistema aceita CNPJ com letras?",
-      "slug": "seu-sistema-aceita-cnpj-com-letras",
-      "owner_username": "ChessAPIs",
+      "id": "3f59ae30-81e7-4811-a866-7bc703484bd3",
+      "title": "🤯 Explosão de Novos Usuários no TabNews‼️ Alguém Monitorando❓",
+      "slug": "explosao-de-novos-usuarios-no-tabnews-alguem-monitorando",
+      "owner_username": "teknolista",
       "source_url": null,
-      "tabcoins": 3,
-      "children_deep_count": 1,
-      "published_at": "2026-12-28T22:58:11.458Z",
-      "url": "https://www.tabnews.com.br/ChessAPIs/seu-sistema-aceita-cnpj-com-letras"
+      "tabcoins": 13,
+      "children_deep_count": 14,
+      "published_at": "2026-12-27T11:13:32.515Z",
+      "url": "https://www.tabnews.com.br/teknolista/explosao-de-novos-usuarios-no-tabnews-alguem-monitorando"
+    },
+    {
+      "id": "272c0dd2-e121-4f8e-ac68-a0f778bdf1fe",
+      "title": "Pitch: Após 8 mêses, dou atualizações sobre Carla.",
+      "slug": "pitch-apos-8-meses-dou-atualizacoes-sobre-carla",
+      "owner_username": "LucasFsil",
+      "source_url": null,
+      "tabcoins": 10,
+      "children_deep_count": 2,
+      "published_at": "2026-12-26T17:59:43.631Z",
+      "url": "https://www.tabnews.com.br/LucasFsil/pitch-apos-8-meses-dou-atualizacoes-sobre-carla"
     }
   ]
 }
